@@ -1,17 +1,17 @@
 {
   "builds": [
     {
-      "version": "0.2.1",
+      "version": "0.3.0",
       "platform": "win32",
-      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-0.2.1.exe",
-      "sha256": "5787b370f09b267f53b20017f266a8fbf0b22b2d45f8e21766f630c8705eb83a",
-      "size": 89924164,
-      "date": "2026-11-28T04:00:08.463Z",
+      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-0.3.0.exe",
+      "sha256": "b1eeeb545bd4ab49c640edf73266b6afdc157485fa8cf22fd7cbd377667c59bb",
+      "size": 89927803,
+      "date": "2026-11-28T04:11:18.541Z",
       "notes": {
-        "ar": "• الدخول بالإيميل أو رقم الجوال مع الباسوورد\n• شريط التبويبات يتحرك يمين ويسار\n• الخريطة ما تفتح صفحة ستيم بالغلط (نقلناها لمنفذ 8100)\n• ARK: الدعوة وصفحة المشاركة تعرض اسم السيرفر بس بدون الآي بي",
-        "en": "• Sign in with email or phone number and password\n• Tab bar slides left and right\n• The map no longer opens Steam's page by mistake (moved to port 8100)\n• ARK: invite and share page show only the server name, no IP"
+        "ar": "• حساب قلعة: تسجيل وحساب جديد بالإيميل أو رقم الجوال أول ما تفتح البرنامج\n• اشتراك برو مربوط بحسابك",
+        "en": "• Qalaa account: sign up or sign in with email or phone when the app opens\n• Pro subscription linked to your account"
       },
-      "sig": "7Ce7fvWbCRu69bboQtJDCGJfaLaXJbLmh-I_t330ulsY5anwSk8pF-QUl0-2hV9NguEQgrCNG2RzbrKckZcaAw"
+      "sig": "18THnzQ6_jymxZErmb7wL1SLazz1meplfzpQatpCp3hJQgd-Fx9axaUgYvL9PFqobE6UxfDNW1WLOVwtVij2Ag"
     }
   ]
 }

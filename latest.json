@@ -1,17 +1,17 @@
 {
   "builds": [
     {
-      "version": "0.5.0",
+      "version": "0.5.1",
       "platform": "win32",
-      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-0.5.0.exe",
-      "sha256": "e3bc3e447399b049b9a730e3bca5b6986c3e8a5523751ac7d9e53f09daa38acd",
-      "size": 91133783,
-      "date": "2026-11-28T14:31:22.030Z",
+      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-0.5.1.exe",
+      "sha256": "6464ed702a2c29c3fa6192c90c2b068be8fdec2178cb3091a6287b165295966f",
+      "size": 91128849,
+      "date": "2026-11-28T14:47:01.150Z",
       "notes": {
-        "ar": "• 9 ألعاب جديدة: Garry's Mod و GTA San Andreas (open.mp) و FiveM و BeamNG (BeamMP) و 7 Days to Die و Satisfactory و Enshrouded و V Rising و Unturned، ولكل وحدة ثيم وموسيقى\n• الميزات المدفوعة تنقفل للمجاني وتوديه لصفحة الميزات\n• خطط VIP و VVVVVVIP واشتراك\n• زر استخراج المودات: كل مودات سيرفر ماينكرافت في ملف واحد للاعب\n• أداة المالك لصنع المفاتيح (للمالكين بس)",
-        "en": "• 9 new games: Garry's Mod, GTA San Andreas (open.mp), FiveM, BeamNG (BeamMP), 7 Days to Die, Satisfactory, Enshrouded, V Rising and Unturned, each with its own theme and music\n• Paid features are locked on Free and open the features page\n• VIP, VVVVVVIP and subscription plans\n• Export mods: every Minecraft server mod in one zip for players\n• Owner key tool (owners only)"
+        "ar": "• أداة المالك: زر إلغاء المفاتيح، والمفتاح الملغي يوقف عند الشخص أول ما يتصل بالنت\n• تقدر تلغي أي مفتاح ملصوق، حتى لو سواه شريكك",
+        "en": "• Owner tool: cancel keys; a cancelled key stops working once the buyer is online\n• Cancel any pasted key, even one your partner made"
       },
-      "sig": "OfeVIwVNgArEjetYd0cIIcLh7bqAtFxcfE_eM4hzSm2b6dJIwlHfU7Yrby4Kcv9TsePDlsRyTVieOT1-TZa7Cw"
+      "sig": "ik70U7WsUNeV08t4-Pe6SkQlP2cgPG8w_TziBCGywxCIv1pD-X0-7U4FUCq5B1nVgcJsijrLs2d3dvrBZKscDA"
     }
   ]
 }

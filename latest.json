@@ -1,17 +1,17 @@
 {
   "builds": [
     {
-      "version": "0.6.1",
+      "version": "0.7.0",
       "platform": "win32",
-      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-0.6.1.exe",
-      "sha256": "3872a29f53b56e26be18b7f2061a4cc8aa4605bd4c78e9330ab25171a5c6e7c0",
-      "size": 91317953,
-      "date": "2026-11-28T20:51:34.428Z",
+      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-0.7.0.exe",
+      "sha256": "c690a54f5189897266f03ae68d77b8a1c96f522f8d83e4fc334b608530072ad6",
+      "size": 91312091,
+      "date": "2026-11-28T21:24:46.846Z",
       "notes": {
-        "ar": "• مودات BeamNG مثل CurseForge: افتح متجر مودات BeamNG من داخل قلعة، وأي مود تنزله ينضاف للسيرفر تلقائي\n• رفع ملف ‎.zip من الجوال أو المتصفح\n• بطاقات للمودات بالصورة والنوع (سيارات، خرائط) والحجم\n• تشغيل وإيقاف المود بدون حذفه\n• زر \"خلها خريطة السيرفر\" لخرائط المودات",
-        "en": "• BeamNG mods like CurseForge: open the BeamNG mod store inside Qalaa, every download is added to the server\n• Upload a .zip from phone or browser\n• Mod cards with picture, type (vehicles, maps) and size\n• Turn a mod on/off without deleting it\n• \"Use as map\" button for mod maps"
+        "ar": "• 13 لعبة جديدة: Counter-Strike 2 و Team Fortress 2 و Left 4 Dead 2 و Don't Starve Together و Conan Exiles و Core Keeper و Insurgency: Sandstorm و Soulmask و Abiotic Factor و Barotrauma و Killing Floor 2 و Necesse و Squad\n• صور حقيقية للألعاب في كل مكان\n• شاشة إضافة سيرفر جديدة: بحث وتصنيفات وصور\n• لوحة جهازك في الرئيسية: المعالج والرام والتخزين مباشر\n• مركز إشعارات 🔔 لكل اللي صار في سيرفراتك\n• متجر مودات BeamNG داخل قلعة: أي مود تنزله ينضاف للسيرفر تلقائي\n• تشغيل وإيقاف مودات BeamNG، ورفع ملف zip، وخرائط المودات بضغطة",
+        "en": "• 13 new games: Counter-Strike 2, Team Fortress 2, Left 4 Dead 2, Don't Starve Together, Conan Exiles, Core Keeper, Insurgency: Sandstorm, Soulmask, Abiotic Factor, Barotrauma, Killing Floor 2, Necesse, Squad\n• Real game pictures everywhere\n• New Add server screen with search, genres and pictures\n• Your PC on Home: live CPU, RAM and disk\n• Notification center 🔔 for everything that happens on your servers\n• BeamNG mod store inside Qalaa: every download goes to the server\n• Turn BeamNG mods on/off, upload a zip, use mod maps in one click"
       },
-      "sig": "rlOczHYkbDGh9a8GsQMkl7eplmO337lnJIuEHPZPUG-uLOLkHXUNVjqoMZXbdUrKGidwwbQYWFCGMg3oED0KBg"
+      "sig": "JASqryrX0jGtCA8elbG6PBa_50epEYzBME10Qm7ghJNDrW4tTjJnOXcOkaSfsHHj17mH2jbPOX6ADOfVijPjBQ"
     }
   ]
 }

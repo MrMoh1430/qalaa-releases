@@ -4,14 +4,14 @@
       "version": "0.4.0",
       "platform": "win32",
       "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-0.4.0.exe",
-      "sha256": "63f9532aad2cc69c04739668f67b13df2fb0d641574044bb9a30bb2ba0b37ceb",
-      "size": 89948303,
-      "date": "2026-11-28T13:07:30.314Z",
+      "sha256": "b9c2586abc793534fec15efe10707aec6ab32ca980ad5c7034a7a99effa08333",
+      "size": 89944650,
+      "date": "2026-11-28T13:33:12.505Z",
       "notes": {
         "ar": "• ثيمات أسطورية لكل لعبة: عالم متحرك وألوان وافتتاحية أول ما تفتح صفحة السيرفر\n• موسيقى أصلية لكل لعبة تشتغل مع الثيم، مع زر إيقاف ومستوى صوت\n• تقدر تحط ملف صوت من جهازك لكل لعبة (يبقى في جهازك بس)",
         "en": "• Legendary themes for each game: an animated world, colors and an intro when you open the server page\n• Original music for each game that plays with the theme, with pause and volume\n• Use your own audio file per game (it stays on your PC)"
       },
-      "sig": "52JtawCFzewA_RS4KRSRoJZswF0Sj5W7gQT7iI5msO7eT1HF9qusKeiNe8lbKmCx6_y46WNG29QFEqkAfFJABg"
+      "sig": "fvH7r6CWAKjRLK9aAWpjBBe04X5JTLLSSprJl3QsoKlsW9HggwiPn7SezexC3rsiktnWVVxb2fOUzrjmtSxaCw"
     }
   ]
 }

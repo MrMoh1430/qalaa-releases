@@ -1,0 +1,17 @@
+{
+  "builds": [
+    {
+      "version": "0.2.0",
+      "platform": "win32",
+      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-0.2.0.exe",
+      "sha256": "1d86f60475f99c480f21afc68af96da998751b10155900263b199ec9632ede74",
+      "size": 89933613,
+      "date": "2026-11-28T03:40:12.604Z",
+      "notes": {
+        "ar": "• أول نسخة ببرنامج تثبيت وتحديثات تلقائية\n• خريطة حية لماينكرافت\n• متجر نقاط، فعاليات بضغطة، تحدي أسبوعي\n• ملف لكل لاعب\n• نقل السيرفر لجهاز ثاني\n• الشكل الكامل بخلفية متحركة\n• اسم بحروف بدل الآي بي (DuckDNS)",
+        "en": "• First version with an installer and automatic updates\n• Live Minecraft map\n• Points shop, one-click events, weekly challenge\n• Player profiles\n• Move a server to another PC\n• Full-look animated background\n• A name instead of your IP (DuckDNS)"
+      },
+      "sig": "wd8gKD2VHTCAqtSu-8ANBcl73PkXP8EcMekEcTaCSUpFnb0vk2XOMRwjQedJAYz3OarGxjD_D8PB_KWpCPXHDw"
+    }
+  ]
+}

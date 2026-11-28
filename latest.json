@@ -4,14 +4,14 @@
       "version": "0.6.0",
       "platform": "win32",
       "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-0.6.0.exe",
-      "sha256": "03a2579916fd3b1990f7f56dbf7934e53efa00fd29c28dcb33d20a3f27d060f0",
-      "size": 91240302,
-      "date": "2026-11-28T18:00:30.858Z",
+      "sha256": "95059e7d7cac2ce86c71b068e16713133cd5e240e5aa0ac34588f1e646db30c3",
+      "size": 91282897,
+      "date": "2026-11-28T18:04:53.335Z",
       "notes": {
         "ar": "• خطتين بس: مجاني و Pro (أسبوعي 10 ريال، شهري 29 ريال)\n• تاريخ انتهاء الاشتراك بالميلادي والهجري\n• تواصل مع الدعم من داخل التطبيق (Gmail)\n• خادم القلعة: مساعدك الشخصي بالذكاء الاصطناعي (Gemini أو Claude أو ChatGPT)\n• دليل استخدام وبحث سريع (Ctrl K) وزر شرح في كل صفحة\n• صفحات السيرفر أرتب وبدون فراغات\n• قلعة تطبيق سعودي 100% 💚\n• ألوان البرنامج تغيّر شكله كامل (خلفية ولوحات) + ثيم «أخضر سعودي» و«ليلي»\n• خلفية لامعة (Glossy) للبرنامج كامل\n• اليوم الوطني (23 سبتمبر): شكل أخضر سعودي لامع لكل الناس، علم يرفرف، ونخلة وسيفين\n• يوم التأسيس (22 فبراير): طابع نجدي بلون بني ترابي",
         "en": "• Two plans only: Free and Pro (weekly 10 SAR, monthly 29 SAR)\n• Subscription end date in Gregorian and Hijri\n• Contact support from inside the app (Gmail)\n• Castle Servant: your personal AI helper (Gemini, Claude or ChatGPT)\n• Guide, quick search (Ctrl K) and a help button on every page\n• Tidier server pages with no empty gaps\n• Qalaa is 100% Saudi 💚\n• Color themes now restyle the whole app + new Saudi green and Night themes\n• Glossy background for the whole app\n• National Day (23 Sep): Saudi green glossy look for everyone, waving flag, palm and swords\n• Founding Day (22 Feb): earthy brown Najdi look"
       },
-      "sig": "D2GZHZwHcJ2A9a4YDc8ILCgz_DAzjNpV66YNHr47eghZ72w6-nJz9Y-CaOJUe1S3ODMK7_2dEqSpcINo_LMPBA"
+      "sig": "RzgZgYNA5mGsa7UvbV_Mgg7WExB1U6ZUQhTKgxlphf7iYcbJmIJu6ftSDzEANO87IPLXvjM5c2bN34LmGbbtBA"
     }
   ]
 }

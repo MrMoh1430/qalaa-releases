@@ -1,17 +1,17 @@
 {
   "builds": [
     {
-      "version": "0.4.0",
+      "version": "0.5.0",
       "platform": "win32",
-      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-0.4.0.exe",
-      "sha256": "b9c2586abc793534fec15efe10707aec6ab32ca980ad5c7034a7a99effa08333",
-      "size": 89944650,
-      "date": "2026-11-28T13:33:12.505Z",
+      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-0.5.0.exe",
+      "sha256": "e3bc3e447399b049b9a730e3bca5b6986c3e8a5523751ac7d9e53f09daa38acd",
+      "size": 91133783,
+      "date": "2026-11-28T14:31:22.030Z",
       "notes": {
-        "ar": "• ثيمات أسطورية لكل لعبة: عالم متحرك وألوان وافتتاحية أول ما تفتح صفحة السيرفر\n• موسيقى أصلية لكل لعبة تشتغل مع الثيم، مع زر إيقاف ومستوى صوت\n• تقدر تحط ملف صوت من جهازك لكل لعبة (يبقى في جهازك بس)",
-        "en": "• Legendary themes for each game: an animated world, colors and an intro when you open the server page\n• Original music for each game that plays with the theme, with pause and volume\n• Use your own audio file per game (it stays on your PC)"
+        "ar": "• 9 ألعاب جديدة: Garry's Mod و GTA San Andreas (open.mp) و FiveM و BeamNG (BeamMP) و 7 Days to Die و Satisfactory و Enshrouded و V Rising و Unturned، ولكل وحدة ثيم وموسيقى\n• الميزات المدفوعة تنقفل للمجاني وتوديه لصفحة الميزات\n• خطط VIP و VVVVVVIP واشتراك\n• زر استخراج المودات: كل مودات سيرفر ماينكرافت في ملف واحد للاعب\n• أداة المالك لصنع المفاتيح (للمالكين بس)",
+        "en": "• 9 new games: Garry's Mod, GTA San Andreas (open.mp), FiveM, BeamNG (BeamMP), 7 Days to Die, Satisfactory, Enshrouded, V Rising and Unturned, each with its own theme and music\n• Paid features are locked on Free and open the features page\n• VIP, VVVVVVIP and subscription plans\n• Export mods: every Minecraft server mod in one zip for players\n• Owner key tool (owners only)"
       },
-      "sig": "fvH7r6CWAKjRLK9aAWpjBBe04X5JTLLSSprJl3QsoKlsW9HggwiPn7SezexC3rsiktnWVVxb2fOUzrjmtSxaCw"
+      "sig": "OfeVIwVNgArEjetYd0cIIcLh7bqAtFxcfE_eM4hzSm2b6dJIwlHfU7Yrby4Kcv9TsePDlsRyTVieOT1-TZa7Cw"
     }
   ]
 }

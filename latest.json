@@ -1,17 +1,17 @@
 {
   "builds": [
     {
-      "version": "0.5.2",
+      "version": "0.6.0",
       "platform": "win32",
-      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-0.5.2.exe",
-      "sha256": "10cee11bb886d87661db0c215c80e0f4c6a181278d3e042f664633db8e7acea6",
-      "size": 91192910,
-      "date": "2026-11-28T14:58:11.099Z",
+      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-0.6.0.exe",
+      "sha256": "9ab91b0f2e6dae8290175712fa46c09a8a006759796f2d47c588d4b2b968adfe",
+      "size": 91150788,
+      "date": "2026-11-28T17:28:15.992Z",
       "notes": {
-        "ar": "• أداة المالك: زر إلغاء المفاتيح، والمفتاح الملغي يوقف عند الشخص أول ما يتصل بالنت\n• تقدر تلغي أي مفتاح ملصوق، حتى لو سواه شريكك\n• نسخة أمان تلقائية قبل كل تحديث للعبة أو تغيير مودات، ترجعها بضغطة\n• تقرير أسبوعي للسيرفر على ديسكورد والجوال: اللاعبين وساعات اللعب وأكثر 3 لعبوا\n• إصلاح: النسخ الاحتياطي كان يعلق إذا فيه مجلد فاضي",
-        "en": "• Owner tool: cancel keys; a cancelled key stops working once the buyer is online\n• Cancel any pasted key, even one your partner made\n• Safety copy before every game update or mod change, restore in one click\n• Weekly server report to Discord and phone: players, play time and top 3\n• Fix: backups could hang when a folder was empty"
+        "ar": "• خطتين بس: مجاني و Pro (أسبوعي 10 ريال، شهري 29 ريال)\n• تاريخ انتهاء الاشتراك بالميلادي والهجري\n• تواصل مع الدعم من داخل التطبيق (Gmail)\n• خادم القلعة: مساعدك الشخصي بالذكاء الاصطناعي (Gemini أو Claude أو ChatGPT)\n• دليل استخدام وبحث سريع (Ctrl K) وزر شرح في كل صفحة\n• صفحات السيرفر أرتب وبدون فراغات\n• قلعة تطبيق سعودي 100% 💚",
+        "en": "• Two plans only: Free and Pro (weekly 10 SAR, monthly 29 SAR)\n• Subscription end date in Gregorian and Hijri\n• Contact support from inside the app (Gmail)\n• Castle Servant: your personal AI helper (Gemini, Claude or ChatGPT)\n• Guide, quick search (Ctrl K) and a help button on every page\n• Tidier server pages with no empty gaps\n• Qalaa is 100% Saudi 💚"
       },
-      "sig": "pVeiGFVKEn_9d108uZG-AFiRufx2U38ZkebfQBns9J3wiLgaChcf56rq4cF-kwsWKQaPd1lExHkK3wXVJEaXCg"
+      "sig": "GJqiZ2yrW4iqoZqPS3WX6pAURVehrXUsGdAGoHtF84093Q5nHSnS5KLSIJYrFadjs2wBFdM7Rw26y1fHOnIlCA"
     }
   ]
 }

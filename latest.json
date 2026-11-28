@@ -1,17 +1,17 @@
 {
   "builds": [
     {
-      "version": "0.6.0",
+      "version": "0.6.1",
       "platform": "win32",
-      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-0.6.0.exe",
-      "sha256": "95059e7d7cac2ce86c71b068e16713133cd5e240e5aa0ac34588f1e646db30c3",
-      "size": 91282897,
-      "date": "2026-11-28T18:04:53.335Z",
+      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-0.6.1.exe",
+      "sha256": "3872a29f53b56e26be18b7f2061a4cc8aa4605bd4c78e9330ab25171a5c6e7c0",
+      "size": 91317953,
+      "date": "2026-11-28T20:51:34.428Z",
       "notes": {
-        "ar": "• خطتين بس: مجاني و Pro (أسبوعي 10 ريال، شهري 29 ريال)\n• تاريخ انتهاء الاشتراك بالميلادي والهجري\n• تواصل مع الدعم من داخل التطبيق (Gmail)\n• خادم القلعة: مساعدك الشخصي بالذكاء الاصطناعي (Gemini أو Claude أو ChatGPT)\n• دليل استخدام وبحث سريع (Ctrl K) وزر شرح في كل صفحة\n• صفحات السيرفر أرتب وبدون فراغات\n• قلعة تطبيق سعودي 100% 💚\n• ألوان البرنامج تغيّر شكله كامل (خلفية ولوحات) + ثيم «أخضر سعودي» و«ليلي»\n• خلفية لامعة (Glossy) للبرنامج كامل\n• اليوم الوطني (23 سبتمبر): شكل أخضر سعودي لامع لكل الناس، علم يرفرف، ونخلة وسيفين\n• يوم التأسيس (22 فبراير): طابع نجدي بلون بني ترابي",
-        "en": "• Two plans only: Free and Pro (weekly 10 SAR, monthly 29 SAR)\n• Subscription end date in Gregorian and Hijri\n• Contact support from inside the app (Gmail)\n• Castle Servant: your personal AI helper (Gemini, Claude or ChatGPT)\n• Guide, quick search (Ctrl K) and a help button on every page\n• Tidier server pages with no empty gaps\n• Qalaa is 100% Saudi 💚\n• Color themes now restyle the whole app + new Saudi green and Night themes\n• Glossy background for the whole app\n• National Day (23 Sep): Saudi green glossy look for everyone, waving flag, palm and swords\n• Founding Day (22 Feb): earthy brown Najdi look"
+        "ar": "• مودات BeamNG مثل CurseForge: افتح متجر مودات BeamNG من داخل قلعة، وأي مود تنزله ينضاف للسيرفر تلقائي\n• رفع ملف ‎.zip من الجوال أو المتصفح\n• بطاقات للمودات بالصورة والنوع (سيارات، خرائط) والحجم\n• تشغيل وإيقاف المود بدون حذفه\n• زر \"خلها خريطة السيرفر\" لخرائط المودات",
+        "en": "• BeamNG mods like CurseForge: open the BeamNG mod store inside Qalaa, every download is added to the server\n• Upload a .zip from phone or browser\n• Mod cards with picture, type (vehicles, maps) and size\n• Turn a mod on/off without deleting it\n• \"Use as map\" button for mod maps"
       },
-      "sig": "RzgZgYNA5mGsa7UvbV_Mgg7WExB1U6ZUQhTKgxlphf7iYcbJmIJu6ftSDzEANO87IPLXvjM5c2bN34LmGbbtBA"
+      "sig": "rlOczHYkbDGh9a8GsQMkl7eplmO337lnJIuEHPZPUG-uLOLkHXUNVjqoMZXbdUrKGidwwbQYWFCGMg3oED0KBg"
     }
   ]
 }

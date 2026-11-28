@@ -4,14 +4,14 @@
       "version": "0.6.0",
       "platform": "win32",
       "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-0.6.0.exe",
-      "sha256": "9ab91b0f2e6dae8290175712fa46c09a8a006759796f2d47c588d4b2b968adfe",
-      "size": 91150788,
-      "date": "2026-11-28T17:28:15.992Z",
+      "sha256": "48d49cb2ecff543be21211afa3b24c9e9623cc9b551dd82619288c46f2457014",
+      "size": 91179022,
+      "date": "2026-11-28T17:39:50.606Z",
       "notes": {
-        "ar": "• خطتين بس: مجاني و Pro (أسبوعي 10 ريال، شهري 29 ريال)\n• تاريخ انتهاء الاشتراك بالميلادي والهجري\n• تواصل مع الدعم من داخل التطبيق (Gmail)\n• خادم القلعة: مساعدك الشخصي بالذكاء الاصطناعي (Gemini أو Claude أو ChatGPT)\n• دليل استخدام وبحث سريع (Ctrl K) وزر شرح في كل صفحة\n• صفحات السيرفر أرتب وبدون فراغات\n• قلعة تطبيق سعودي 100% 💚",
-        "en": "• Two plans only: Free and Pro (weekly 10 SAR, monthly 29 SAR)\n• Subscription end date in Gregorian and Hijri\n• Contact support from inside the app (Gmail)\n• Castle Servant: your personal AI helper (Gemini, Claude or ChatGPT)\n• Guide, quick search (Ctrl K) and a help button on every page\n• Tidier server pages with no empty gaps\n• Qalaa is 100% Saudi 💚"
+        "ar": "• خطتين بس: مجاني و Pro (أسبوعي 10 ريال، شهري 29 ريال)\n• تاريخ انتهاء الاشتراك بالميلادي والهجري\n• تواصل مع الدعم من داخل التطبيق (Gmail)\n• خادم القلعة: مساعدك الشخصي بالذكاء الاصطناعي (Gemini أو Claude أو ChatGPT)\n• دليل استخدام وبحث سريع (Ctrl K) وزر شرح في كل صفحة\n• صفحات السيرفر أرتب وبدون فراغات\n• قلعة تطبيق سعودي 100% 💚\n• ألوان البرنامج تغيّر شكله كامل (خلفية ولوحات) + ثيم «أخضر سعودي» و«ليلي»\n• خلفية لامعة (Glossy) للبرنامج كامل",
+        "en": "• Two plans only: Free and Pro (weekly 10 SAR, monthly 29 SAR)\n• Subscription end date in Gregorian and Hijri\n• Contact support from inside the app (Gmail)\n• Castle Servant: your personal AI helper (Gemini, Claude or ChatGPT)\n• Guide, quick search (Ctrl K) and a help button on every page\n• Tidier server pages with no empty gaps\n• Qalaa is 100% Saudi 💚\n• Color themes now restyle the whole app + new Saudi green and Night themes\n• Glossy background for the whole app"
       },
-      "sig": "GJqiZ2yrW4iqoZqPS3WX6pAURVehrXUsGdAGoHtF84093Q5nHSnS5KLSIJYrFadjs2wBFdM7Rw26y1fHOnIlCA"
+      "sig": "1MiKqZaOxcrvfrgAVBKtK8MNifp99WNLIOa9v_thtIPX4QZhVne73xLF_92jKLrv_5i0EioFKWfTedbF-pH3BQ"
     }
   ]
 }

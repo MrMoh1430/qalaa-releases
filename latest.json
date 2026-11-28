@@ -1,17 +1,17 @@
 {
   "builds": [
     {
-      "version": "0.5.1",
+      "version": "0.5.2",
       "platform": "win32",
-      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-0.5.1.exe",
-      "sha256": "6464ed702a2c29c3fa6192c90c2b068be8fdec2178cb3091a6287b165295966f",
-      "size": 91128849,
-      "date": "2026-11-28T14:47:01.150Z",
+      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-0.5.2.exe",
+      "sha256": "10cee11bb886d87661db0c215c80e0f4c6a181278d3e042f664633db8e7acea6",
+      "size": 91192910,
+      "date": "2026-11-28T14:58:11.099Z",
       "notes": {
-        "ar": "• أداة المالك: زر إلغاء المفاتيح، والمفتاح الملغي يوقف عند الشخص أول ما يتصل بالنت\n• تقدر تلغي أي مفتاح ملصوق، حتى لو سواه شريكك",
-        "en": "• Owner tool: cancel keys; a cancelled key stops working once the buyer is online\n• Cancel any pasted key, even one your partner made"
+        "ar": "• أداة المالك: زر إلغاء المفاتيح، والمفتاح الملغي يوقف عند الشخص أول ما يتصل بالنت\n• تقدر تلغي أي مفتاح ملصوق، حتى لو سواه شريكك\n• نسخة أمان تلقائية قبل كل تحديث للعبة أو تغيير مودات، ترجعها بضغطة\n• تقرير أسبوعي للسيرفر على ديسكورد والجوال: اللاعبين وساعات اللعب وأكثر 3 لعبوا\n• إصلاح: النسخ الاحتياطي كان يعلق إذا فيه مجلد فاضي",
+        "en": "• Owner tool: cancel keys; a cancelled key stops working once the buyer is online\n• Cancel any pasted key, even one your partner made\n• Safety copy before every game update or mod change, restore in one click\n• Weekly server report to Discord and phone: players, play time and top 3\n• Fix: backups could hang when a folder was empty"
       },
-      "sig": "ik70U7WsUNeV08t4-Pe6SkQlP2cgPG8w_TziBCGywxCIv1pD-X0-7U4FUCq5B1nVgcJsijrLs2d3dvrBZKscDA"
+      "sig": "pVeiGFVKEn_9d108uZG-AFiRufx2U38ZkebfQBns9J3wiLgaChcf56rq4cF-kwsWKQaPd1lExHkK3wXVJEaXCg"
     }
   ]
 }

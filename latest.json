@@ -1,17 +1,17 @@
 {
   "builds": [
     {
-      "version": "0.3.0",
+      "version": "0.3.1",
       "platform": "win32",
-      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-0.3.0.exe",
-      "sha256": "b1eeeb545bd4ab49c640edf73266b6afdc157485fa8cf22fd7cbd377667c59bb",
-      "size": 89927803,
-      "date": "2026-11-28T04:11:18.541Z",
+      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-0.3.1.exe",
+      "sha256": "952e0a900e21d706cdc835c0e67498124764f098d98c6763e643e23b73575ecf",
+      "size": 89906341,
+      "date": "2026-11-28T04:23:44.840Z",
       "notes": {
-        "ar": "• حساب قلعة: تسجيل وحساب جديد بالإيميل أو رقم الجوال أول ما تفتح البرنامج\n• اشتراك برو مربوط بحسابك",
-        "en": "• Qalaa account: sign up or sign in with email or phone when the app opens\n• Pro subscription linked to your account"
+        "ar": "• شارة VIP ذهبية لأصحاب مفاتيح VIP",
+        "en": "• Gold VIP badge for VIP keys"
       },
-      "sig": "18THnzQ6_jymxZErmb7wL1SLazz1meplfzpQatpCp3hJQgd-Fx9axaUgYvL9PFqobE6UxfDNW1WLOVwtVij2Ag"
+      "sig": "6l49YS00XqEORiuw-0MhmY-V4xSDtS-74aL1l3wRgr_sfG3alw-zkLrIeEBCg76QWMkRU7b9b89jrhsQR6wpDw"
     }
   ]
 }

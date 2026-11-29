@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>تم توثيق حسابك | Qalaa قلعة</title>
+<meta name="theme-color" content="#080c11">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@600;700&family=Readex+Pro:wght@300;400;500&display=swap">
+<style>
+:root { --bg:#080c11; --card:#0d131a; --line:#1b2631; --ink:#e8eef3; --ink2:#9aaaba; --ink3:#66788a; --torch:#2ee6c0; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:300 16px/1.85 "Readex Pro","Segoe UI",Tahoma,sans-serif; }
+a { color:var(--torch); }
+.wrap { max-width:820px; margin:0 auto; padding:0 16px; }
+header { border-bottom:1px solid var(--line); }
+header .wrap { display:flex; align-items:center; gap:12px; height:64px; }
+.brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); font:700 22px "Reem Kufi",sans-serif; }
+.brand svg { width:32px; height:32px; }
+.lang { margin-inline-start:auto; border:1px solid #26333f; background:#131b24; color:var(--ink); border-radius:999px; padding:6px 14px; font:500 14px "Readex Pro",sans-serif; cursor:pointer; }
+main { padding:40px 0 56px; }
+h1 { font:700 clamp(28px,5vw,40px)/1.3 "Reem Kufi",sans-serif; margin:0 0 6px; }
+h2 { font:600 20px/1.4 "Reem Kufi",sans-serif; margin:32px 0 8px; color:var(--ink); }
+.upd { color:var(--ink3); font-size:14px; margin:0 0 24px; }
+p, li { color:var(--ink2); }
+ul { padding-inline-start:22px; }
+.box { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 20px; margin-top:24px; }
+footer { border-top:1px solid var(--line); padding:24px 0; color:var(--ink3); font-size:14px; }
+footer .wrap { display:flex; flex-wrap:wrap; gap:8px 20px; }
+footer a { color:var(--ink2); text-decoration:none; }
+[data-l] { display:none; }
+html[lang=ar] [data-l=ar], html[lang=en] [data-l=en] { display:block; }
+footer span[data-l] { display:none; }
+html[lang=ar] footer span[data-l=ar], html[lang=en] footer span[data-l=en] { display:inline; }
+
+main { padding:48px 0 64px; }
+.card { max-width:460px; margin:0 auto; background:var(--card); border:1px solid var(--line); border-radius:20px; padding:32px 24px; text-align:center; }
+.mark { width:96px; height:96px; margin:0 auto 18px; display:block; }
+.mark circle { fill:none; stroke-width:5; }
+.ok .ring { stroke:var(--torch); stroke-dasharray:283; stroke-dashoffset:283; animation:draw .7s ease-out forwards; }
+.ok .tick { fill:none; stroke:var(--torch); stroke-width:7; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:70; stroke-dashoffset:70; animation:draw .45s .6s ease-out forwards; }
+.bad .ring { stroke:#ff6b6b; }
+.bad .x { stroke:#ff6b6b; stroke-width:7; stroke-linecap:round; }
+.wait .ring { stroke:#26333f; }
+.wait .spin { stroke:var(--torch); stroke-dasharray:70 213; transform-origin:50px 50px; animation:spin 1s linear infinite; }
+@keyframes draw { to { stroke-dashoffset:0; } }
+@keyframes spin { to { transform:rotate(360deg); } }
+.card h1 { font-size:clamp(24px,5vw,32px); margin-bottom:8px; }
+.card p { margin:0 0 6px; }
+.state { display:none; }
+.state.on { display:block; }
+form { text-align:start; margin-top:18px; }
+label { display:block; font-size:14px; color:var(--ink2); margin:14px 0 6px; }
+input { width:100%; padding:12px 14px; border-radius:12px; border:1px solid #26333f; background:#0a1016; color:var(--ink); font:400 16px "Readex Pro",sans-serif; }
+input:focus { outline:2px solid var(--torch); outline-offset:1px; border-color:transparent; }
+.btn { display:inline-block; width:100%; margin-top:20px; padding:12px 18px; border:0; border-radius:12px; background:linear-gradient(135deg,#2ee6c0,#1689a8); color:#04140f; font:600 16px "Readex Pro",sans-serif; cursor:pointer; text-decoration:none; }
+.btn[disabled] { opacity:.6; cursor:wait; }
+.err { color:#ff8a8a; font-size:14px; min-height:1.4em; margin-top:10px; }
+.hint { color:var(--ink3); font-size:13px; margin-top:4px; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="/"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2ee6c0"/><stop offset="1" stop-color="#1689a8"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="#131b24"/><path d="M14 50V24h6v5h5v-5h6v5h2v-5h6v5h5v-5h6v26H38V40a6 6 0 0 0-12 0v10z" fill="url(#lg)"/><rect x="29" y="12" width="6" height="10" rx="1" fill="#e9b872"/><path d="M35 12l8 3-8 3z" fill="#e9b872"/></svg>قلعة</a>
+<button class="lang" id="lang" type="button">English</button>
+</div></header>
+<main class="wrap"><div class="card">
+<section class="state on" id="s-wait"><svg class="mark wait" viewBox="0 0 100 100" aria-hidden="true"><circle class="ring" cx="50" cy="50" r="45"/><circle class="spin" cx="50" cy="50" r="45"/></svg><div data-l="ar" dir="rtl"><h1>لحظة...</h1><p>نوثّق حسابك.</p></div><div data-l="en" dir="ltr"><h1>One moment...</h1><p>Verifying your account.</p></div></section>
+<section class="state" id="s-ok"><svg class="mark ok" viewBox="0 0 100 100" aria-hidden="true"><circle class="ring" cx="50" cy="50" r="45"/><path class="tick" d="M30 52l13 13 27-29"/></svg><div data-l="ar" dir="rtl"><h1>تم توثيق حسابك</h1><p>أهلًا فيك في قلعة! ارجع للبرنامج وسجّل دخول بإيميلك وكلمة المرور.</p></div><div data-l="en" dir="ltr"><h1>Your account is verified</h1><p>Welcome to Qalaa! Go back to the app and sign in with your email and password.</p></div></section>
+<section class="state" id="s-bad"><svg class="mark bad" viewBox="0 0 100 100" aria-hidden="true"><circle class="ring" cx="50" cy="50" r="45"/><path class="x" d="M36 36l28 28M64 36L36 64"/></svg><div data-l="ar" dir="rtl"><h1>الرابط انتهى أو مستخدم</h1><p>روابط التوثيق تشتغل مرة وحدة ولمدة محدودة. إذا سجّلت دخول عادي فحسابك موثّق. وإذا لا، اطلب رابط جديد من البرنامج.</p></div><div data-l="en" dir="ltr"><h1>This link expired or was already used</h1><p>Verification links work once and for a limited time. If you can sign in, your account is already verified. If not, ask for a new link from the app.</p></div><p class="err" id="why"></p></section>
+<section class="state" id="s-none"><svg class="mark bad" viewBox="0 0 100 100" aria-hidden="true"><circle class="ring" cx="50" cy="50" r="45"/><path class="x" d="M36 36l28 28M64 36L36 64"/></svg><div data-l="ar" dir="rtl"><h1>الرابط ناقص</h1><p>افتح الرابط من الإيميل اللي وصلك من قلعة كامل بدون تعديل.</p></div><div data-l="en" dir="ltr"><h1>Incomplete link</h1><p>Open the link from the Qalaa email exactly as it came.</p></div></section>
+<p style="margin-top:22px"><div data-l="ar" dir="rtl"><a href="mailto:support@qalaa.org">تحتاج مساعدة؟ support@qalaa.org</a></div><div data-l="en" dir="ltr"><a href="mailto:support@qalaa.org">Need help? support@qalaa.org</a></div></p>
+</div></main>
+<footer><div class="wrap">
+<span data-l="ar"><a href="/">الرئيسية</a> · <a href="/privacy">الخصوصية</a> · <a href="/terms">الشروط</a> · <a href="/refund">الاسترجاع</a> · <a href="mailto:support@qalaa.org">support@qalaa.org</a></span>
+<span data-l="en"><a href="/">Home</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/refund">Refunds</a> · <a href="mailto:support@qalaa.org">support@qalaa.org</a></span>
+</div></footer>
+<script>
+(function(){var TITLE_AR="تم توثيق حسابك",TITLE_EN="Account verified";var SB="https://zwwnxondttdthxojoyxw.supabase.co",KEY="sb_publishable_ygKP8XUQNYxEGrtS1pNbcQ_ZTVwrJty";
+var r=document.documentElement,lb=document.getElementById("lang");
+function L(l){r.lang=l;r.dir=l==="en"?"ltr":"rtl";lb.textContent=l==="en"?"العربية":"English";document.title=(l==="en"?TITLE_EN:TITLE_AR)+" | Qalaa";try{localStorage.setItem("qalaa-lang",l)}catch(e){}}
+var sv="ar";try{sv=localStorage.getItem("qalaa-lang")||"ar"}catch(e){}L(sv);
+lb.addEventListener("click",function(){L(r.lang==="en"?"ar":"en")});
+var q=new URLSearchParams(location.search),h=new URLSearchParams(location.hash.replace(/^#/,""));
+function P(k){return q.get(k)||h.get(k)}
+function show(id){document.querySelectorAll(".state").forEach(function(e){e.classList.toggle("on",e.id===id)})}
+function clean(){try{history.replaceState(null,"",location.pathname)}catch(e){}}
+function api(path,method,body,token){var hd={apikey:KEY,"Content-Type":"application/json"};if(token)hd.Authorization="Bearer "+token;
+return fetch(SB+path,{method:method,headers:hd,body:body?JSON.stringify(body):undefined}).then(function(res){return res.json().catch(function(){return{}}).then(function(j){if(!res.ok){var e=new Error(j.msg||j.error_description||j.message||j.error||res.status);e.code=j.error_code||j.code;throw e}return j})})}
+function expired(e){return /expired|invalid|not found|otp/i.test((e&&e.message||"")+" "+(e&&e.code||""))}
+var th=P("token_hash"),ty=P("type")||"email",err=P("error_description")||P("error");
+var TYPES=["signup","email","email_change","invite","magiclink"];if(TYPES.indexOf(ty)<0)ty="email";
+if(err){clean();document.getElementById("why").textContent=err.replace(/\+/g," ");show("s-bad")}
+else if(th){api("/auth/v1/verify","POST",{type:ty,token_hash:th}).then(function(){clean();show("s-ok")}).catch(function(e){clean();document.getElementById("why").textContent=expired(e)?"":e.message;show("s-bad")})}
+else if(h.get("access_token")){clean();show("s-ok")}
+else show("s-none");
+})();
+</script>
+</body>
+</html>

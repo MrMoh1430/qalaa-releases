@@ -237,8 +237,8 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: 
 
 /* saudi + support + price additions */
 .ksa { display: inline-flex; align-items: center; gap: 10px; margin-top: 18px; padding: 8px 14px 8px 10px; border-radius: 12px; background: color-mix(in srgb, var(--ksa) 14%, transparent); border: 1px solid color-mix(in srgb, var(--ksa) 45%, transparent); font-size: 14.5px; font-weight: 500; }
-.ksa-flag { width: 30px; height: 20px; border-radius: 4px; background: var(--ksa); display: grid; place-items: center; flex: none; }
-.ksa-flag i { width: 16px; height: 2px; background: #fff; border-radius: 2px; box-shadow: 0 -4px 0 -0.5px #fff; }
+.ksa-flag { width: 36px; height: 24px; border-radius: 4px; flex: none; display: block; box-shadow: 0 0 0 1px rgba(255,255,255,.12); }
+.flag-inline { width: 21px; height: 14px; border-radius: 2px; vertical-align: -2px; margin-inline-start: 4px; }
 .ver { font-size: 12px; font-family: var(--f-mono); color: var(--torch); border: 1px solid color-mix(in srgb, var(--torch) 35%, transparent); border-radius: 6px; padding: 1px 7px; margin-inline-start: 8px; }
 .more-games { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .more-games b { font-weight: 500; color: var(--ink-2); font-size: 14px; margin-inline-end: 4px; }
@@ -335,7 +335,7 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
       <span class="eyebrow"><i></i><span data-i="eyebrow">سيرفرك يشتغل على جهازك، مجاناً</span><span class="ver">v1.0.1</span></span>
       <h1 data-i="h1">ابنِ <em>قلعتك</em> وادعُ أصحابك يلعبون فيها</h1>
       <p class="lede" data-i="lede">قلعة تثبّت وتشغّل سيرفرات الألعاب على كمبيوترك بضغطة زر. ماينكرافت، آرك، FiveM، كاونتر سترايك 2 و31 لعبة. بدون أوامر وبدون تعقيد.</p>
-      <div class="ksa"><span class="ksa-flag"><i></i></span><span data-i="ksa">تطبيق سعودي 100% بأيدي مطورين سعوديين</span></div>
+      <div class="ksa"><img class="ksa-flag" src="/ksa-flag.webp" width="36" height="24" alt="علم السعودية"><span data-i="ksa">تطبيق سعودي 100% بأيدي مطورين سعوديين</span></div>
       <div class="cta-row">
         <a class="btn btn-main" href="https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.1.exe" target="_blank" rel="noopener"><svg><use href="#i-win"/></svg><span><span data-i="dlwin">حمّل لويندوز</span><small data-i="dlsub">Windows 10 / 11 · 64-bit · 1.0.1</small></span></a>
         <a class="btn btn-ghost" href="#pricing"><svg><use href="#i-crown"/></svg><span><span data-i="seepro">شوف باقة Pro</span><small data-i="seeprosub">من 10 ر.س أسبوعياً</small></span></a>
@@ -599,7 +599,7 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
 
 <footer>
   <div class="wrap">
-    <span data-i="foot">© 2026 قلعة. تطبيق سعودي 100% 🇸🇦</span>
+    <span><span data-i="foot">© 2026 قلعة. تطبيق سعودي 100%</span><img class="flag-inline" src="/ksa-flag.webp" width="21" height="14" alt=""></span>
     <span class="mono">support@qalaa.org</span>
     <a href="https://discord.gg/rfXA54Bx3k" target="_blank" rel="noopener" class="mono">discord.gg/rfXA54Bx3k</a>
     <span data-i="foot2">أسماء الألعاب علامات تجارية لأصحابها، وقلعة غير تابعة لهم.</span>
@@ -679,7 +679,7 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
     q5: "Which systems does it run on?", a5: "Right now Qalaa runs on Windows 10 and 11 only.",
     endh: "Your castle is ready to build", endp: "Download Qalaa, pick your game, and have your friends join tonight.",
     dlwin2: "Download for Windows", soon2: "Version 1.0.1 · Windows 10 and 11. If SmartScreen warns you, click \u201CMore info\u201D then \u201CRun anyway\u201D.",
-    foot: "© 2026 Qalaa. 100% Saudi app 🇸🇦", foot2: "Game names are trademarks of their owners. Qalaa is not affiliated with them.",
+    foot: "© 2026 Qalaa. 100% Saudi app", foot2: "Game names are trademarks of their owners. Qalaa is not affiliated with them.",
     altshot: "A Minecraft server dashboard in Qalaa: status, memory, players and console", altphone: "Phone control panel", lgp: "Privacy policy", lgt: "Terms", lgr: "Refund policy"
   };
   var nodes = document.querySelectorAll("[data-i]");

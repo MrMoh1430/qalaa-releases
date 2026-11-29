@@ -1,17 +1,17 @@
 {
   "builds": [
     {
-      "version": "1.0.2",
+      "version": "1.0.3",
       "platform": "win32",
-      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.2.exe",
-      "sha256": "8430c7f94a47cd2d4d07c2e41d3370ea0f3875412318f0b395a23f793f504c41",
-      "size": 91361418,
-      "date": "2026-11-29T19:09:07.574Z",
+      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.3.exe",
+      "sha256": "12bbc943bcaa8c68c3eba53c14f617babb02dd3fb2dc8c13814035c5346b0536",
+      "size": 91391531,
+      "date": "2026-11-29T23:00:22.427Z",
       "notes": {
-        "ar": "• شريط تمرير جديد فخم بلون الثيم حقك: بدون أسهم، يلمع لما تمرر عليه، ويتغير مع كل ثيم ولعبة\n• رابط ديسكورد قلعة الجديد (القديم انتهى)، والرابط صار يتحدث تلقائي من غير ما تحتاج تحديث",
-        "en": "• New luxury scrollbar in your theme color: no arrows, glows on hover, follows every theme and game look\n• New Qalaa Discord invite (the old one expired), and the link now updates by itself without an app update"
+        "ar": "• خطة برو يومية: المالك يسوي مفتاح من يوم إلى 30 يوم\n• سجل مفاتيح مشترك: تشوف مين سوّى كل مفتاح ومين لغاه\n• رتبة خدمة العملاء: تنعطى برمز، وتقدر تسوي مفاتيح لين 30 يوم وتلغيها وتشوف بلاغات العملاء\n• رقم عميل خاص لكل حساب (8 أرقام)، اذكره للدعم بدل الإيميل\n• التسجيل صار بالإيميل بس، والاسم الحقيقي إجباري (بدون أرقام ولا أسماء وهمية)\n• زر «بلّغ عن مشكلة»: يرسل للدعم نسختك وآخر سطور الكونسول تلقائي\n• صفحة «وش الجديد» بعد كل تحديث\n• جولة سريعة 3 خطوات لأول مرة\n• اختصارات: Ctrl+N سيرفر جديد، Ctrl+H الرئيسية، Ctrl+, الإعدادات، Ctrl+/ كل الاختصارات\n• صوت خفيف لما يدخل لاعب (تقدر تطفيه)\n• وضع التوفير: السيرفر يستهلك أقل من جهازك لما ما فيه لاعبين، ويرجع بكامل قوته أول ما يدخل أحد",
+        "en": "• Daily Pro plan: owners can make keys from 1 to 30 days\n• Shared key log: see who made each key and who cancelled it\n• Customer support role: given by a code, can make keys up to 30 days, cancel them and read customer reports\n• Every account gets its own customer ID (8 digits) to give support instead of the email\n• Sign up with email only, and a real name is required (no numbers or made-up names)\n• \"Report a problem\" button: sends support your version and the last console lines\n• \"What's new\" page after every update\n• A quick 3-step tour on first start\n• Shortcuts: Ctrl+N new server, Ctrl+H home, Ctrl+, settings, Ctrl+/ all shortcuts\n• A soft sound when a player joins (you can turn it off)\n• Power saving: a server with no players uses less of your PC and gets full speed back the moment someone joins"
       },
-      "sig": "FyocC3jWO-WGiAkHZ3iHWoko8LfMf5Ezp14a3yFUIvFKd_DhsmjDcrNbCA22AfCKjZqmAMWa9l6BIdZeBvEwBA"
+      "sig": "OP3-B7MbAv0rg5mibvPFM6byNuVM0eRfK9x2LNucOAKyRVhdHEJIlLZ2Off2CrfXo7dnPYLGo4D3XHDsX72aBg"
     }
   ]
 }

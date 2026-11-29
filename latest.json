@@ -1,17 +1,17 @@
 {
   "builds": [
     {
-      "version": "1.0.1",
+      "version": "1.0.2",
       "platform": "win32",
-      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.1.exe",
-      "sha256": "4f0ffc514671bf7381408e1e638a5c937c62ed789cc9adde189dab5daf735474",
-      "size": 91381628,
-      "date": "2026-11-29T01:02:31.982Z",
+      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.2.exe",
+      "sha256": "8430c7f94a47cd2d4d07c2e41d3370ea0f3875412318f0b395a23f793f504c41",
+      "size": 91361418,
+      "date": "2026-11-29T19:09:07.574Z",
       "notes": {
-        "ar": "• إصلاح تداخل العناصر في إعدادات التطبيق (رمز الجوال والأزرار)\n• ترتيب صفحة الاشتراك: التجربة المجانية فوق، وقائمة الميزات صارت عمودين: مجاني و Pro\n• المحتوى ما يختفي تحت مشغّل الموسيقى\n• الأزرار الطويلة تنكسر لسطرين بدل ما تطلع برا البطاقة\n\n🏰 قلعة 1.0: أكبر تحديث\n• صفحة \"الذكي\" لكل سيرفر: حارس السيرفر، آلة الزمن (ترجع العالم لأي ساعة)، نوم السيرفر لكل الألعاب، تحديث وهو فاضي، أيام وساعات التشغيل، وايب Rust وماينكرافت، لاعبين VIP، ترحيب وإعلانات، كلمة سر أسبوعية، ربط الشات بالديسكورد، تنبيهات الرام والمعالج\n• إحصائيات ٣٠ يوم وتقرير شهري PDF، ومستشار الأداء، وسجل الإعدادات مع زر تراجع\n• مودباكات ماينكرافت بضغطة، فحص تحديث المودات، مكتبة عوالم، وستيم ووركشوب بزر \"أضف للسيرفر\" (Zomboid و GMod و CS2 و DST و Unturned)\n• قائمة سيرفرات قلعة العامة، صفحة مشاركة مخصصة مع تصويت، وقوالب إعدادات\n• خادم القلعة صار يسوي الأشياء عنك بزر تأكيد ويفهم الرسائل الصوتية\n• فحص سرعة النت ودليل راوترات STC وموبايلي وزين\n• وضع اللعب، نسخة ثانية للنسخ على قرص ثاني، ودجت سطح المكتب، قناة حالة في الديسكورد\n• التحقق بخطوتين للأصدقاء، دور مختلف لكل سيرفر، تنبيه إذا أحد كتب كلمة سر غلط\n• إصلاح ربط الجوال بالـ QR (يشتغل من أول مسحة)، وزر دعم ديسكورد\n• رمضان والعيد، وخلفية متحركة للمشتركين، وتجربة Pro مجانية ٣ أيام للحسابات الجديدة\n• 13 لعبة جديدة: Counter-Strike 2 و Team Fortress 2 و Left 4 Dead 2 و Don't Starve Together و Conan Exiles و Core Keeper و Insurgency: Sandstorm و Soulmask و Abiotic Factor و Barotrauma و Killing Floor 2 و Necesse و Squad\n• صور حقيقية للألعاب في كل مكان\n• شاشة إضافة سيرفر جديدة: بحث وتصنيفات وصور\n• لوحة جهازك في الرئيسية: المعالج والرام والتخزين مباشر\n• مركز إشعارات 🔔 لكل اللي صار في سيرفراتك\n• متجر مودات BeamNG داخل قلعة: أي مود تنزله ينضاف للسيرفر تلقائي\n• تشغيل وإيقاف مودات BeamNG، ورفع ملف zip، وخرائط المودات بضغطة",
-        "en": "• Fixed overlapping items in App settings (phone QR and buttons)\n• Tidier plan page: free trial on top, feature list in two columns (Free and Pro)\n• Content no longer hides under the music player\n• Long buttons wrap instead of spilling out of their card\n\n🏰 Qalaa 1.0: the biggest update\n• A Smart tab on every server: server guardian, time machine (back to any hour), sleep when empty for every game, update when empty, running days and hours, Rust and Minecraft wipes, VIP players, welcome and announcements, weekly join password, in-game chat linked with Discord, RAM and CPU alerts\n• 30-day stats and a monthly PDF report, performance advisor, settings history with undo\n• One-click Minecraft modpacks, mod update checks, world library, and Steam Workshop with an \"Add to server\" button (Zomboid, GMod, CS2, DST, Unturned)\n• The public Qalaa server list, a custom share page with a vote, and settings templates\n• The Castle Servant can now do things for you (you confirm with a button) and understands voice messages\n• Internet speed test and a guide for STC, Mobily and Zain routers\n• Game mode, a second backup drive, desktop widget, Discord live status channel\n• Two-step sign-in for friends, a role per server, alerts on wrong passwords\n• Phone QR pairing fixed (works on the first scan), and a Discord support button\n• Ramadan and Eid looks, an animated background for subscribers, and a free 3-day Pro trial for new accounts\n• 13 new games: Counter-Strike 2, Team Fortress 2, Left 4 Dead 2, Don't Starve Together, Conan Exiles, Core Keeper, Insurgency: Sandstorm, Soulmask, Abiotic Factor, Barotrauma, Killing Floor 2, Necesse, Squad\n• Real game pictures everywhere\n• New Add server screen with search, genres and pictures\n• Your PC on Home: live CPU, RAM and disk\n• Notification center 🔔 for everything that happens on your servers\n• BeamNG mod store inside Qalaa: every download goes to the server\n• Turn BeamNG mods on/off, upload a zip, use mod maps in one click"
+        "ar": "• شريط تمرير جديد فخم بلون الثيم حقك: بدون أسهم، يلمع لما تمرر عليه، ويتغير مع كل ثيم ولعبة\n• رابط ديسكورد قلعة الجديد (القديم انتهى)، والرابط صار يتحدث تلقائي من غير ما تحتاج تحديث",
+        "en": "• New luxury scrollbar in your theme color: no arrows, glows on hover, follows every theme and game look\n• New Qalaa Discord invite (the old one expired), and the link now updates by itself without an app update"
       },
-      "sig": "yHSGuRQpGYncQUHBIBKHKMiyLZjqYzL6CiYarcwvEukRJtTQQ8ur5rtVRg7H4D5hiMnT3oPlEtTvKipAoir_BA"
+      "sig": "FyocC3jWO-WGiAkHZ3iHWoko8LfMf5Ezp14a3yFUIvFKd_DhsmjDcrNbCA22AfCKjZqmAMWa9l6BIdZeBvEwBA"
     }
   ]
 }

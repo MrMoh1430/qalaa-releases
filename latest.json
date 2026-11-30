@@ -1,17 +1,17 @@
 {
   "builds": [
     {
-      "version": "1.0.4",
+      "version": "1.0.5",
       "platform": "win32",
-      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.4.exe",
-      "sha256": "bac9e7b29d98becbcc4aaf47dbbce37b18f88382a1232442a0de8c5e8bf5b97b",
-      "size": 91450129,
-      "date": "2026-11-29T23:45:16.860Z",
+      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.5.exe",
+      "sha256": "ff13d24cef42049774993544870a41f5048c5158ce80209b402ecf7591f6d3dd",
+      "size": 91380770,
+      "date": "2026-11-30T00:05:38.082Z",
       "notes": {
-        "ar": "• زر «نسيت كلمة المرور؟» في صفحة الدخول: يجيك رابط على إيميلك تغيّر فيه كلمة المرور",
-        "en": "• \"Forgot password?\" on the sign-in page: get a link by email to set a new password"
+        "ar": "• إصلاحات أمان: حماية أقوى لجهازك وسيرفراتك\n• إعدادات التشغيل الإضافية ما تقبل رموز ممكن تشغّل أوامر (& | < > ^ % \")\n• صديق برتبة مشرف ما يقدر يعدّل ملف التشغيل (start.bat)، صاحب الجهاز بس",
+        "en": "• Security fixes: stronger protection for your PC and servers\n• Extra launch settings no longer accept symbols that could run commands (& | < > ^ % \")\n• A friend with the admin role can no longer edit the start script (start.bat); only the PC owner can"
       },
-      "sig": "lmyN_VhD2WfLrKkqPMOccON033ptUT3KVPynf-sXZ8oOhIiEREVuheklhixtdJW97rEkP9P1c4srrgHIs-9zDQ"
+      "sig": "ZL-EBC7vTZHuEH98fw7k3kfc_0PL_xT3QW7LOYI7s7Avz8yPR_Mzy354Pds6Xzk06D4bFnnGsKHONhSr16jjCw"
     }
   ]
 }

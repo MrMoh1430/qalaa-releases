@@ -1,5 +1,5 @@
 // Qalaa phone app service worker: keeps the app shell for offline start and shows alerts from your PC.
-const VERSION = 'qalaa-app-1.0.6';
+const VERSION = 'qalaa-app-1.0.6b';
 const SHELL = ['/app/', '/app/app.css', '/app/app.js', '/app/vendor/supabase-2.118.0.js', '/app/manifest.webmanifest', '/app/icon-192.png', '/app/icon-512.png', '/app/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {

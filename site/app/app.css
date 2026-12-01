@@ -65,6 +65,14 @@ h1, h2, h3 { font-family: "Reem Kufi", "Readex Pro", sans-serif; font-weight: 70
 .srv::after { content: ""; position: absolute; inset: 0; background: radial-gradient(120% 80% at 100% 0%, color-mix(in srgb, var(--c, var(--torch)) 14%, transparent), transparent 60%); pointer-events: none; }
 html[dir=rtl] .srv::after { background: radial-gradient(120% 80% at 0% 0%, color-mix(in srgb, var(--c, var(--torch)) 14%, transparent), transparent 60%); }
 .srv > * { position: relative; z-index: 1; }
+.art { margin: -14px -14px 0; height: 104px; overflow: hidden; position: relative; background: color-mix(in srgb, var(--c, var(--torch)) 25%, var(--card2)); }
+.art img, .art svg { width: 100%; height: 100%; object-fit: cover; display: block; animation: artIn .5s both; }
+.art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 35%, var(--card) 100%); }
+.art.big { margin: 0 -16px; height: 150px; }
+.art.big::after { background: linear-gradient(180deg, transparent 45%, var(--bg2) 100%); }
+.art.none { display: none; }
+.srv.has-art > .row:nth-child(2) { margin-top: -26px; }
+@keyframes artIn { from { opacity: 0; transform: scale(1.04); } }
 .gicon { width: 42px; height: 42px; border-radius: 12px; flex: none; display: grid; place-items: center; font: 700 15px "Reem Kufi", sans-serif; color: #071016; background: var(--c, var(--torch)); box-shadow: 0 6px 18px color-mix(in srgb, var(--c, var(--torch)) 35%, transparent); }
 .srv-name { font-weight: 600; font-size: 16px; direction: ltr; text-align: start; unicode-bidi: plaintext; }
 .srv-game { color: var(--ink3); font-size: 12.5px; }

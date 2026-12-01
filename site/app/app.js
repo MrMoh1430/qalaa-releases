@@ -216,7 +216,7 @@
         ${tabBtn('more', 'more', L('حسابي', 'Account'))}
       </nav>`;
     $$('.tabs button').forEach((b) => (b.onclick = () => { S.tab = b.dataset.tab; window.scrollTo(0, 0); if (S.tab === 'alerts') loadInbox(); if (S.tab === 'team') loadTeam(); render(); }));
-    bind();
+    bind(); fixArt(app);
     if (S.sheetServer) refreshServerSheet();
     window.scrollTo(0, keepScroll);
   }
@@ -273,6 +273,25 @@
   const upFor = (t) => { if (!t) return ''; const m = Math.floor((Date.now() - t) / 60000); const h = Math.floor(m / 60); return h ? L(`${h} س ${m % 60} د`, `${h}h ${m % 60}m`) : L(`${m} د`, `${m}m`); };
   const gb = (b) => (b / 1073741824).toFixed(1);
   const initials = (s) => String(s || '?').replace(/[^A-Za-z0-9]/g, '').slice(0, 2).toUpperCase() || 'Q';
+  // Game pictures: Steam store art, loaded by the phone straight from Steam's image servers (same art the PC app shows).
+  const STEAM = { 'ark-sa': 2399830, 'ark-se': 346110, sotf: 1326470, valheim: 892970, rust: 252490, palworld: 1623730, zomboid: 108600, terraria: 105600, gmod: 4000, fivem: 271590, gtasa: 12120, beammp: 284160, sdtd: 251570, satisfactory: 526870, enshrouded: 1203620, vrising: 1604030, unturned: 304930, cs2: 730, tf2: 440, l4d2: 550, dst: 322330, conan: 440900, sandstorm: 581320, soulmask: 2646460, abiotic: 427410, corekeeper: 1621690, barotrauma: 602960, kf2: 232090, necesse: 1169040, squad: 393380 };
+  const artUrl = (s) => { const id = Number(s.art) || STEAM[s.gameId]; return id > 0 && id < 1e8 ? `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${id}/header.jpg` : null; };
+  // Games with no Steam picture (like Minecraft) get an original drawn blocky landscape in the game's colour.
+  const scene = (s) => {
+    const c = safeColor(s.color); let seed = 0; for (const ch of String(s.gameId || s.name)) seed = (seed * 31 + ch.charCodeAt(0)) >>> 0;
+    const rnd = () => ((seed = (seed * 1103515245 + 12345) >>> 0) / 4294967296);
+    let h = 3, cols = '';
+    for (let x = 0; x < 23; x++) {
+      h = Math.max(2, Math.min(5, h + Math.round(rnd() * 2 - 1)));
+      const top = 215 - h * 20;
+      cols += `<rect x="${x * 20}" y="${top}" width="20" height="20" fill="${c}"/><rect x="${x * 20}" y="${top + 20}" width="20" height="${h * 20}" fill="url(#dirt)"/>`;
+      if (rnd() > 0.83) cols += `<rect x="${x * 20 + 7}" y="${top - 36}" width="6" height="36" fill="#5b3a1e"/><rect x="${x * 20 - 10}" y="${top - 66}" width="40" height="36" fill="${c}" opacity=".85"/>`;
+    }
+    const cloud = (x, y) => `<rect x="${x}" y="${y}" width="60" height="14" fill="#fff" opacity=".18"/><rect x="${x + 14}" y="${y - 10}" width="30" height="10" fill="#fff" opacity=".18"/>`;
+    return `<svg viewBox="0 0 460 215" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1b2e"/><stop offset="1" stop-color="${c}" stop-opacity=".45"/></linearGradient><linearGradient id="dirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b4526"/><stop offset="1" stop-color="#2a1a0e"/></linearGradient></defs><rect width="460" height="215" fill="url(#sky)"/><rect x="360" y="28" width="34" height="34" fill="#ffe9a8" opacity=".85"/>${cloud(40, 44)}${cloud(220, 30)}${cols}</svg>`;
+  };
+  const banner = (s, big) => { const u = artUrl(s); return `<div class="art${big ? ' big' : ''}">${u ? `<img src="${u}" data-g="${esc(s.gameId)}" data-c="${esc(safeColor(s.color))}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : scene(s)}</div>`; };
+  const fixArt = (root) => $$('.art img', root).forEach((img) => { const bad = () => { const a = img.closest('.art'); if (a) a.innerHTML = scene({ gameId: img.dataset.g, color: img.dataset.c }); }; if (img.complete && !img.naturalWidth) bad(); else img.addEventListener('error', bad, { once: true }); });
   const safeColor = (c) => (/^#[0-9a-fA-F]{3,8}$/.test(String(c || '')) ? c : '#2ee6c0');
 
   function serversPage() {
@@ -306,8 +325,8 @@
     const on = st === 'online'; const off = ['offline', 'crashed', 'sleeping'].includes(st);
     const n = (s.players || []).length;
     const pct = s.progress && s.progress.pct != null ? Math.max(0, Math.min(100, Number(s.progress.pct) || 0)) : null;
-    return `<article class="srv" style="--c:${safeColor(s.color)}" data-open="${esc(pc.id)}|${esc(s.id)}">
-      <div class="row"><div class="gicon">${esc(initials(s.gameName))}</div><div class="grow"><div class="srv-name ellipsis">${esc(s.name)}</div><div class="srv-game ellipsis">${esc(s.gameName || '')}</div></div><span class="pill ${esc(st)}"><span class="dot"></span>${stLabel(st)}</span></div>
+    return `<article class="srv has-art" style="--c:${safeColor(s.color)}" data-open="${esc(pc.id)}|${esc(s.id)}">${banner(s)}
+      <div class="row"><div class="gtile" hidden><div class="gicon">${esc(initials(s.gameName))}</div></div><div class="grow"><div class="srv-name ellipsis">${esc(s.name)}</div><div class="srv-game ellipsis">${esc(s.gameName || '')}</div></div><span class="pill ${esc(st)}"><span class="dot"></span>${stLabel(st)}</span></div>
       ${pct != null && busyStatus(st) ? `<div class="progress"><i style="width:${pct}%"></i></div>` : ''}
       ${on ? `<div class="stats">${s.playerSupport ? `<span>${icon('users')}${n} ${L(n === 1 ? 'لاعب' : 'لاعبين', n === 1 ? 'player' : 'players')}</span>` : ''}${s.startedAt ? `<span>${icon('clock')}${upFor(s.startedAt)}</span>` : ''}${s.cpu != null ? `<span>${icon('cpu')}${Math.round(s.cpu)}%</span>` : ''}</div>` : ''}
       ${pc.online && s.installed !== false && s.supported !== false ? `<div class="actions">
@@ -361,7 +380,8 @@
     const st = pc.online ? s.status : 'unknown';
     const players = s.players || [];
     box.innerHTML = `<div class="stack">
-      <div class="row"><div class="gicon" style="--c:${safeColor(s.color)}">${esc(initials(s.gameName))}</div><div class="grow"><h2 class="srv-name ellipsis">${esc(s.name)}</h2><div class="srv-game">${esc(s.gameName || '')} · ${esc(pc.name)}</div></div><span class="pill ${esc(st)}"><span class="dot"></span>${stLabel(st)}</span></div>
+      ${banner(s, true)}
+      <div class="row"><div class="gtile" hidden><div class="gicon" style="--c:${safeColor(s.color)}">${esc(initials(s.gameName))}</div></div><div class="grow"><h2 class="srv-name ellipsis">${esc(s.name)}</h2><div class="srv-game">${esc(s.gameName || '')} · ${esc(pc.name)}</div></div><span class="pill ${esc(st)}"><span class="dot"></span>${stLabel(st)}</span></div>
       ${st === 'online' ? `<div class="stats">${s.startedAt ? `<span>${icon('clock')}${L('شغال من', 'Up for')} ${upFor(s.startedAt)}</span>` : ''}${s.port ? `<span class="mono">:${esc(s.port)}</span>` : ''}</div>` : ''}
       ${s.playerSupport && st === 'online' ? `<div class="section-title">${icon('users')} ${L('اللاعبين', 'Players')} (${players.length})</div>
         <div class="card tight list">${players.length ? players.map((p) => `<div class="li"><div class="avatar">${esc(String(p.name || '?').slice(0, 1).toUpperCase())}</div><div class="grow"><div class="ellipsis" dir="auto">${esc(p.name)}</div>${p.since ? `<div class="dim">${L('داخل من', 'Playing for')} ${upFor(p.since)}</div>` : ''}</div>${s.canKick ? `<button class="btn sm stop" data-kick="${esc(p.id || p.name)}" data-name="${esc(p.name)}">${icon('kick')}${L('طرد', 'Kick')}</button>` : ''}</div>`).join('') : `<div class="dim" style="padding:8px 2px">${L('ما فيه أحد داخل الحين.', 'Nobody is playing right now.')}</div>`}</div>` : ''}
@@ -372,6 +392,7 @@
         ${st === 'online' ? `<button class="btn" data-sact="restart">${icon('restart')}${L('إعادة تشغيل', 'Restart')}</button>` : ''}</div>` : ''}
       <div class="dim">${L('الكونسول والملفات والإعدادات من الكمبيوتر بس، عشان الأمان.', 'Console, files and settings stay on the PC, for safety.')}</div>
     </div>`;
+    fixArt(box);
     $$('[data-sact]', box).forEach((b) => (b.onclick = () => { const { pcId, sid } = S.sheetServer; power(b, pcId, sid, b.dataset.sact); }));
     if ($('#ssAnn', box)) $('#ssAnn', box).onclick = () => announceSheet(S.sheetServer.pcId, S.sheetServer.sid);
     $$('[data-kick]', box).forEach((b) => (b.onclick = async () => {

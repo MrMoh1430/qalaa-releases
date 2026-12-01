@@ -4,14 +4,14 @@
       "version": "1.0.6",
       "platform": "win32",
       "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.6.exe",
-      "sha256": "b1b0510d7ef28cd15f4996de99e57e5cf9da71bb6e3ca410cd44d596d2140be4",
-      "size": 92144020,
-      "date": "2026-12-01T01:38:51.268Z",
+      "sha256": "5031a95fbfd43205f4ccd749a89392da5e263bbf8924443536341f21ef3b174e",
+      "size": 92147315,
+      "date": "2026-12-01T01:46:57.341Z",
       "notes": {
-        "ar": "• تطبيق قلعة للجوال: افتح qalaa.org/app وسجّل بنفس حسابك، وتقدر تشغّل سيرفراتك وتطفّيها وتشوف اللاعبين من أي مكان بدون فتح بورتات\n• تنبيهات حقيقية على الجوال لما السيرفر يطيح أو لاعب يدخل\n• طرد لاعب وإرسال رسالة للسيرفر من الجوال\n• بطاقة جديدة في الإعدادات فيها كود تمسحه بالجوال",
-        "en": "• Qalaa phone app: open qalaa.org/app, sign in with the same account, and start, stop and watch your servers from anywhere with no port forwarding\n• Real phone alerts when a server crashes or a player joins\n• Kick a player and message the server from your phone\n• New card in Settings with a code to scan with your phone"
+        "ar": "• تطبيق قلعة للجوال: افتح qalaa.org/app وسجّل بنفس حسابك، وتقدر تشغّل سيرفراتك وتطفّيها وتشوف اللاعبين من أي مكان بدون فتح بورتات\n• تنبيهات حقيقية على الجوال لما السيرفر يطيح أو لاعب يدخل\n• طرد لاعب وإرسال رسالة للسيرفر من الجوال\n• بطاقة جديدة في الإعدادات فيها كود تمسحه بالجوال\n• شريط عنوان جديد بتصميم قلعة",
+        "en": "• Qalaa phone app: open qalaa.org/app, sign in with the same account, and start, stop and watch your servers from anywhere with no port forwarding\n• Real phone alerts when a server crashes or a player joins\n• Kick a player and message the server from your phone\n• New card in Settings with a code to scan with your phone\n• New Qalaa-styled window title bar"
       },
-      "sig": "icG0NyhDJnTu-mIOuvqgu5FSaflC8oMeNLaMc2PKOIN3m_WGoGkT0MaFnZNDKNUrM8lbeM-6vchHBxN2XWUwAw"
+      "sig": "ZZoH0352OfVyPQ2AD_bYkM8CTUhM4lHbiRRZ0cGjl7JACf3XpQT93D0R5hUPpddh6gs0RSuWObcsnbUd_rU7DA"
     }
   ]
 }

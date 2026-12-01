@@ -71,6 +71,10 @@
     if (/not confirmed/i.test(m)) return L('افتح رابط التأكيد اللي وصلك على الإيميل أول.', 'Open the confirmation link in your email first.');
     if (/team only/i.test(m)) return L('هذي لفريق قلعة بس.', 'This is for the Qalaa team only.');
     if (/only owners can cancel lifetime/i.test(m)) return L('مفاتيح مدى الحياة يلغيها المالك بس.', 'Only owners can cancel lifetime keys.');
+    if (/email not set up/i.test(m)) return L('الإرسال من support@qalaa.org مو مفعّل للحين (يحتاج مفتاح Resend في Supabase).', 'Sending from support@qalaa.org is not set up yet (needs the Resend key in Supabase).');
+    if (/not a customer email/i.test(m)) return L('هذا الإيميل مو لعميل عندنا.', 'This email does not belong to a customer.');
+    if (/too many emails/i.test(m)) return L('أرسلت إيميلات كثير. انتظر شوي.', 'You sent many emails. Wait a bit.');
+    if (/write the message/i.test(m)) return L('اكتب الرسالة أول.', 'Write the message first.');
     if (/not in the log/i.test(m)) return L('هذا المفتاح مو في السجل.', 'This key is not in the log.');
     if (/failed to fetch|network|load failed/i.test(m)) return L('ما فيه اتصال بالإنترنت.', 'No internet connection.');
     if (/could not find the function|schema cache/i.test(m)) return L('قاعدة البيانات تحتاج تحديث.', 'The database needs an update.');
@@ -114,7 +118,7 @@
       if (!p || p.kind !== 'pc' || typeof p.pc !== 'string') continue;
       seen.add(p.pc);
       const was = S.pcs[p.pc];
-      const pc = S.pcs[p.pc] = { ...(was || { servers: [] }), id: p.pc, name: String(p.name || 'PC').slice(0, 40), ver: p.ver, online: true, lastSeen: Date.now() };
+      const pc = S.pcs[p.pc] = { ...(was || { servers: [] }), id: p.pc, name: String(p.name || 'PC').slice(0, 40), ver: p.ver, keys: p.keys === 'owner' || p.keys === 'support' ? p.keys : null, online: true, lastSeen: Date.now() };
       if (!was || !was.online) { ask(pc.id, 'state').then((d) => onState({ pc: pc.id, ...d })).catch(() => {}); syncPush(pc.id); }
     }
     for (const pc of Object.values(S.pcs)) if (!seen.has(pc.id) && pc.online) { pc.online = false; pc.lastSeen = Date.now(); }
@@ -460,21 +464,22 @@
       body = `<label class="switch"><input type="checkbox" id="showClosed" ${S.showClosed ? 'checked' : ''}><span class="track"></span><span>${L('أظهر المقفلة', 'Show closed')}</span></label>
         ${list.length ? list.map((r) => `<div class="card stack"><div class="row"><div class="grow"><b dir="auto">${esc(r.name || '?')}</b> <span class="dim mono">${esc(r.cid || '')}</span><div class="dim">${fmtDate(r.created_at)} · ${esc(r.version || '')}</div></div><span class="tag ${r.status === 'open' ? 'red' : 'green'}">${r.status === 'open' ? L('مفتوح', 'Open') : L('مقفل', 'Closed')}</span></div>
           <div dir="auto" style="white-space:pre-wrap;word-break:break-word">${esc(String(r.message || '').slice(0, 600))}</div>
-          <div class="actions">${r.email ? `<a class="btn sm" href="mailto:${esc(r.email)}">${icon('mail')}${L('رد بالإيميل', 'Reply by email')}</a>` : ''}<button class="btn sm ${r.status === 'open' ? 'go' : ''}" data-rep="${esc(r.id)}" data-open="${r.status === 'open' ? 1 : 0}">${r.status === 'open' ? icon('check') + L('قفل البلاغ', 'Close') : L('أعد فتحه', 'Reopen')}</button></div></div>`).join('')
+          <div class="actions">${r.email ? `<button class="btn sm" data-mail="${esc(r.email)}" data-name="${esc(r.name || '')}" data-rid="${esc(r.id)}">${icon('mail')}${L('رد بالإيميل', 'Reply by email')}</button>` : ''}<button class="btn sm ${r.status === 'open' ? 'go' : ''}" data-rep="${esc(r.id)}" data-open="${r.status === 'open' ? 1 : 0}">${r.status === 'open' ? icon('check') + L('قفل البلاغ', 'Close') : L('أعد فتحه', 'Reopen')}</button></div></div>`).join('')
           : `<div class="card empty">${icon('check')}<div>${S.teamLoading ? L('جاري التحميل...', 'Loading...') : L('ما فيه بلاغات مفتوحة 👌', 'No open reports 👌')}</div></div>`}`;
     } else if (S.teamTab === 'customers') {
       const list = S.customers || [];
       body = `<form class="row" id="cf"><input class="in grow" id="q" placeholder="${L('رقم العميل أو الإيميل', 'Customer ID or email')}" dir="ltr" autocomplete="off" value="${esc(S.custQ || '')}"><button class="btn primary icon" aria-label="${L('بحث', 'Search')}">${icon('search')}</button></form>
         ${list.map((c) => { const pro = c.pro_until && Date.parse(c.pro_until) > Date.now(); return `<div class="card stack"><div class="row"><div class="avatar">${esc(String(c.name || '?').slice(0, 1))}</div><div class="grow"><b dir="auto">${esc(c.name || '?')}</b><div class="dim mono ellipsis">${esc(c.email || '')}</div></div>${pro ? '<span class="pill gold">Pro</span>' : `<span class="tag">${L('مجاني', 'Free')}</span>`}</div>
-          <div class="dim">${L('رقم العميل', 'Customer ID')}: <span class="mono">${esc(c.cid || '-')}</span> · ${L('سجّل', 'Joined')} ${fmtDate(c.created_at)}${c.last_sign_in ? ` · ${L('آخر دخول', 'Last sign-in')} ${fmtDate(c.last_sign_in)}` : ''}${pro ? ` · Pro ${L('إلى', 'until')} ${fmtDate(c.pro_until)}` : ''}</div></div>`; }).join('')}
+          <div class="dim">${L('رقم العميل', 'Customer ID')}: <span class="mono">${esc(c.cid || '-')}</span> · ${L('سجّل', 'Joined')} ${fmtDate(c.created_at)}${c.last_sign_in ? ` · ${L('آخر دخول', 'Last sign-in')} ${fmtDate(c.last_sign_in)}` : ''}${pro ? ` · Pro ${L('إلى', 'until')} ${fmtDate(c.pro_until)}` : ''}</div>
+          <div class="actions">${c.email ? `<button class="btn sm" data-mail="${esc(c.email)}" data-name="${esc(c.name || '')}">${icon('mail')}${L('راسله', 'Email')}</button>` : ''}<button class="btn sm" data-newkey="${esc(c.cid || c.email || '')}" data-name="${esc(c.name || '')}">${icon('key')}${L('سوّ له مفتاح', 'Make a key')}</button></div></div>`; }).join('')}
         ${S.custQ && !list.length && !S.teamLoading ? `<div class="card dim">${L('ما لقينا أحد.', 'Nobody found.')}</div>` : ''}`;
     } else {
       const q = String(S.keyQ || '').toLowerCase();
       const list = (S.keys || []).filter((k) => !q || [k.key_id, k.buyer, k.acct, k.note, k.by_name].some((x) => String(x || '').toLowerCase().includes(q))).slice(0, 100);
       body = `<input class="in" id="kq" placeholder="${L('ابحث باسم المشتري أو رقم المفتاح', 'Search buyer or key id')}" value="${esc(S.keyQ || '')}" autocomplete="off">
-        <div class="dim">${L('إصدار مفاتيح جديدة من الكمبيوتر بس (يحتاج مفتاح التوقيع). من هنا تقدر تلغي مفتاح أو ترجعه.', 'New keys are made on the PC only (they need the signing key). Here you can cancel a key or bring it back.')}</div>
+        <button class="btn primary block" data-newkey="">${icon('key')}${L('مفتاح جديد', 'New key')}</button>
         ${list.map((k) => { const life = !k.days; const can = S.staff.role === 'owner' || !life; return `<div class="card tight stack"><div class="row"><div class="grow"><b dir="auto">${esc(k.buyer || '?')}</b> <span class="dim">${life ? L('مدى الحياة', 'Lifetime') : `${esc(k.days)} ${L('يوم', 'days')}`}</span><div class="dim mono ellipsis">${esc(k.key_id)}</div><div class="dim">${fmtDate(k.created_at)} · ${L('من', 'by')} ${esc(k.by_name || '?')}</div></div>${k.revoked ? `<span class="tag red">${L('ملغي', 'Cancelled')}</span>` : `<span class="tag green">${L('شغال', 'Active')}</span>`}</div>
-          ${can ? `<button class="btn sm ${k.revoked ? '' : 'stop'}" data-key="${esc(k.key_id)}" data-undo="${k.revoked ? 1 : 0}" data-buyer="${esc(k.buyer || '')}">${k.revoked ? L('رجّع المفتاح', 'Bring back') : L('إلغاء المفتاح', 'Cancel key')}</button>` : ''}</div>`; }).join('') || `<div class="card dim">${S.teamLoading ? L('جاري التحميل...', 'Loading...') : L('ما فيه مفاتيح.', 'No keys.')}</div>`}`;
+          ${can ? `<button class="btn sm ${k.revoked ? '' : 'stop'}" data-key="${esc(k.key_id)}" data-undo="${k.revoked ? 1 : 0}" data-buyer="${esc(k.buyer || '')}">${k.revoked ? L('رجّع المفتاح', 'Bring back') : L('حذف المفتاح', 'Delete key')}</button>` : ''}</div>`; }).join('') || `<div class="card dim">${S.teamLoading ? L('جاري التحميل...', 'Loading...') : L('ما فيه مفاتيح.', 'No keys.')}</div>`}`;
     }
     return `<header class="top"><div class="grow"><h1>${L('فريق قلعة', 'Qalaa team')}</h1><div class="sub">${esc(S.staff.name || '')} · ${role}</div></div><button class="btn icon ghost" id="teamRefresh" aria-label="${L('تحديث', 'Refresh')}">${icon('refresh')}</button></header>
       <main class="page fade-in"><div class="seg">${[['reports', L('البلاغات', 'Reports')], ['customers', L('العملاء', 'Customers')], ['keys', L('المفاتيح', 'Keys')]].map(([k, n]) => `<button data-tt="${k}" class="${S.teamTab === k ? 'on' : ''}">${n}</button>`).join('')}</div>${body}</main>`;
@@ -486,11 +491,96 @@
     $$('[data-rep]').forEach((b) => (b.onclick = () => busy(b, async () => { await rpc('qalaa_report_close', { p_id: Number(b.dataset.rep), p_reopen: b.dataset.open !== '1' }); toast(L('تم ✓', 'Done ✓'), 'ok'); await loadTeam(); })));
     if ($('#cf')) $('#cf').onsubmit = (e) => { e.preventDefault(); const q = $('#q').value.trim(); if (!q) return; S.custQ = q; $('#q').blur(); busy($('#cf button'), async () => { S.customers = await rpc('qalaa_customer_find', { p_q: q }); renderSoon(); }); };
     if ($('#kq')) $('#kq').oninput = (e) => { S.keyQ = e.target.value; clearTimeout(S.kqT); S.kqT = setTimeout(() => { const pos = e.target.selectionStart; e.target.blur(); render(); const k = $('#kq'); if (k) { k.focus(); k.setSelectionRange(pos, pos); } }, 350); };
+    $$('[data-mail]').forEach((b) => (b.onclick = () => emailSheet(b.dataset.mail, b.dataset.name, b.dataset.rid || null)));
+    $$('[data-newkey]').forEach((b) => (b.onclick = () => newKeySheet(b.dataset.newkey, b.dataset.name)));
     $$('[data-key]').forEach((b) => (b.onclick = async () => {
       const undo = b.dataset.undo === '1';
-      if (!undo && !(await confirmSheet(L(`تلغي مفتاح ${b.dataset.buyer}؟`, `Cancel ${b.dataset.buyer}'s key?`), L('البرنامج عنده يرجع مجاني خلال ساعات.', 'Their app goes back to Free within hours.'), L('إلغاء المفتاح', 'Cancel key'), true))) return;
+      if (!undo && !(await confirmSheet(L(`تحذف مفتاح ${b.dataset.buyer}؟`, `Delete ${b.dataset.buyer}'s key?`), L('المفتاح يوقف وبرنامجه يرجع مجاني خلال ساعات. تقدر ترجّعه بعدين لو غلطت.', 'The key stops and their app goes back to Free within hours. You can bring it back later.'), L('حذف المفتاح', 'Delete key'), true))) return;
       busy(b, async () => { await rpc('qalaa_key_revoke', { p_key_id: b.dataset.key, p_undo: undo }); toast(L('تم ✓', 'Done ✓'), 'ok'); await loadTeam(); });
     }));
+  }
+
+  // email from support@qalaa.org (supabase/qalaa-1.0.6.sql > qalaa_support_email)
+  function emailSheet(to, name, reportId, preset) {
+    const first = String(name || '').split(' ')[0];
+    sheet(`<h2>${icon('mail')} ${L('إيميل من support@qalaa.org', 'Email from support@qalaa.org')}</h2>
+      <div class="dim">${L('إلى', 'To')}: <span class="mono">${esc(to)}</span></div>
+      <label class="f">${L('العنوان', 'Subject')}<input class="in" id="emS" maxlength="150" value="${esc(preset && preset.subject || (reportId ? L(`بخصوص بلاغك في قلعة #${reportId}`, `About your Qalaa report #${reportId}`) : L('من فريق قلعة', 'From the Qalaa team')))}"></label>
+      <label class="f">${L('الرسالة', 'Message')}<textarea class="in" id="emB" rows="7" maxlength="8000" dir="auto">${esc(preset && preset.body || (first ? L(`أهلاً ${first}،\n\n`, `Hi ${first},\n\n`) : ''))}</textarea></label>
+      <div class="dim">${L('يوصله من support@qalaa.org وردّه يرجع لنفس الإيميل. اسمك يطلع في آخر الرسالة.', 'It arrives from support@qalaa.org and replies come back there. Your name is added at the end.')}</div>
+      <button class="btn primary block" id="emGo">${icon('mail')}${L('أرسل', 'Send')}</button>
+      <a class="btn ghost sm" id="emApp" href="#">${L('أو افتحه في تطبيق الإيميل', 'Or open it in your email app')}</a>`, (p) => {
+      const b = $('#emB', p); setTimeout(() => { b.focus(); b.setSelectionRange(b.value.length, b.value.length); }, 250);
+      $('#emApp', p).onclick = (e) => { e.preventDefault(); location.href = `mailto:${encodeURIComponent(to)}?subject=${encodeURIComponent($('#emS', p).value)}&body=${encodeURIComponent(b.value)}`; };
+      $('#emGo', p).onclick = (e) => busy(e.currentTarget, async () => {
+        const req = await rpc('qalaa_support_email', { p_to: to, p_subject: $('#emS', p).value, p_body: b.value, p_report: reportId ? Number(reportId) : null });
+        let st = 'pending';
+        for (let i = 0; i < 4 && st === 'pending'; i++) { await new Promise((r) => setTimeout(r, 1500)); try { st = await rpc('qalaa_support_email_status', { p_req: req }); } catch { st = 'pending'; } }
+        if (String(st).startsWith('failed')) throw Object.assign(new Error(st), { i18n: { ar: `ما انرسل (${st.slice(7)}). جرّب تطبيق الإيميل.`, en: `Not sent (${st.slice(7)}). Try your email app.` } });
+        closeSheet(); toast(L('انرسل الإيميل ✓', 'Email sent ✓'), 'ok');
+      });
+    });
+  }
+  // A new Pro key is signed on a PC that has the key tool (the signing key never leaves that PC).
+  const keyPcs = () => Object.values(S.pcs).filter((p) => p.online && p.keys);
+  function newKeySheet(lockTo, buyer) {
+    const pcs = keyPcs();
+    if (!pcs.length) {
+      sheet(`<h2>${icon('key')} ${L('مفتاح جديد', 'New key')}</h2><div class="notice">${L('المفاتيح تنتوقّع في الكمبيوتر اللي فيه أداة المفاتيح، عشان مفتاح التوقيع ما يطلع منه أبد. شغّل هذا الكمبيوتر وبرنامج قلعة (1.0.6 أو أحدث) وجرّب مرة ثانية.', 'Keys are signed on the PC with the key tool, so the signing key never leaves it. Turn that PC and Qalaa (1.0.6 or newer) on and try again.')}</div><button class="btn block" data-no>${L('تمام', 'OK')}</button>`, (p) => { $('[data-no]', p).onclick = closeSheet; });
+      return;
+    }
+    const support = S.staff && S.staff.role === 'support';
+    const terms = [['day', L('يومي', 'Daily')], ['week', L('أسبوعي', 'Weekly')], ['month', L('شهري', 'Monthly')], ...(support ? [] : [['life', L('مدى الحياة', 'Lifetime')]])];
+    let term = 'month';
+    sheet(`<h2>${icon('key')} ${L('مفتاح Pro جديد', 'New Pro key')}</h2>
+      ${pcs.length > 1 ? `<label class="f">${L('الكمبيوتر اللي يوقّع', 'Signing PC')}<select class="in" id="nkPc">${pcs.map((p) => `<option value="${esc(p.id)}">${esc(p.name)}</option>`).join('')}</select></label>` : `<div class="dim">${L('يتوقّع في', 'Signed on')} <b>${esc(pcs[0].name)}</b></div>`}
+      <label class="f">${L('اسم المشتري', 'Buyer name')}<input class="in" id="nkName" maxlength="40" value="${esc(buyer || '')}" dir="auto"></label>
+      <div class="seg" id="nkTerm">${terms.map(([k, n]) => `<button type="button" data-t="${k}" class="${k === term ? 'on' : ''}">${n}</button>`).join('')}</div>
+      <label class="f" id="nkCountL">${L('العدد', 'How many')}<input class="in" id="nkCount" type="number" min="1" max="12" value="1" inputmode="numeric"></label>
+      <label class="f">${L('اربطه بحساب (إيميل أو رقم العميل) اختياري', 'Lock to an account (email or customer ID), optional')}<input class="in" id="nkLock" dir="ltr" value="${esc(lockTo || '')}" autocomplete="off"></label>
+      <label class="f">${L('ملاحظة (اختياري)', 'Note (optional)')}<input class="in" id="nkNote" maxlength="80" dir="auto"></label>
+      <label class="f">${L('كلمة مرور أداة المفاتيح', 'Key tool password')}<input class="in" id="nkPw" type="password" autocomplete="off" dir="ltr"></label>
+      <div class="dim">${L('نفس كلمة المرور اللي تفتح فيها أداة المالك في الكمبيوتر. ما تنحفظ في الجوال.', 'The same password that opens the owner tool on the PC. It is not saved on the phone.')}</div>
+      <div class="err" id="nkErr"></div>
+      <button class="btn primary block" id="nkGo">${icon('key')}${L('سوّ المفتاح', 'Make the key')}</button>`, (p) => {
+      const days = () => { const n = Math.max(1, Number($('#nkCount', p).value) || 1); return { day: n, week: 7 * n, month: 30 * n, life: 0 }[term]; };
+      const upd = () => { $('#nkCountL', p).hidden = term === 'life'; $$('[data-t]', p).forEach((b) => b.classList.toggle('on', b.dataset.t === term)); $('#nkCount', p).max = { day: 30, week: 52, month: 12, life: 1 }[term]; };
+      $$('[data-t]', p).forEach((b) => (b.onclick = () => { term = b.dataset.t; upd(); })); upd();
+      $('#nkGo', p).onclick = (e) => {
+        const name = $('#nkName', p).value.trim(); const password = $('#nkPw', p).value;
+        if (!name) { $('#nkErr', p).textContent = L('اكتب اسم المشتري.', 'Write the buyer name.'); return; }
+        if (!password) { $('#nkErr', p).textContent = L('اكتب كلمة مرور أداة المفاتيح.', 'Type the key tool password.'); return; }
+        if (support && days() > 30) { $('#nkErr', p).textContent = L('مفاتيح خدمة العملاء إلى 30 يوم بس.', 'Support keys are up to 30 days.'); return; }
+        $('#nkErr', p).textContent = '';
+        busy(e.currentTarget, async () => {
+          const pcId = $('#nkPc', p) ? $('#nkPc', p).value : pcs[0].id;
+          try {
+            const k = await ask(pcId, 'key-issue', { name, term, count: Number($('#nkCount', p).value) || 1, lockTo: $('#nkLock', p).value.trim(), note: $('#nkNote', p).value.trim(), password }, 25000);
+            keyDoneSheet(k, $('#nkLock', p).value.trim());
+            loadTeam();
+          } catch (err) { $('#nkErr', p).textContent = errText(err); }
+        });
+      };
+    });
+  }
+  function keyDoneSheet(k, lockTo) {
+    const email = /@/.test(lockTo || '') ? lockTo : '';
+    const plan = k.days ? L(`${k.days} يوم`, `${k.days} days`) : L('مدى الحياة', 'Lifetime');
+    sheet(`<h2>${icon('check')} ${L('المفتاح جاهز', 'Key ready')}</h2>
+      <div class="dim">${esc(k.name)} · ${plan}${k.exp ? ` · ${L('ينتهي', 'ends')} ${fmtDate(k.exp)}` : ''}</div>
+      <div class="card tight mono" id="kdKey" style="word-break:break-all;font-size:12.5px;user-select:all">${esc(k.key)}</div>
+      ${k.shared ? '' : `<div class="notice">${L('ما انضاف للسجل المشترك (النت؟). بيتزامن لاحقاً من الكمبيوتر.', 'Not added to the shared log yet (internet?). The PC will sync it later.')}</div>`}
+      <div class="actions"><button class="btn" id="kdCopy">${L('نسخ', 'Copy')}</button>${navigator.share ? `<button class="btn" id="kdShare">${icon('share')}${L('مشاركة', 'Share')}</button>` : ''}</div>
+      ${email ? '' : `<input class="in" id="kdTo" type="email" dir="ltr" placeholder="${L('إيميل المشتري', 'Buyer email')}" autocomplete="off">`}
+      <button class="btn primary block" id="kdMail">${icon('mail')}${email ? L('أرسله له بالإيميل', 'Email it to them') : L('أرسله بالإيميل', 'Send by email')}</button>`, (p) => {
+      const text = L(`مفتاح قلعة Pro (${plan}):\n${k.key}\n\nافتح قلعة ← الخطة والاشتراك ← الصق المفتاح.`, `Your Qalaa Pro key (${plan}):\n${k.key}\n\nOpen Qalaa → Plan & subscription → paste the key.`);
+      $('#kdCopy', p).onclick = () => navigator.clipboard.writeText(k.key).then(() => toast(L('انتسخ ✓', 'Copied ✓'), 'ok')).catch(() => toast(L('ما قدر ينسخ، حدده يدوي.', 'Could not copy, select it by hand.'), 'err'));
+      if ($('#kdShare', p)) $('#kdShare', p).onclick = () => navigator.share({ text }).catch(() => {});
+      $('#kdMail', p).onclick = () => {
+        if (email) emailSheet(email, k.name, null, { subject: L('مفتاح قلعة Pro حقك', 'Your Qalaa Pro key'), body: text });
+        else { const to = ($('#kdTo', p).value || '').trim(); if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(to)) { toast(L('اكتب إيميل المشتري.', 'Write the buyer email.'), 'err'); return; } emailSheet(to, k.name, null, { subject: L('مفتاح قلعة Pro حقك', 'Your Qalaa Pro key'), body: text }); }
+      };
+    });
   }
 
   // ----- account / more -----

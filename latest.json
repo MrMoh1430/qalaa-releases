@@ -4,14 +4,14 @@
       "version": "1.0.6",
       "platform": "win32",
       "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.6.exe",
-      "sha256": "f4955b98d378e5f9540f1b73c3ec872cc40c917b7a12ce512667374f97de8529",
-      "size": 92121225,
-      "date": "2026-11-30T14:17:09.046Z",
+      "sha256": "b1b0510d7ef28cd15f4996de99e57e5cf9da71bb6e3ca410cd44d596d2140be4",
+      "size": 92144020,
+      "date": "2026-12-01T01:38:51.268Z",
       "notes": {
         "ar": "• تطبيق قلعة للجوال: افتح qalaa.org/app وسجّل بنفس حسابك، وتقدر تشغّل سيرفراتك وتطفّيها وتشوف اللاعبين من أي مكان بدون فتح بورتات\n• تنبيهات حقيقية على الجوال لما السيرفر يطيح أو لاعب يدخل\n• طرد لاعب وإرسال رسالة للسيرفر من الجوال\n• بطاقة جديدة في الإعدادات فيها كود تمسحه بالجوال",
         "en": "• Qalaa phone app: open qalaa.org/app, sign in with the same account, and start, stop and watch your servers from anywhere with no port forwarding\n• Real phone alerts when a server crashes or a player joins\n• Kick a player and message the server from your phone\n• New card in Settings with a code to scan with your phone"
       },
-      "sig": "6lGV0al3XEiiwTj_zw6s0eeDZ-UNrKPjNNWW_-rgJQMhH8c4HTP7AUlBQZR41O5XrfYQM8rj--45HvnDQJKUCQ"
+      "sig": "icG0NyhDJnTu-mIOuvqgu5FSaflC8oMeNLaMc2PKOIN3m_WGoGkT0MaFnZNDKNUrM8lbeM-6vchHBxN2XWUwAw"
     }
   ]
 }

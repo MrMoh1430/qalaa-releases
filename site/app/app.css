@@ -24,7 +24,7 @@ h1, h2, h3 { font-family: "Reem Kufi", "Readex Pro", sans-serif; font-weight: 70
 
 /* layout */
 .top { position: sticky; top: 0; z-index: 5; padding: calc(12px + var(--safe-t)) 16px 10px; background: linear-gradient(var(--bg) 70%, #080c1100); display: flex; align-items: center; gap: 10px; }
-.top h1 { font-size: 24px; }
+.top h1 { font: 600 19px/1.4 "Readex Pro", "Segoe UI", Tahoma, sans-serif; letter-spacing: 0; }
 .top .sub { color: var(--ink3); font-size: 12.5px; }
 .top .grow { flex: 1; min-width: 0; }
 .page { padding: 4px 16px calc(96px + var(--safe-b)); max-width: 640px; margin: 0 auto; display: grid; gap: 14px; }

@@ -1,17 +1,17 @@
 {
   "builds": [
     {
-      "version": "1.0.5",
+      "version": "1.0.6",
       "platform": "win32",
-      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.5.exe",
-      "sha256": "ff13d24cef42049774993544870a41f5048c5158ce80209b402ecf7591f6d3dd",
-      "size": 91380770,
-      "date": "2026-11-30T00:05:38.082Z",
+      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.6.exe",
+      "sha256": "5031a95fbfd43205f4ccd749a89392da5e263bbf8924443536341f21ef3b174e",
+      "size": 92147315,
+      "date": "2026-12-01T01:46:57.341Z",
       "notes": {
-        "ar": "• إصلاحات أمان: حماية أقوى لجهازك وسيرفراتك\n• إعدادات التشغيل الإضافية ما تقبل رموز ممكن تشغّل أوامر (& | < > ^ % \")\n• صديق برتبة مشرف ما يقدر يعدّل ملف التشغيل (start.bat)، صاحب الجهاز بس",
-        "en": "• Security fixes: stronger protection for your PC and servers\n• Extra launch settings no longer accept symbols that could run commands (& | < > ^ % \")\n• A friend with the admin role can no longer edit the start script (start.bat); only the PC owner can"
+        "ar": "• تطبيق قلعة للجوال: افتح qalaa.org/app وسجّل بنفس حسابك، وتقدر تشغّل سيرفراتك وتطفّيها وتشوف اللاعبين من أي مكان بدون فتح بورتات\n• تنبيهات حقيقية على الجوال لما السيرفر يطيح أو لاعب يدخل\n• طرد لاعب وإرسال رسالة للسيرفر من الجوال\n• بطاقة جديدة في الإعدادات فيها كود تمسحه بالجوال\n• شريط عنوان جديد بتصميم قلعة",
+        "en": "• Qalaa phone app: open qalaa.org/app, sign in with the same account, and start, stop and watch your servers from anywhere with no port forwarding\n• Real phone alerts when a server crashes or a player joins\n• Kick a player and message the server from your phone\n• New card in Settings with a code to scan with your phone\n• New Qalaa-styled window title bar"
       },
-      "sig": "ZL-EBC7vTZHuEH98fw7k3kfc_0PL_xT3QW7LOYI7s7Avz8yPR_Mzy354Pds6Xzk06D4bFnnGsKHONhSr16jjCw"
+      "sig": "ZZoH0352OfVyPQ2AD_bYkM8CTUhM4lHbiRRZ0cGjl7JACf3XpQT93D0R5hUPpddh6gs0RSuWObcsnbUd_rU7DA"
     }
   ]
 }

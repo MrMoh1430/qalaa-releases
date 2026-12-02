@@ -280,6 +280,32 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: 
   html { scroll-behavior: auto; }
 }
 footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:hover { color: var(--torch); }
+
+/* ---------- early access + discord ---------- */
+.beta { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px 10px; margin-top: 22px; padding: 8px 14px; border-radius: 12px; border: 1px dashed color-mix(in srgb, var(--sand) 55%, transparent); background: color-mix(in srgb, var(--sand) 9%, transparent); color: var(--sand); font-size: 14.5px; font-weight: 400; line-height: 1.5; }
+.beta b { font: 700 12px var(--f-mono); letter-spacing: .06em; background: var(--sand); color: #2b1a04; border-radius: 6px; padding: 2px 8px; }
+.final .beta { margin-top: 18px; }
+.ver.beta-ver { white-space: nowrap; color: var(--sand); border-color: color-mix(in srgb, var(--sand) 45%, transparent); }
+.btn-discord { background: #5865f2; color: #fff; box-shadow: 0 8px 26px -10px #5865f2; }
+.btn-discord:hover { transform: translateY(-2px); background: #4f5be0; }
+.nav-disc { display: inline-flex; align-items: center; gap: 8px; margin-inline-start: 4px; padding: 7px 14px; border-radius: 999px; background: #5865f2; color: #fff; text-decoration: none; font: 500 14px var(--f-body); white-space: nowrap; transition: background .15s; }
+.nav-disc:hover { background: #4f5be0; }
+.nav-disc svg, .btn-discord svg { width: 18px; height: 18px; flex: none; }
+@media (max-width: 760px) { .nav-disc { margin-inline-start: auto; } .nav-disc span { display: none; } .nav-disc { padding: 8px 10px; } .lang { margin-inline-start: 0; } }
+
+/* ---------- promo video ---------- */
+.promo { padding-block: 56px 0; }
+.promo[hidden] { display: none; }
+.promo .head { margin-inline: auto; text-align: center; margin-bottom: 26px; }
+.player { position: relative; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; border: 1px solid var(--wall); background: var(--stone-2); box-shadow: 0 40px 90px -30px #000; max-width: 960px; margin: 0 auto; }
+.player button { all: unset; position: absolute; inset: 0; cursor: pointer; display: grid; place-items: center; }
+.player img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.player .play { position: relative; width: 84px; height: 84px; border-radius: 50%; background: var(--torch); display: grid; place-items: center; box-shadow: 0 0 0 10px color-mix(in srgb, var(--torch) 22%, transparent), 0 16px 40px -10px #000; transition: transform .2s; }
+.player button:hover .play, .player button:focus-visible .play { transform: scale(1.08); }
+.player .play svg { width: 34px; height: 34px; color: var(--torch-ink); margin-inline-start: 5px; }
+[dir=rtl] .player .play svg { margin-inline-start: 0; margin-inline-end: 5px; }
+.player .len { position: absolute; bottom: 14px; inset-inline-end: 14px; background: #000b; color: #fff; font: 500 13px var(--f-mono); padding: 3px 9px; border-radius: 6px; }
+.player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 </style>
 
 </head>
@@ -309,6 +335,8 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
   <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h12l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
   <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-discord" viewBox="0 0 24 24"><path fill="currentColor" d="M19.6 5.2A17 17 0 0 0 15.4 4l-.5 1.1a15.7 15.7 0 0 0-4.8 0L9.6 4a17 17 0 0 0-4.2 1.3C2.7 9.3 2 13.2 2.3 17a17.2 17.2 0 0 0 5.2 2.6l1.1-1.8a11 11 0 0 1-1.8-.9l.4-.3a12.2 12.2 0 0 0 10.4 0l.4.3c-.6.4-1.2.7-1.8.9l1.1 1.8a17.1 17.1 0 0 0 5.2-2.6c.4-4.4-.7-8.3-2.9-11.8zM8.7 14.7c-1 0-1.9-1-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1zm6.6 0c-1 0-1.9-1-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></symbol>
   <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h13l-3-3M20 16H7l3 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </svg>
 
@@ -325,6 +353,7 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
       <li><a href="#faq" data-i="nav4">أسئلة</a></li>
       <li><a href="/app/" data-i="nav5">تطبيق الجوال</a></li>
     </ul>
+    <a class="nav-disc js-discord" href="https://discord.gg/rfXA54Bx3k" target="_blank" rel="noopener" aria-label="Discord"><svg><use href="#i-discord"/></svg><span data-i="navdisc">انضم لمجتمعنا في ديسكورد</span></a>
     <button class="lang" id="lang-toggle" type="button">English</button>
   </div>
 </nav>
@@ -333,12 +362,14 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
   <div class="stars"></div>
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow"><i></i><span data-i="eyebrow">سيرفرك يشتغل على جهازك، مجاناً</span><span class="ver">v1.0.7</span></span>
+      <span class="eyebrow"><i></i><span data-i="eyebrow">سيرفرك يشتغل على جهازك، مجاناً</span><span class="ver beta-ver">v1.0.7 Beta</span></span>
       <h1 data-i="h1">ابنِ <em>قلعتك</em> وادعُ أصحابك يلعبون فيها</h1>
       <p class="lede" data-i="lede">قلعة تثبّت وتشغّل سيرفرات الألعاب على كمبيوترك بضغطة زر. ماينكرافت، آرك، FiveM، كاونتر سترايك 2 و31 لعبة. بدون أوامر وبدون تعقيد.</p>
       <div class="ksa"><img class="ksa-flag" src="/ksa-flag.webp" width="36" height="24" alt="علم السعودية"><span data-i="ksa">تطبيق سعودي 100% بأيدي مطورين سعوديين</span></div>
-      <div class="cta-row">
-        <a class="btn btn-main" href="https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.7.exe" target="_blank" rel="noopener"><svg><use href="#i-win"/></svg><span><span data-i="dlwin">حمّل لويندوز</span><small data-i="dlsub">Windows 10 / 11 · 64-bit · 1.0.7</small></span></a>
+      <div class="beta"><b>BETA</b><span data-i="beta">نسخة الوصول المبكر (Beta) - ساهم معنا في تطوير المنصة</span></div>
+      <div class="cta-row" style="margin-top:16px">
+        <a class="btn btn-main" href="https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.7.exe" target="_blank" rel="noopener"><svg><use href="#i-win"/></svg><span><span data-i="dlwin">حمّل لويندوز</span><small data-i="dlsub">Windows 10 / 11 · 64-bit · 1.0.7 Beta</small></span></a>
+        <a class="btn btn-discord js-discord" href="https://discord.gg/rfXA54Bx3k" target="_blank" rel="noopener"><svg><use href="#i-discord"/></svg><span><span data-i="discbtn">انضم لمجتمعنا في ديسكورد</span><small data-i="discsub">المطوّر متواجد ويساعدك فوراً</small></span></a>
         <a class="btn btn-ghost" href="#pricing"><svg><use href="#i-crown"/></svg><span><span data-i="seepro">شوف باقة Pro</span><small data-i="seeprosub">من 10 ر.س أسبوعياً</small></span></a>
       </div>
       <p class="soon-note" data-i="soon">مجاني. التحديثات تنزل تلقائياً من داخل التطبيق.</p>
@@ -381,6 +412,22 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
   </div>
   <div class="crenel"></div>
 </header>
+
+<section class="promo" id="video" data-yt="" hidden>
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker" data-i="vk">شوف بنفسك</span>
+      <h2 data-i="vh">من الصفر للعب مع أصحابك في 40 ثانية</h2>
+    </div>
+    <div class="player" id="player">
+      <button type="button" id="play-btn" aria-label="تشغيل الفيديو" data-i-aria="vplay">
+        <img src="promo-poster.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
+        <span class="play"><svg><use href="#i-play"/></svg></span>
+        <span class="len">0:40</span>
+      </button>
+    </div>
+  </div>
+</section>
 
 <div class="band">
   <div class="wrap shot">
@@ -560,7 +607,7 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
       </div>
       <div class="support">
         <div><h3 style="font-size:20px" data-i="suph">تحتاج مساعدة؟</h3><p data-i="supp">كلّمنا في سيرفر الديسكورد أو على الإيميل، للاشتراك أو لأي مشكلة.</p></div>
-        <div class="mail"><code id="sup-mail">support@qalaa.org</code><button class="copy" id="copy-mail" type="button" data-i="copy">نسخ</button><a class="btn btn-ghost" style="padding:8px 14px" href="https://discord.gg/rfXA54Bx3k" target="_blank" rel="noopener"><svg><use href="#i-users"/></svg><span data-i="disc">سيرفر الديسكورد</span></a><a class="btn btn-ghost" style="padding:8px 14px" href="https://mail.google.com/mail/?view=cm&amp;to=support@qalaa.org" target="_blank" rel="noopener"><svg><use href="#i-mail"/></svg><span data-i="write">راسلنا</span></a></div>
+        <div class="mail"><code id="sup-mail">support@qalaa.org</code><button class="copy" id="copy-mail" type="button" data-i="copy">نسخ</button><a class="btn btn-ghost js-discord" style="padding:8px 14px" href="https://discord.gg/rfXA54Bx3k" target="_blank" rel="noopener"><svg><use href="#i-users"/></svg><span data-i="disc">سيرفر الديسكورد</span></a><a class="btn btn-ghost" style="padding:8px 14px" href="https://mail.google.com/mail/?view=cm&amp;to=support@qalaa.org" target="_blank" rel="noopener"><svg><use href="#i-mail"/></svg><span data-i="write">راسلنا</span></a></div>
       </div>
     </div>
   </section>
@@ -589,8 +636,10 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
       <svg class="final-castle" viewBox="0 0 64 64" aria-hidden="true"><path d="M14 50V24h6v5h5v-5h6v5h2v-5h6v5h5v-5h6v26H38V40a6 6 0 0 0-12 0v10z" fill="url(#lg)"/><rect x="29" y="12" width="6" height="10" rx="1" fill="#e9b872"/><path d="M35 12l8 3-8 3z" fill="#e9b872"/></svg>
       <h2 data-i="endh">قلعتك جاهزة تنبني</h2>
       <p data-i="endp">حمّل قلعة، اختر لعبتك، وخل أصحابك يدخلون الليلة.</p>
-      <div class="cta-row" style="margin-top:28px">
+      <div class="beta"><b>BETA</b><span data-i="beta2">نسخة الوصول المبكر (Beta) - ساهم معنا في تطوير المنصة</span></div>
+      <div class="cta-row" style="margin-top:20px">
         <a class="btn btn-main" href="https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.7.exe" target="_blank" rel="noopener"><svg><use href="#i-win"/></svg><span data-i="dlwin2">حمّل لويندوز</span></a>
+        <a class="btn btn-discord js-discord" href="https://discord.gg/rfXA54Bx3k" target="_blank" rel="noopener"><svg><use href="#i-discord"/></svg><span data-i="discbtn2">انضم لمجتمعنا في ديسكورد</span></a>
         <a class="btn btn-ghost" href="#pricing"><svg><use href="#i-crown"/></svg><span data-i="seepro2">باقة Pro</span></a>
       </div>
       <p class="soon-note" data-i="soon2">الإصدار 1.0.7 · ويندوز 10 و 11. لو طلع لك تحذير SmartScreen اضغط "مزيد من المعلومات" ثم "تشغيل على أي حال".</p>
@@ -602,7 +651,7 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
   <div class="wrap">
     <span><span data-i="foot">© 2026 قلعة. تطبيق سعودي 100%</span><img class="flag-inline" src="/ksa-flag.webp" width="21" height="14" alt=""></span>
     <span class="mono">support@qalaa.org</span>
-    <a href="https://discord.gg/rfXA54Bx3k" target="_blank" rel="noopener" class="mono">discord.gg/rfXA54Bx3k</a>
+    <a href="https://discord.gg/rfXA54Bx3k" target="_blank" rel="noopener" class="mono js-discord js-discord-text">discord.gg/rfXA54Bx3k</a>
     <span data-i="foot2">أسماء الألعاب علامات تجارية لأصحابها، وقلعة غير تابعة لهم.</span>
     <span class="legal"><a href="/privacy" data-i="lgp">سياسة الخصوصية</a> · <a href="/terms" data-i="lgt">الشروط والأحكام</a> · <a href="/refund" data-i="lgr">سياسة الاسترجاع</a></span>
   </div>
@@ -611,6 +660,9 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
 <script>
 (function () {
   var EN = {
+    navdisc: "Join our Discord", discbtn: "Join our Discord community", discsub: "The developer is there to help, fast", discbtn2: "Join our Discord",
+    beta: "Early Access (Beta) - help us build the platform", beta2: "Early Access (Beta) - help us build the platform",
+    vk: "See it yourself", vh: "From zero to playing with friends in 40 seconds", vplay: "Play video",
     brand: "Qalaa", nav1: "Games", nav2: "Features", nav3: "Pricing", nav4: "FAQ", nav5: "Phone app",
     eyebrow: "Your server runs on your own PC, for free",
     ksa: "100% Saudi app, built by Saudi developers",
@@ -628,7 +680,7 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
     q7: "What is the Castle Servant?", a7: "An AI assistant inside the app. Pick a provider (free Gemini, Claude or ChatGPT) and ask it about your server, ports and settings.",
     h1: "Build your <em>castle</em> and invite your friends in",
     lede: "Qalaa installs and runs game servers on your computer in one click. Minecraft, ARK, FiveM, Counter-Strike 2 and 31 games in total. No commands, no hassle.",
-    dlwin: "Download for Windows", dlsub: "Windows 10 / 11 · 64-bit · 1.0.7",
+    dlwin: "Download for Windows", dlsub: "Windows 10 / 11 · 64-bit · 1.0.7 Beta",
     soon: "Free. Updates install automatically from inside the app.",
     f1: "Free to start", f2: "Arabic and English", f3: "Control from your phone",
     cap: "A real screenshot: a Minecraft server online, with players connected and the live console.",
@@ -685,14 +737,17 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
   };
   var nodes = document.querySelectorAll("[data-i]");
   var alts = document.querySelectorAll("[data-i-alt]");
+  var arias = document.querySelectorAll("[data-i-aria]");
   var AR = {};
   nodes.forEach(function (n) { AR[n.dataset.i] = n.innerHTML; });
   alts.forEach(function (n) { AR[n.dataset.iAlt] = n.alt; });
+  arias.forEach(function (n) { AR[n.dataset.iAria] = n.getAttribute("aria-label"); });
   var root = document.documentElement, btn = document.getElementById("lang-toggle");
   function apply(lang) {
     var d = lang === "en" ? EN : AR;
     nodes.forEach(function (n) { if (d[n.dataset.i] != null) n.innerHTML = d[n.dataset.i]; });
     alts.forEach(function (n) { if (d[n.dataset.iAlt] != null) n.alt = d[n.dataset.iAlt]; });
+    arias.forEach(function (n) { if (d[n.dataset.iAria] != null) n.setAttribute("aria-label", d[n.dataset.iAria]); });
     root.lang = lang; root.dir = lang === "en" ? "ltr" : "rtl";
     btn.textContent = lang === "en" ? "العربية" : "English";
     document.title = lang === "en" ? "Qalaa" : "Qalaa قلعة";
@@ -716,6 +771,37 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
       if (id === "top") window.scrollTo({ top: 0, behavior: "smooth" }); else el.scrollIntoView({ behavior: "smooth", block: "start" });
     });
   });
+  // Promo video: a YouTube id (unlisted) in data-yt, or "promo" in support.json.
+  // Nothing loads from YouTube until the visitor presses play.
+  var promo = document.getElementById("video");
+  function showPromo(id) {
+    if (!/^[A-Za-z0-9_-]{6,20}$/.test(id || "")) return;
+    promo.dataset.yt = id; promo.hidden = false;
+  }
+  showPromo(promo.dataset.yt);
+  document.getElementById("play-btn").addEventListener("click", function () {
+    var f = document.createElement("iframe");
+    f.src = "https://www.youtube-nocookie.com/embed/" + promo.dataset.yt + "?autoplay=1&mute=1&playsinline=1&rel=0&modestbranding=1";
+    f.title = root.lang === "en" ? "Qalaa in 40 seconds" : "قلعة في 40 ثانية";
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    f.allowFullscreen = true;
+    var p = document.getElementById("player"); p.innerHTML = ""; p.appendChild(f);
+  });
+  // Discord link and promo video can be changed remotely from support.json.
+  try {
+    fetch("https://raw.githubusercontent.com/MrMoh1430/qalaa-releases/main/support.json", { cache: "no-cache" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (j) {
+        if (!j) return;
+        if (typeof j.discord === "string" && /^https:\/\/(discord\.gg|discord\.com\/invite)\/[A-Za-z0-9-]+$/.test(j.discord)) {
+          document.querySelectorAll(".js-discord").forEach(function (a) {
+            a.href = j.discord;
+            if (a.classList.contains("js-discord-text")) a.textContent = j.discord.replace(/^https:\/\//, "");
+          });
+        }
+        if (typeof j.promo === "string") showPromo(j.promo);
+      }).catch(function () {});
+  } catch (e) {}
   var cb = document.getElementById("copy-mail");
   cb.addEventListener("click", function () {
     var done = function () { var t = cb.textContent; cb.textContent = root.lang === "en" ? "Copied" : "تم النسخ"; setTimeout(function () { cb.textContent = t; }, 1500); };

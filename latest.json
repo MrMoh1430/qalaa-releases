@@ -1,17 +1,17 @@
 {
   "builds": [
     {
-      "version": "1.0.7",
+      "version": "1.0.8",
       "platform": "win32",
-      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.7.exe",
-      "sha256": "6a22b2c4d9f193f4cf5a2eca81a921199fd58546339b9cb92a0739a1a9ed83b5",
-      "size": 92141527,
-      "date": "2026-12-02T07:17:16.794Z",
+      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.8.exe",
+      "sha256": "5d39180e56f18b8c59535307cf9691fa0cf3a8e0d1d1dbaa15400357f0ce4d6b",
+      "size": 92288649,
+      "date": "2026-12-02T19:56:28.842Z",
       "notes": {
-        "ar": "• مودات ماينكرافت تدعم Forge مع Fabric: قلعة تركّب Forge المناسب لنسخة ماينكرافت بنفسها\n• صفحة المودات بشكل جديد ومرتب: نوع السيرفر فوق، والمثبّتة، وأضف مودات، والمودباكات، والأدوات كل وحدة لحالها\n• فحص التوافق: قلعة تقرأ كل مود وتقولك لو هو لنوع ثاني أو للاعبين فقط أو مكرر\n• لما تغيّر النوع من Fabric إلى Forge (أو العكس) موداتك تنحفظ على جنب وترجع لو رجعت\n• ارفع ملف ‎.jar بالسحب، وشغّل أو أوقف أي مود بضغطة\n• تصنيفات في البحث (أداء، تقنية، سحر، مغامرة...) ومودباكات Forge",
-        "en": "• Minecraft mods now support Forge as well as Fabric: Qalaa installs the right Forge for your Minecraft version\n• A new, tidy Mods page: server type on top, then Installed, Add mods, Modpacks and Tools each in its own section\n• Compatibility check: Qalaa reads every mod and tells you if it is for another loader, players only, or a duplicate\n• Switching Fabric to Forge (or back) keeps your old mods aside and brings them back if you return\n• Drag in a .jar file, and turn any mod on or off with one click\n• Categories in search (speed, tech, magic, adventure...) and Forge modpacks"
+        "ar": "• خادم القلعة صار أسرع بكثير: يبدأ يكتب الرد خلال ثواني ويظهر لك كلمة كلمة بدل ما تنتظر دقيقة ونص\n• خادم القلعة يعرف قلعة كاملة: كل صفحة وتبويب وزر، الخطط والأسعار، وحلول المشاكل المعروفة، ويجاوب بأسماء الأزرار زي ما تشوفها\n• ردود أوضح وبعربي سليم، ويركّز على مساعدتك في قلعة وسيرفراتك بس\n• شلنا الكلام بالصوت والرد بالصوت من خادم القلعة لأنها ما كانت واضحة\n• صور جديدة لماينكرافت و Unturned في قائمة الألعاب\n• زر «تفعيل» في مفتاح الترخيص صار بسطر واحد، والأزرار ما تنقسم الكلمة فيها",
+        "en": "• Castle Servant is much faster: it starts answering within seconds and you see the answer word by word instead of waiting 90 seconds\n• Castle Servant knows all of Qalaa: every page, tab and button, plans and prices, and known fixes, and names buttons exactly as you see them\n• Clearer answers, focused on helping you with Qalaa and your servers\n• Voice input and spoken replies were removed from Castle Servant because they were not clear enough\n• New pictures for Minecraft and Unturned in the game list\n• The \"Activate\" button on the license key now stays on one line, and button words no longer break in half"
       },
-      "sig": "HWA7DOEpmNsqfZUbzjxu_UDmTpPKVuOVaDTLf5_puXxZpE2CaYtfozuNuSQHqZsko1Y0VdBGkP-PmrsZ5WfADQ"
+      "sig": "dwmkkx5VEqU3eZBU8U4ra0rpyr61Yg_1NSdN4xQ-Bw4CX6i15pYf8F16Lw1PaxjikadQASdxIENCMV6OKRLLAw"
     }
   ]
 }

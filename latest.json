@@ -1,17 +1,17 @@
 {
   "builds": [
     {
-      "version": "1.0.6",
+      "version": "1.0.7",
       "platform": "win32",
-      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.6.exe",
-      "sha256": "5031a95fbfd43205f4ccd749a89392da5e263bbf8924443536341f21ef3b174e",
-      "size": 92147315,
-      "date": "2026-12-01T01:46:57.341Z",
+      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.7.exe",
+      "sha256": "682d91861e62458772a4301ec54f00ccd20669363156f042fbc9640ee88ab8a5",
+      "size": 92155957,
+      "date": "2026-12-02T07:09:26.754Z",
       "notes": {
-        "ar": "• تطبيق قلعة للجوال: افتح qalaa.org/app وسجّل بنفس حسابك، وتقدر تشغّل سيرفراتك وتطفّيها وتشوف اللاعبين من أي مكان بدون فتح بورتات\n• تنبيهات حقيقية على الجوال لما السيرفر يطيح أو لاعب يدخل\n• طرد لاعب وإرسال رسالة للسيرفر من الجوال\n• بطاقة جديدة في الإعدادات فيها كود تمسحه بالجوال\n• شريط عنوان جديد بتصميم قلعة",
-        "en": "• Qalaa phone app: open qalaa.org/app, sign in with the same account, and start, stop and watch your servers from anywhere with no port forwarding\n• Real phone alerts when a server crashes or a player joins\n• Kick a player and message the server from your phone\n• New card in Settings with a code to scan with your phone\n• New Qalaa-styled window title bar"
+        "ar": "• مودات ماينكرافت تدعم Forge مع Fabric: قلعة تركّب Forge المناسب لنسخة ماينكرافت بنفسها\n• صفحة المودات بشكل جديد ومرتب: نوع السيرفر فوق، والمثبّتة، وأضف مودات، والمودباكات، والأدوات كل وحدة لحالها\n• فحص التوافق: قلعة تقرأ كل مود وتقولك لو هو لنوع ثاني أو للاعبين فقط أو مكرر\n• لما تغيّر النوع من Fabric إلى Forge (أو العكس) موداتك تنحفظ على جنب وترجع لو رجعت\n• ارفع ملف ‎.jar بالسحب، وشغّل أو أوقف أي مود بضغطة\n• تصنيفات في البحث (أداء، تقنية، سحر، مغامرة...) ومودباكات Forge\n• إعادة تعيين كلمة السر صارت للمالك والإدارة بس: الإدارة تقدر تعيدها لحسابات المشغّل والمشاهد",
+        "en": "• Minecraft mods now support Forge as well as Fabric: Qalaa installs the right Forge for your Minecraft version\n• A new, tidy Mods page: server type on top, then Installed, Add mods, Modpacks and Tools each in its own section\n• Compatibility check: Qalaa reads every mod and tells you if it is for another loader, players only, or a duplicate\n• Switching Fabric to Forge (or back) keeps your old mods aside and brings them back if you return\n• Drag in a .jar file, and turn any mod on or off with one click\n• Categories in search (speed, tech, magic, adventure...) and Forge modpacks\n• Password reset is now only for the owner and admins: admins can reset operator and viewer accounts"
       },
-      "sig": "ZZoH0352OfVyPQ2AD_bYkM8CTUhM4lHbiRRZ0cGjl7JACf3XpQT93D0R5hUPpddh6gs0RSuWObcsnbUd_rU7DA"
+      "sig": "TErme0ntxKNofpKUZkachvvVham5RAt4Gv8-RXvYbHCy8UXIywVc3puLYjxRDCMPPutBBlIAKBfevEKZMVf4Bg"
     }
   ]
 }

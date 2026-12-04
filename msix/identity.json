@@ -1,0 +1,6 @@
+{
+  "_note": "Copy these from Partner Center > your app > Product identity. Until then the package is only for testing.",
+  "name": "Qalaa.Test",
+  "publisher": "CN=QalaaTest",
+  "publisherDisplayName": "Qalaa"
+}

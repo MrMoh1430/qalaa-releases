@@ -4,14 +4,14 @@
       "version": "1.0.9",
       "platform": "win32",
       "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.9.exe",
-      "sha256": "1bdeea078ca95c186513b3163e9dfef9d6ac27c4ea2449ac225ef539515d1dd0",
-      "size": 99925608,
-      "date": "2026-12-03T12:29:06.671Z",
+      "sha256": "ffdfb45126bfecb7f4478f6513f6abcbebb26a228aab5d99c99f308137b552c0",
+      "size": 99899085,
+      "date": "2026-12-04T01:43:01.446Z",
       "notes": {
         "ar": "• برامج الحماية (مكافح الفيروسات) صارت أقل تحذير من قلعة\n• تحديث محرّك البرنامج لآخر نسخة آمنة فيها كل إصلاحات الثغرات\n• قلعة صار له اسمه وأيقونته الخاصة في ويندوز بدل اسم المحرّك\n• قياس استهلاك السيرفرات للمعالج والرام صار أخف على جهازك",
         "en": "• Antivirus programs should warn about Qalaa much less\n• The app engine was updated to the latest secure version with all security fixes\n• Qalaa now shows its own name and icon in Windows instead of the engine's\n• Measuring CPU and RAM use of your servers is now lighter on your PC"
       },
-      "sig": "3X3TFVPHy9Ds7-1PSPzkwyx9-b8mRXQSULzjP7mPuS18HYLpkOciKtNebnk4p2fsVef6TcMEAFtlkjtNdNymCA"
+      "sig": "OALPmt0tHtNQt3YV76_KsVXJGgVp0fWjDwHKQTkBTiM_6t_1nEEPsiwI39Vs_V-XPEIaNA_SmEZu2sSJO9SGCQ"
     }
   ]
 }

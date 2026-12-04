@@ -1,17 +1,17 @@
 {
   "builds": [
     {
-      "version": "1.0.9",
+      "version": "1.0.10",
       "platform": "win32",
-      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.9.exe",
-      "sha256": "ffdfb45126bfecb7f4478f6513f6abcbebb26a228aab5d99c99f308137b552c0",
-      "size": 99899085,
-      "date": "2026-12-04T01:43:01.446Z",
+      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.10.exe",
+      "sha256": "ea932a836f64890e28dc07a44835916b635458cdb74f64e961fe598eaa6b13db",
+      "size": 99891865,
+      "date": "2026-12-04T11:17:57.440Z",
       "notes": {
-        "ar": "• برامج الحماية (مكافح الفيروسات) صارت أقل تحذير من قلعة\n• تحديث محرّك البرنامج لآخر نسخة آمنة فيها كل إصلاحات الثغرات\n• قلعة صار له اسمه وأيقونته الخاصة في ويندوز بدل اسم المحرّك\n• قياس استهلاك السيرفرات للمعالج والرام صار أخف على جهازك",
-        "en": "• Antivirus programs should warn about Qalaa much less\n• The app engine was updated to the latest secure version with all security fixes\n• Qalaa now shows its own name and icon in Windows instead of the engine's\n• Measuring CPU and RAM use of your servers is now lighter on your PC"
+        "ar": "• رابط دعوة لخويك: من «ادعُ أصدقاءك» اضغط «سوّ رابط الدعوة» وأرسله بالواتساب أو انسخه أو خله يصوّر الـQR\n• خويك يفتح الرابط من جواله أو كمبيوتره ويشوف: السيرفر شغال ولا لا، كم واحد داخل، العنوان بزر نسخ، وخطوات الدخول خطوة بخطوة للعبته\n• زر «ادخل الحين» للألعاب اللي تدعم الدخول من ستيم مباشرة (Rust و Garry's Mod و CS2 وغيرها) و FiveM\n• خويك يقدر يضغط «أنا جاي 🎮» أو «اطلب تشغيل السيرفر» ويوصلك إشعار على طول\n• تختار مدة الرابط (يوم، أسبوع، شهر أو دايم) وتلغيه متى ما بغيت، وتشوف كم واحد فتحه\n• خصوصيتك: يظهر اسم DuckDNS بدل الآي بي إذا مفعّل، و ARK يظهر اسم السيرفر بس، وكلمة السر ما تنحط إلا إذا اخترت",
+        "en": "• Invite link for friends: in \"Invite friends\" press \"Make the invite link\" and send it on WhatsApp, copy it, or let them scan the QR\n• Your friend opens it on a phone or PC and sees if the server is on, how many are playing, the address with a copy button, and step-by-step join steps for their game\n• \"Join now\" button for games that join straight from Steam (Rust, Garry's Mod, CS2 and more) and FiveM\n• Your friend can press \"I'm coming 🎮\" or \"Ask to start the server\" and you get a notification right away\n• Pick how long the link lasts (1 day, 1 week, 1 month or never), cancel it any time, and see how many opened it\n• Privacy: your DuckDNS name shows instead of your IP when set, ARK shows only the server name, and the password is added only if you choose"
       },
-      "sig": "OALPmt0tHtNQt3YV76_KsVXJGgVp0fWjDwHKQTkBTiM_6t_1nEEPsiwI39Vs_V-XPEIaNA_SmEZu2sSJO9SGCQ"
+      "sig": "gJ6Meoey_HACAnTQxCY1mLpjp736bT1Fta7JAceVTx7CVDJn17TjsT03fcOCu9hm6hnN8P2RU_wJpKTMsNcMDg"
     }
   ]
 }

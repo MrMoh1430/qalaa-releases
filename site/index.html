@@ -126,6 +126,12 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .frame img { display: block; width: 100%; height: auto; }
 .caption { color: var(--ink-3); font-size: 14px; text-align: center; margin-top: 14px; }
 
+/* ---------- promo video ---------- */
+.promo { padding-block: 56px 0; }
+.promo .head { margin-inline: auto; text-align: center; margin-bottom: 26px; }
+.player { position: relative; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; border: 1px solid var(--wall); background: #000; box-shadow: 0 40px 90px -30px #000; max-width: 960px; margin: 0 auto; }
+.player video { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+
 /* ---------- section heads ---------- */
 section.sec { padding-block: 84px; scroll-margin-top: 72px; }
 #download { scroll-margin-top: 72px; }
@@ -382,6 +388,18 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
   <div class="crenel"></div>
 </header>
 
+<section class="promo" id="video">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker" data-i="vk">شوف بنفسك</span>
+      <h2 data-i="vh">قلعة في 30 ثانية</h2>
+    </div>
+    <div class="player">
+      <video src="/qalaa-ad.mp4" poster="/qalaa-ad-poster.webp" controls playsinline preload="none" width="1920" height="1080"></video>
+    </div>
+  </div>
+</section>
+
 <div class="band">
   <div class="wrap shot">
     <div class="frame">
@@ -628,6 +646,7 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
     q7: "What is the Castle Servant?", a7: "An AI assistant inside the app. Pick a provider (free Gemini, Claude or ChatGPT) and ask it about your server, ports and settings.",
     h1: "Build your <em>castle</em> and invite your friends in",
     lede: "Qalaa installs and runs game servers on your computer in one click. Minecraft, ARK, FiveM, Counter-Strike 2 and 31 games in total. No commands, no hassle.",
+    vk: "See it yourself", vh: "Qalaa in 30 seconds",
     dlwin: "Download for Windows", dlsub: "Windows 10 / 11 · 64-bit · 1.0.9",
     soon: "Free. Updates install automatically from inside the app.",
     f1: "Free to start", f2: "Arabic and English", f3: "Control from your phone",

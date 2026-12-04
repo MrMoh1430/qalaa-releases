@@ -1,17 +1,17 @@
 {
   "builds": [
     {
-      "version": "1.0.10",
+      "version": "1.0.11",
       "platform": "win32",
-      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.10.exe",
-      "sha256": "2b77d39368a5d86805259ecc4cf018d8274c08684e68ab58eb19a4c5f59bf9d5",
-      "size": 99914722,
-      "date": "2026-12-04T11:56:57.171Z",
+      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.11.exe",
+      "sha256": "0b39b9cd919e903beea38014af9fe23272d588ac7d431058c7d749e88329ccac",
+      "size": 99920352,
+      "date": "2026-12-04T22:06:46.243Z",
       "notes": {
-        "ar": "• رابط دعوة لخويك: من «ادعُ أصدقاءك» اضغط «سوّ رابط الدعوة» وأرسله بالواتساب أو انسخه أو خله يصوّر الـQR\n• خويك يفتح الرابط من جواله أو كمبيوتره ويشوف: السيرفر شغال ولا لا، كم واحد داخل، العنوان بزر نسخ، وخطوات الدخول خطوة بخطوة للعبته\n• زر «ادخل الحين» للألعاب اللي تدعم الدخول من ستيم مباشرة (Rust و Garry's Mod و CS2 وغيرها) و FiveM\n• خويك يقدر يضغط «أنا جاي 🎮» أو «اطلب تشغيل السيرفر» ويوصلك إشعار على طول\n• تختار مدة الرابط (يوم، أسبوع، شهر أو دايم) وتلغيه متى ما بغيت، وتشوف كم واحد فتحه\n• خصوصيتك: يظهر اسم DuckDNS بدل الآي بي إذا مفعّل، و ARK يظهر اسم السيرفر بس، وكلمة السر ما تنحط إلا إذا اخترت",
-        "en": "• Invite link for friends: in \"Invite friends\" press \"Make the invite link\" and send it on WhatsApp, copy it, or let them scan the QR\n• Your friend opens it on a phone or PC and sees if the server is on, how many are playing, the address with a copy button, and step-by-step join steps for their game\n• \"Join now\" button for games that join straight from Steam (Rust, Garry's Mod, CS2 and more) and FiveM\n• Your friend can press \"I'm coming 🎮\" or \"Ask to start the server\" and you get a notification right away\n• Pick how long the link lasts (1 day, 1 week, 1 month or never), cancel it any time, and see how many opened it\n• Privacy: your DuckDNS name shows instead of your IP when set, ARK shows only the server name, and the password is added only if you choose"
+        "ar": "• حماية أقوى لحسابك واشتراكك: اشتراك Pro يتأكد منه سيرفر قلعة نفسه، فما أحد يقدر يغشّ فيه\n• مفتاح Pro يتفعّل على حسابك أول مرة تلصقه، وما يشتغل على حساب ثاني\n• لو قعدت أكثر من 3 أيام بدون نت، Pro يوقف مؤقتا ويرجع أول ما تتصل\n• المشاركة في قائمة الغشاشين والقوالب صارت تحتاج تسجيل دخول، عشان ما أحد يعبث فيها\n• ملفات البرنامج صارت مقفلة: لو أحد عدّلها ما يشتغل البرنامج\n• تطبيق الجوال يتصل بس لما تستخدمه، عشان يخفف الضغط",
+        "en": "• Stronger protection for your account and plan: the Qalaa server itself checks Pro, so nobody can fake it\n• A Pro key is activated on your account the first time you paste it, and does not work on another account\n• If you are offline for more than 3 days, Pro pauses and comes back as soon as you connect\n• Sharing to the cheater list and templates now needs sign-in, so nobody can mess with them\n• The app files are locked: if anyone edits them, the app will not start\n• The phone app connects only when you use it, to keep things light"
       },
-      "sig": "ULnhzlky6v4KzC13Il24m_6O_VX9V69unyzspJqjWJVMZZHQiPa-0X7iFDXPUXC1Kux9eyU7_KRBUVLRRJt3Cg"
+      "sig": "UstSeY2i9AMR90UJ1NoDjeoSd0K1hDIl0cLizOTeCtke7Rm0IyC5d6wdUP5PGxYDeE1FItmAFC_r_mfJFl0eCg"
     }
   ]
 }

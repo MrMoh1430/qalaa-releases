@@ -126,6 +126,20 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .frame img { display: block; width: 100%; height: auto; }
 .caption { color: var(--ink-3); font-size: 14px; text-align: center; margin-top: 14px; }
 
+/* ---------- discord ---------- */
+.btn-discord { background: #5865f2; color: #fff; box-shadow: 0 8px 26px -10px #5865f2; }
+.btn-discord:hover { transform: translateY(-2px); background: #4f5be0; }
+.nav-disc { display: inline-flex; align-items: center; gap: 8px; margin-inline-start: 4px; padding: 7px 14px; border-radius: 999px; background: #5865f2; color: #fff; text-decoration: none; font: 500 14px var(--f-body); white-space: nowrap; transition: background .15s; }
+.nav-disc:hover { background: #4f5be0; }
+.nav-disc svg, .btn-discord svg { width: 18px; height: 18px; flex: none; }
+@media (max-width: 760px) { .nav-disc { margin-inline-start: auto; } .nav-disc span { display: none; } .nav-disc { padding: 8px 10px; } .lang { margin-inline-start: 0; } }
+
+/* ---------- promo video ---------- */
+.promo { padding-block: 56px 0; }
+.promo .head { margin-inline: auto; text-align: center; margin-bottom: 26px; }
+.player { position: relative; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; border: 1px solid var(--wall); background: #000; box-shadow: 0 40px 90px -30px #000; max-width: 960px; margin: 0 auto; }
+.player video { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+
 /* ---------- section heads ---------- */
 section.sec { padding-block: 84px; scroll-margin-top: 72px; }
 #download { scroll-margin-top: 72px; }
@@ -309,13 +323,14 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
   <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h12l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
   <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-discord" viewBox="0 0 24 24"><path fill="currentColor" d="M19.6 5.2A17 17 0 0 0 15.4 4l-.5 1.1a15.7 15.7 0 0 0-4.8 0L9.6 4a17 17 0 0 0-4.2 1.3C2.7 9.3 2 13.2 2.3 17a17.2 17.2 0 0 0 5.2 2.6l1.1-1.8a11 11 0 0 1-1.8-.9l.4-.3a12.2 12.2 0 0 0 10.4 0l.4.3c-.6.4-1.2.7-1.8.9l1.1 1.8a17.1 17.1 0 0 0 5.2-2.6c.4-4.4-.7-8.3-2.9-11.8zM8.7 14.7c-1 0-1.9-1-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1zm6.6 0c-1 0-1.9-1-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1z"/></symbol>
   <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h13l-3-3M20 16H7l3 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </svg>
 
 <nav class="nav">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Qalaa">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2ee6c0"/><stop offset="1" stop-color="#1689a8"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="#131b24"/><path d="M14 50V24h6v5h5v-5h6v5h2v-5h6v5h5v-5h6v26H38V40a6 6 0 0 0-12 0v10z" fill="url(#lg)"/><rect x="29" y="12" width="6" height="10" rx="1" fill="#e9b872"/><path d="M35 12l8 3-8 3z" fill="#e9b872"/></svg>
+      <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2ee6c0"/><stop offset="1" stop-color="#1689a8"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="#131b24"/><rect x="31" y="9" width="2" height="18" fill="#e9b872"/><path d="M33 9l10 3.75-10 3.75z" fill="#e9b872"/><path d="M14 50V24h6v5h5v-5h14v5h5v-5h6v26H38V40a6 6 0 0 0-12 0v10z" fill="url(#lg)"/></svg>
       <b data-i="brand">قلعة</b>
     </a>
     <ul>
@@ -325,6 +340,7 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
       <li><a href="#faq" data-i="nav4">أسئلة</a></li>
       <li><a href="/app/" data-i="nav5">تطبيق الجوال</a></li>
     </ul>
+    <a class="nav-disc" href="https://discord.gg/rfXA54Bx3k" target="_blank" rel="noopener" aria-label="Discord"><svg><use href="#i-discord"/></svg><span data-i="navdisc">ديسكورد</span></a>
     <button class="lang" id="lang-toggle" type="button">English</button>
   </div>
 </nav>
@@ -338,7 +354,12 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
       <p class="lede" data-i="lede">قلعة تثبّت وتشغّل سيرفرات الألعاب على كمبيوترك بضغطة زر. ماينكرافت، آرك، FiveM، كاونتر سترايك 2 و31 لعبة. بدون أوامر وبدون تعقيد.</p>
       <div class="ksa"><img class="ksa-flag" src="/ksa-flag.webp" width="36" height="24" alt="علم السعودية"><span data-i="ksa">تطبيق سعودي 100% بأيدي مطورين سعوديين</span></div>
       <div class="cta-row">
+<<<<<<< HEAD
         <a class="btn btn-main" href="https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.10.exe" target="_blank" rel="noopener"><svg><use href="#i-win"/></svg><span><span data-i="dlwin">حمّل لويندوز</span><small data-i="dlsub">Windows 10 / 11 · 64-bit · 1.0.10</small></span></a>
+=======
+        <a class="btn btn-main" href="https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.9.exe" target="_blank" rel="noopener"><svg><use href="#i-win"/></svg><span><span data-i="dlwin">حمّل لويندوز</span><small data-i="dlsub">Windows 10 / 11 · 64-bit · 1.0.9</small></span></a>
+        <a class="btn btn-discord" href="https://discord.gg/rfXA54Bx3k" target="_blank" rel="noopener"><svg><use href="#i-discord"/></svg><span><span data-i="discbtn">انضم لمجتمعنا في ديسكورد</span><small data-i="discsub">المطوّر متواجد ويساعدك فوراً</small></span></a>
+>>>>>>> origin/main
         <a class="btn btn-ghost" href="#pricing"><svg><use href="#i-crown"/></svg><span><span data-i="seepro">شوف باقة Pro</span><small data-i="seeprosub">من 10 ر.س أسبوعياً</small></span></a>
       </div>
       <p class="soon-note" data-i="soon">مجاني. التحديثات تنزل تلقائياً من داخل التطبيق.</p>
@@ -362,11 +383,11 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
         <!-- curtain walls -->
         <path class="blk" style="animation-delay:.45s" d="M104 400V232h12v-14h16v14h12v-14h16v14h12v168z" fill="url(#cg2)"/>
         <path class="blk" style="animation-delay:.55s" d="M308 400V232h12v-14h16v14h12v-14h16v14h12v168z" fill="url(#cg2)"/>
+        <!-- flag (behind the keep) -->
+        <rect class="blk" style="animation-delay:.6s" x="236.5" y="40" width="7" height="72" rx="2" fill="#e9b872"/>
+        <path class="flag" d="M243.5 42l34 12-34 12z" fill="#e9b872"/>
         <!-- central keep -->
-        <path class="blk" style="animation-delay:.7s" d="M160 400V120h18V98h22v22h12V98h22v22h12V98h22v22h12V98h22v22h18v280H268v-62a28 28 0 0 0-56 0v62z" fill="url(#cg)"/>
-        <!-- flag -->
-        <rect class="blk" style="animation-delay:1.2s" x="236" y="40" width="7" height="58" rx="2" fill="#e9b872"/>
-        <path class="flag" d="M243 42l34 12-34 12z" fill="#e9b872"/>
+        <path class="blk" style="animation-delay:.7s" d="M160 400V120h18V98h22v22h12V98h56v22h12V98h22v22h18v280H268v-62a28 28 0 0 0-56 0v62z" fill="url(#cg)"/>
         <!-- windows -->
         <rect class="win" x="196" y="160" width="16" height="26" rx="8" fill="#e9b872" opacity=".9"/>
         <rect class="win" style="animation-delay:1s" x="268" y="160" width="16" height="26" rx="8" fill="#e9b872" opacity=".9"/>
@@ -381,6 +402,18 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
   </div>
   <div class="crenel"></div>
 </header>
+
+<section class="promo" id="video">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker" data-i="vk">شوف بنفسك</span>
+      <h2 data-i="vh">قلعة في 30 ثانية</h2>
+    </div>
+    <div class="player">
+      <video src="/qalaa-ad.mp4" poster="/qalaa-ad-poster.webp" controls playsinline preload="none" width="1920" height="1080"></video>
+    </div>
+  </div>
+</section>
 
 <div class="band">
   <div class="wrap shot">
@@ -586,7 +619,7 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
 
   <section class="final" id="download">
     <div class="wrap">
-      <svg class="final-castle" viewBox="0 0 64 64" aria-hidden="true"><path d="M14 50V24h6v5h5v-5h6v5h2v-5h6v5h5v-5h6v26H38V40a6 6 0 0 0-12 0v10z" fill="url(#lg)"/><rect x="29" y="12" width="6" height="10" rx="1" fill="#e9b872"/><path d="M35 12l8 3-8 3z" fill="#e9b872"/></svg>
+      <svg class="final-castle" viewBox="0 0 64 64" aria-hidden="true"><rect x="31" y="9" width="2" height="18" fill="#e9b872"/><path d="M33 9l10 3.75-10 3.75z" fill="#e9b872"/><path d="M14 50V24h6v5h5v-5h14v5h5v-5h6v26H38V40a6 6 0 0 0-12 0v10z" fill="url(#lg)"/></svg>
       <h2 data-i="endh">قلعتك جاهزة تنبني</h2>
       <p data-i="endp">حمّل قلعة، اختر لعبتك، وخل أصحابك يدخلون الليلة.</p>
       <div class="cta-row" style="margin-top:28px">
@@ -628,7 +661,13 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
     q7: "What is the Castle Servant?", a7: "An AI assistant inside the app. Pick a provider (free Gemini, Claude or ChatGPT) and ask it about your server, ports and settings.",
     h1: "Build your <em>castle</em> and invite your friends in",
     lede: "Qalaa installs and runs game servers on your computer in one click. Minecraft, ARK, FiveM, Counter-Strike 2 and 31 games in total. No commands, no hassle.",
+<<<<<<< HEAD
     dlwin: "Download for Windows", dlsub: "Windows 10 / 11 · 64-bit · 1.0.10",
+=======
+    navdisc: "Discord", discbtn: "Join our Discord community", discsub: "The developer is there to help you",
+    vk: "See it yourself", vh: "Qalaa in 30 seconds",
+    dlwin: "Download for Windows", dlsub: "Windows 10 / 11 · 64-bit · 1.0.9",
+>>>>>>> origin/main
     soon: "Free. Updates install automatically from inside the app.",
     f1: "Free to start", f2: "Arabic and English", f3: "Control from your phone",
     cap: "A real screenshot: a Minecraft server online, with players connected and the live console.",

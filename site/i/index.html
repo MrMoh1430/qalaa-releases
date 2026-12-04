@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://shared.akamai.steamstatic.com https://cdn.cloudflare.steamstatic.com; connect-src https://zwwnxondttdthxojoyxw.supabase.co; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>دعوة | Qalaa قلعة</title>
+<meta name="theme-color" content="#080c11">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@600;700&family=Readex+Pro:wght@300;400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+:root { --bg:#080c11; --card:#0d131a; --card2:#111922; --line:#1b2631; --ink:#e8eef3; --ink2:#9aaaba; --ink3:#66788a; --torch:#2ee6c0; --sand:#e9b872; --green:#3ddc84; --amber:#f5b14c; --red:#ff6b6b; color-scheme: dark; }
+* { box-sizing: border-box; }
+html, body { margin:0; }
+body { min-height:100vh; background:radial-gradient(120% 60% at 50% -10%, #12303a 0%, var(--bg) 60%); color:var(--ink); font:400 16px/1.7 "Readex Pro","Segoe UI",Tahoma,sans-serif; }
+a { color:var(--torch); }
+.wrap { max-width:520px; margin:0 auto; padding:0 16px; }
+header .wrap { display:flex; align-items:center; gap:12px; height:64px; }
+.brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); font:700 22px "Reem Kufi",sans-serif; }
+.brand svg { width:32px; height:32px; }
+.lang { margin-inline-start:auto; border:1px solid #26333f; background:#131b24; color:var(--ink); border-radius:999px; padding:6px 14px; font:500 14px "Readex Pro",sans-serif; cursor:pointer; }
+main { padding:8px 0 48px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:22px; overflow:hidden; box-shadow:0 24px 70px rgba(0,0,0,.45); }
+.hero { position:relative; aspect-ratio: 460 / 215; background:linear-gradient(135deg,#1c3a44,#0d131a) center/cover; }
+.hero::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, transparent 40%, var(--card) 100%); }
+.from { position:absolute; z-index:1; top:12px; inset-inline-start:12px; background:rgba(8,12,17,.72); backdrop-filter:blur(6px); border:1px solid rgba(255,255,255,.08); border-radius:999px; padding:4px 12px; font-size:13px; color:var(--ink); }
+.body { padding:4px 20px 22px; display:grid; gap:16px; }
+h1 { margin:0; font:700 26px/1.3 "Reem Kufi",sans-serif; word-break:break-word; }
+.game { color:var(--ink2); font-size:14px; }
+.row { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+.pill { display:inline-flex; align-items:center; gap:7px; padding:5px 12px; border-radius:999px; font-size:14px; font-weight:500; border:1px solid var(--line); background:var(--card2); }
+.pill i { width:9px; height:9px; border-radius:50%; background:currentColor; }
+.online { color:var(--green); } .online i { box-shadow:0 0 0 0 rgba(61,220,132,.6); animation:pulse 1.8s infinite; }
+.starting, .sleeping, .stopping, .updating, .installing { color:var(--amber); }
+.offline, .unknown { color:var(--ink3); }
+@keyframes pulse { 70% { box-shadow:0 0 0 8px rgba(61,220,132,0); } 100% { box-shadow:0 0 0 0 rgba(61,220,132,0); } }
+.muted { color:var(--ink2); font-size:14px; }
+.dim { color:var(--ink3); font-size:13px; }
+.box { background:var(--card2); border:1px solid var(--line); border-radius:14px; padding:12px 14px; }
+.label { color:var(--ink3); font-size:13px; margin-bottom:6px; }
+.addr { display:flex; align-items:center; gap:10px; justify-content:space-between; }
+.addr code { font:500 15.5px "JetBrains Mono",Consolas,monospace; direction:ltr; overflow-wrap:anywhere; color:var(--ink); }
+.parts { margin-top:6px; }
+button, .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; border:1px solid var(--line); background:#16202a; color:var(--ink); border-radius:12px; padding:9px 14px; font:500 15px "Readex Pro",sans-serif; cursor:pointer; text-decoration:none; white-space:nowrap; }
+button:hover, .btn:hover { border-color:#2a3a48; }
+.primary { background:var(--torch); color:#04241d; border-color:transparent; font-weight:600; }
+.primary:hover { filter:brightness(1.07); }
+.sand { background:var(--sand); color:#2b1d05; border-color:transparent; font-weight:600; }
+.big { width:100%; padding:13px 16px; font-size:16px; }
+ol.steps { margin:0; padding:0; list-style:none; counter-reset:s; display:grid; gap:8px; }
+ol.steps li { counter-increment:s; display:flex; gap:12px; align-items:flex-start; color:var(--ink); font-size:15px; }
+ol.steps li::before { content:counter(s); flex:none; width:26px; height:26px; border-radius:50%; display:grid; place-items:center; background:rgba(46,230,192,.12); color:var(--torch); font-weight:600; font-size:13px; margin-top:1px; }
+.sec { white-space:pre-wrap; color:var(--ink2); font-size:14px; }
+.pass { font-family:"JetBrains Mono",monospace; direction:ltr; letter-spacing:1px; }
+.dc { background:#5865f2; color:#fff; border-color:transparent; }
+input.name { width:100%; background:var(--bg); border:1px solid var(--line); border-radius:12px; color:var(--ink); padding:10px 12px; font:400 15px "Readex Pro",sans-serif; }
+.ok-msg { color:var(--green); font-size:14px; text-align:center; }
+.center { text-align:center; padding:48px 24px; }
+.center .big-ic { font-size:54px; line-height:1; }
+.hidden { display:none !important; }
+footer { text-align:center; color:var(--ink3); font-size:13px; padding:20px 0 30px; }
+footer a { color:var(--ink2); text-decoration:none; }
+.skel { height:220px; display:grid; place-items:center; color:var(--ink3); }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="/"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2ee6c0"/><stop offset="1" stop-color="#1689a8"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="#131b24"/><path d="M14 50V24h6v5h5v-5h6v5h2v-5h6v5h5v-5h6v26H38V40a6 6 0 0 0-12 0v10z" fill="url(#lg)"/><rect x="29" y="12" width="6" height="10" rx="1" fill="#e9b872"/><path d="M35 12l8 3-8 3z" fill="#e9b872"/></svg><span id="brandT">قلعة</span></a>
+<button class="lang" id="lang" type="button">English</button>
+</div></header>
+<main class="wrap"><div class="card" id="card"><div class="skel" id="loading">…</div></div></main>
+<footer><span id="foot"></span> · <a href="/">qalaa.org</a></footer>
+<script src="/i/invite.js"></script>
+</body>
+</html>

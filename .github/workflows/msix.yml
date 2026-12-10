@@ -57,6 +57,8 @@ jobs:
           Start-Sleep 5
           "Qalaa data folder $env:USERPROFILE\Qalaa (should have settings.json):"; Get-ChildItem "$env:USERPROFILE\Qalaa" -ErrorAction SilentlyContinue | Select-Object -First 8 -ExpandProperty Name
           "Package private copy (Electron cache only):"; Get-ChildItem "$env:LOCALAPPDATA\Packages\$($p.PackageFamilyName)\LocalCache" -Recurse -Depth 2 -ErrorAction SilentlyContinue | Select-Object -First 8 -ExpandProperty FullName
+          $diag = "panelOk=$ok; profile=" + ((Get-ChildItem "$env:USERPROFILE\Qalaa" -Name -ErrorAction SilentlyContinue) -join ',') + "; appdata=" + ((Get-ChildItem "$env:APPDATA\Qalaa" -Name -ErrorAction SilentlyContinue) -join ',') + "; cache=" + ((Get-ChildItem "$env:LOCALAPPDATA\Packages\$($p.PackageFamilyName)\LocalCache" -Recurse -Depth 3 -Name -ErrorAction SilentlyContinue | Select-Object -First 15) -join ',') + "; procs=" + ((Get-Process Qalaa -ErrorAction SilentlyContinue).Count)
+          "::notice title=Store package check::$diag"
           if (Select-String -Path pkg\AppxManifest.xml -Pattern 'unvirtualizedResources' -Quiet) { throw "manifest still asks for unvirtualizedResources" }
           if (-not $ok) { throw "Qalaa did not answer on http://127.0.0.1:8420" }
           if (-not (Test-Path "$env:USERPROFILE\Qalaa\settings.json")) { throw "Qalaa did not write its data to $env:USERPROFILE\Qalaa" }

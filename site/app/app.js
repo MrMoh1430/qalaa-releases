@@ -69,6 +69,9 @@
     const m = String((e && e.message) || e || '');
     if (/invalid login|invalid credentials/i.test(m)) return L('الإيميل أو كلمة المرور غلط.', 'Wrong email or password.');
     if (/not confirmed/i.test(m)) return L('افتح رابط التأكيد اللي وصلك على الإيميل أول.', 'Open the confirmation link in your email first.');
+    if (/customer not found/i.test(m)) return L('ما لقينا حساب بهذا الرقم أو الإيميل.', 'No account with that customer ID or email.');
+    if (/owners only/i.test(m)) return L('هذي للمالك بس.', 'Owners only.');
+    if (/could not find the function public\.qalaa_beta/i.test(m)) return L('تحتاج تشغّل ملف qalaa-1.0.12.sql في Supabase أول.', 'Run qalaa-1.0.12.sql in Supabase first.');
     if (/team only/i.test(m)) return L('هذي لفريق قلعة بس.', 'This is for the Qalaa team only.');
     if (/only owners can cancel lifetime/i.test(m)) return L('مفاتيح مدى الحياة يلغيها المالك بس.', 'Only owners can cancel lifetime keys.');
     if (/email not set up/i.test(m)) return L('الإرسال من support@qalaa.org مو مفعّل للحين (يحتاج مفتاح Resend في Supabase).', 'Sending from support@qalaa.org is not set up yet (needs the Resend key in Supabase).');
@@ -444,6 +447,9 @@
     });
   }
 
+  // Beta tester badge (Qalaa 1.0.12): given by hand by an owner, stored in the account's app_metadata.beta
+  const betaSvg = (sz = 18) => `<svg width="${sz}" height="${sz}" viewBox="0 0 64 64" aria-hidden="true" style="flex:none"><path d="M32 3l24 9v18c0 15-10 26-24 31C18 56 8 45 8 30V12z" fill="#0f1720" stroke="#e9b872" stroke-width="3"/><rect x="31" y="13" width="2" height="15" fill="#e9b872"/><path d="M33 13l8 3-8 3z" fill="#e9b872"/><path d="M19 46V28h4v4h4v-4h10v4h4v-4h4v18h-8v-7a5 5 0 0 0-10 0v7z" fill="#2ee6c0"/><path d="M32 50.5l1.4 2.9 3.1.4-2.3 2.1.6 3.1-2.8-1.5-2.8 1.5.6-3.1-2.3-2.1 3.1-.4z" fill="#ffe2a8"/></svg>`;
+  const betaChip = () => `<span class="beta-chip">${betaSvg()}${L('مختبر بيتا', 'Beta tester')}</span>`;
   // ----- team (owners and customer support) -----
   async function rpc(fn, args) { const { data, error } = await sb.rpc(fn, args || {}); if (error) throw error; return data; }
   async function loadStaff() { try { S.staff = await rpc('qalaa_staff_me'); } catch { S.staff = null; } renderSoon(); }
@@ -472,7 +478,7 @@
       body = `<form class="row" id="cf"><input class="in grow" id="q" placeholder="${L('رقم العميل أو الإيميل', 'Customer ID or email')}" dir="ltr" autocomplete="off" value="${esc(S.custQ || '')}"><button class="btn primary icon" aria-label="${L('بحث', 'Search')}">${icon('search')}</button></form>
         ${list.map((c) => { const pro = c.pro_until && Date.parse(c.pro_until) > Date.now(); return `<div class="card stack"><div class="row"><div class="avatar">${esc(String(c.name || '?').slice(0, 1))}</div><div class="grow"><b dir="auto">${esc(c.name || '?')}</b><div class="dim mono ellipsis">${esc(c.email || '')}</div></div>${pro ? '<span class="pill gold">Pro</span>' : `<span class="tag">${L('مجاني', 'Free')}</span>`}</div>
           <div class="dim">${L('رقم العميل', 'Customer ID')}: <span class="mono">${esc(c.cid || '-')}</span> · ${L('سجّل', 'Joined')} ${fmtDate(c.created_at)}${c.last_sign_in ? ` · ${L('آخر دخول', 'Last sign-in')} ${fmtDate(c.last_sign_in)}` : ''}${pro ? ` · Pro ${L('إلى', 'until')} ${fmtDate(c.pro_until)}` : ''}</div>
-          <div class="actions">${c.email ? `<button class="btn sm" data-mail="${esc(c.email)}" data-name="${esc(c.name || '')}">${icon('mail')}${L('راسله', 'Email')}</button>` : ''}<button class="btn sm" data-newkey="${esc(c.cid || c.email || '')}" data-name="${esc(c.name || '')}">${icon('key')}${L('سوّ له مفتاح', 'Make a key')}</button></div></div>`; }).join('')}
+          <div class="actions">${c.email ? `<button class="btn sm" data-mail="${esc(c.email)}" data-name="${esc(c.name || '')}">${icon('mail')}${L('راسله', 'Email')}</button>` : ''}<button class="btn sm" data-newkey="${esc(c.cid || c.email || '')}" data-name="${esc(c.name || '')}">${icon('key')}${L('سوّ له مفتاح', 'Make a key')}</button>${S.staff.role === 'owner' ? `<button class="btn sm ${c.beta ? 'stop' : ''}" data-beta="${esc(c.cid || c.email || '')}" data-on="${c.beta ? 0 : 1}" data-name="${esc(c.name || '')}">${c.beta ? L('اسحب شارة بيتا', 'Remove Beta badge') : L('شارة مختبر بيتا', 'Beta tester badge')}</button>` : ''}</div>${c.beta ? `<div>${betaChip()}</div>` : ''}</div>`; }).join('')}
         ${S.custQ && !list.length && !S.teamLoading ? `<div class="card dim">${L('ما لقينا أحد.', 'Nobody found.')}</div>` : ''}`;
     } else {
       const q = String(S.keyQ || '').toLowerCase();
@@ -492,6 +498,11 @@
     $$('[data-rep]').forEach((b) => (b.onclick = () => busy(b, async () => { await rpc('qalaa_report_close', { p_id: Number(b.dataset.rep), p_reopen: b.dataset.open !== '1' }); toast(L('تم ✓', 'Done ✓'), 'ok'); await loadTeam(); })));
     if ($('#cf')) $('#cf').onsubmit = (e) => { e.preventDefault(); const q = $('#q').value.trim(); if (!q) return; S.custQ = q; $('#q').blur(); busy($('#cf button'), async () => { S.customers = await rpc('qalaa_customer_find', { p_q: q }); renderSoon(); }); };
     if ($('#kq')) $('#kq').oninput = (e) => { S.keyQ = e.target.value; clearTimeout(S.kqT); S.kqT = setTimeout(() => { const pos = e.target.selectionStart; e.target.blur(); render(); const k = $('#kq'); if (k) { k.focus(); k.setSelectionRange(pos, pos); } }, 350); };
+    $$('[data-beta]').forEach((b) => (b.onclick = async () => {
+      const on = b.dataset.on === '1', who = b.dataset.name || L('هذا العميل', 'this customer');
+      if (!(await confirmSheet(on ? L(`تعطي ${who} شارة مختبر بيتا؟`, `Give ${who} the Beta tester badge?`) : L(`تسحب الشارة من ${who}؟`, `Remove the badge from ${who}?`), on ? L('تطلع له في قلعة مع رسالة شكر لما يتحدّث حسابه (خلال ساعات).', 'They see it in Qalaa with a thank-you message when their account refreshes (within hours).') : L('تختفي الشارة من حسابه.', 'The badge disappears from their account.'), on ? L('أعطه الشارة', 'Give badge') : L('اسحب الشارة', 'Remove badge'), !on))) return;
+      busy(b, async () => { await rpc('qalaa_beta_set', { p_q: b.dataset.beta, p_on: on }); toast(L('تم ✓', 'Done ✓'), 'ok'); S.customers = await rpc('qalaa_customer_find', { p_q: S.custQ }); renderSoon(); });
+    }));
     $$('[data-mail]').forEach((b) => (b.onclick = () => emailSheet(b.dataset.mail, b.dataset.name, b.dataset.rid || null)));
     $$('[data-newkey]').forEach((b) => (b.onclick = () => newKeySheet(b.dataset.newkey, b.dataset.name)));
     $$('[data-key]').forEach((b) => (b.onclick = async () => {
@@ -593,7 +604,7 @@
     const pro = u.app_metadata && u.app_metadata.pro_until && Date.parse(u.app_metadata.pro_until) > Date.now();
     return `<header class="top"><div class="grow"><h1>${L('حسابي', 'Account')}</h1></div></header>
       <main class="page fade-in">
-        <div class="card row"><div class="avatar" style="width:48px;height:48px;font-size:18px">${esc((name || u.email || '?').slice(0, 1).toUpperCase())}</div><div class="grow"><b dir="auto">${esc(name || L('بدون اسم', 'No name'))}</b><div class="dim mono ellipsis">${esc(u.email || '')}</div></div>${pro ? '<span class="pill gold">Pro</span>' : ''}</div>
+        <div class="card row"><div class="avatar" style="width:48px;height:48px;font-size:18px">${esc((name || u.email || '?').slice(0, 1).toUpperCase())}</div><div class="grow"><b dir="auto">${esc(name || L('بدون اسم', 'No name'))}</b><div class="dim mono ellipsis">${esc(u.email || '')}</div>${u.app_metadata && u.app_metadata.beta ? `<div style="margin-top:6px">${betaChip()}</div>` : ''}</div>${pro ? '<span class="pill gold">Pro</span>' : ''}</div>
         ${standalone() ? '' : `<div class="card stack"><b>${icon('phone')} ${L('ثبّت قلعة على جوالك', 'Install Qalaa on your phone')}</b>
           ${installEvt ? `<button class="btn primary" id="install">${L('ثبّت الحين', 'Install now')}</button>` : isIOS() ? `<ol class="steps"><li>${L('اضغط زر المشاركة', 'Tap the Share button')} ${icon('share')}</li><li>${L('اختر "إضافة إلى الشاشة الرئيسية"', 'Choose "Add to Home Screen"')}</li><li>${L('افتح قلعة من الأيقونة الجديدة', 'Open Qalaa from the new icon')}</li></ol>` : `<div class="dim">${L('من قائمة المتصفح اختر "تثبيت التطبيق" أو "إضافة للشاشة الرئيسية".', 'From the browser menu choose "Install app" or "Add to Home screen".')}</div>`}</div>`}
         <div class="card stack">

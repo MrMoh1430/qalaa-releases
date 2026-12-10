@@ -169,3 +169,6 @@ input.in:focus, textarea.in:focus { outline: 2px solid var(--torch); outline-off
 .fade-in > *:nth-child(2) { animation-delay: .04s; } .fade-in > *:nth-child(3) { animation-delay: .08s; } .fade-in > *:nth-child(4) { animation-delay: .12s; } .fade-in > *:nth-child(n+5) { animation-delay: .16s; }
 @keyframes rise { from { opacity: 0; transform: translateY(8px); } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* Beta tester badge (Qalaa 1.0.12) */
+.beta-chip { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px 3px 6px; border-radius: 999px; font-size: 12px; font-weight: 700; color: #f3d29e; white-space: nowrap; background: linear-gradient(135deg, #e9b8722e, #2ee6c01a); border: 1px solid #e9b87273; }

@@ -47,6 +47,6 @@
     <Capability Name="privateNetworkClientServer" />
     <rescap:Capability Name="runFullTrust" />
   </Capabilities>
-  <!-- No unvirtualizedResources (denied by Store certification, 2026-12-10). From 1.0.15 the Store copy keeps its
+  <!-- No restricted virtualization capability (denied by Store certification, 2026-12-10). From 1.0.15 the Store copy keeps its
        servers, worlds, backups and settings in %USERPROFILE%\Qalaa, which MSIX does not virtualize. -->
 </Package>

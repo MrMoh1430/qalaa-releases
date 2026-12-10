@@ -278,8 +278,9 @@
   const gb = (b) => (b / 1073741824).toFixed(1);
   const initials = (s) => String(s || '?').replace(/[^A-Za-z0-9]/g, '').slice(0, 2).toUpperCase() || 'Q';
   // Game pictures: Steam store art, loaded by the phone straight from Steam's image servers (same art the PC app shows).
-  const STEAM = { 'ark-sa': 2399830, 'ark-se': 346110, sotf: 1326470, valheim: 892970, rust: 252490, palworld: 1623730, zomboid: 108600, terraria: 105600, gmod: 4000, fivem: 271590, gtasa: 12120, beammp: 284160, sdtd: 251570, satisfactory: 526870, enshrouded: 1203620, vrising: 1604030, unturned: 304930, cs2: 730, tf2: 440, l4d2: 550, dst: 322330, conan: 440900, sandstorm: 581320, soulmask: 2646460, abiotic: 427410, corekeeper: 1621690, barotrauma: 602960, kf2: 232090, necesse: 1169040, squad: 393380 };
-  const artUrl = (s) => { const id = Number(s.art) || STEAM[s.gameId]; return id > 0 && id < 1e8 ? `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${id}/header.jpg` : null; };
+  const STEAM = { 'ark-sa': 2399830, 'ark-se': 346110, sotf: 1326470, valheim: 892970, rust: 252490, palworld: 1623730, zomboid: 108600, terraria: 105600, gmod: 4000, beammp: 284160, sdtd: 251570, satisfactory: 526870, enshrouded: 1203620, vrising: 1604030, unturned: 304930, cs2: 730, tf2: 440, l4d2: 550, dst: 322330, conan: 440900, sandstorm: 581320, soulmask: 2646460, abiotic: 427410, corekeeper: 1621690, barotrauma: 602960, kf2: 232090, necesse: 1169040, squad: 393380 };
+  const NO_ART = new Set([12120, 271590]); // GTA San Andreas, GTA V (FiveM): no store pictures
+  const artUrl = (s) => { const id = Number(s.art) || STEAM[s.gameId]; return id > 0 && id < 1e8 && !NO_ART.has(id) ? `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${id}/header.jpg` : null; };
   // Games with no Steam picture (like Minecraft) get an original drawn blocky landscape in the game's colour.
   const scene = (s) => {
     const c = safeColor(s.color); let seed = 0; for (const ch of String(s.gameId || s.name)) seed = (seed * 31 + ch.charCodeAt(0)) >>> 0;

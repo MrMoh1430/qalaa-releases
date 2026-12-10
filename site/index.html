@@ -181,6 +181,8 @@ section.sec { padding-block: 84px; scroll-margin-top: 72px; }
 .feat .ic svg { width: 22px; height: 22px; }
 .feat h3 { font-size: 18px; font-family: var(--f-body); font-weight: 500; }
 .feat p { color: var(--ink-2); font-size: 15px; }
+.trust { display: block; margin-top: 10px; font-size: 13px; line-height: 1.7; color: var(--ink-2); opacity: .9; }
+.trust a { color: inherit; text-decoration: underline; }
 .feat .pro { font-size: 11.5px; color: var(--sand); border: 1px solid color-mix(in srgb, var(--sand) 40%, transparent); border-radius: 999px; padding: 1px 8px; margin-inline-start: 6px; font-weight: 500; vertical-align: 2px; }
 @media (max-width: 900px) { .feats { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .feats { grid-template-columns: 1fr; } }
@@ -349,12 +351,12 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
   <div class="stars"></div>
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow"><i></i><span data-i="eyebrow">سيرفرك يشتغل على جهازك، مجاناً</span><span class="ver">v1.0.14 BETA</span></span>
+      <span class="eyebrow"><i></i><span data-i="eyebrow">سيرفرك يشتغل على جهازك، مجاناً</span><span class="ver">v1.0.16 BETA</span></span>
       <h1 data-i="h1">ابنِ <em>قلعتك</em> وادعُ أصحابك يلعبون فيها</h1>
       <p class="lede" data-i="lede">قلعة تثبّت وتشغّل سيرفرات الألعاب على كمبيوترك بضغطة زر. ماينكرافت، آرك، FiveM، كاونتر سترايك 2 و31 لعبة. بدون أوامر وبدون تعقيد.</p>
       <div class="ksa"><img class="ksa-flag" src="/ksa-flag.webp" width="36" height="24" alt="علم السعودية"><span data-i="ksa">تطبيق سعودي 100% بأيدي مطورين سعوديين</span></div>
       <div class="cta-row">
-        <a class="btn btn-main" href="https://github.com/QalaaApp/qalaa-releases/raw/main/Qalaa-Setup-1.0.14.exe" target="_blank" rel="noopener"><svg><use href="#i-win"/></svg><span><span data-i="dlwin">حمّل لويندوز</span><small data-i="dlsub">Windows 10 / 11 · 64-bit · 1.0.14 Beta</small></span></a>
+        <a class="btn btn-main" href="https://github.com/QalaaApp/qalaa-releases/raw/main/Qalaa-Setup-1.0.16.exe" target="_blank" rel="noopener"><svg><use href="#i-win"/></svg><span><span data-i="dlwin">حمّل لويندوز</span><small data-i="dlsub">Windows 10 / 11 · 64-bit · 1.0.16 Beta</small></span></a>
         <a class="btn btn-discord" href="https://discord.gg/rfXA54Bx3k" target="_blank" rel="noopener"><svg><use href="#i-discord"/></svg><span><span data-i="discbtn">انضم لمجتمعنا في ديسكورد</span><small data-i="discsub">المطوّر متواجد ويساعدك فوراً</small></span></a>
         <a class="btn btn-ghost" href="#pricing"><svg><use href="#i-crown"/></svg><span><span data-i="seepro">شوف باقة Pro</span><small data-i="seeprosub">من 10 ر.س أسبوعياً</small></span></a>
       </div>
@@ -483,7 +485,7 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
         <div class="feat"><div class="ic"><svg><use href="#i-sliders"/></svg></div><h3 data-i="x3h">إعدادات ببطاقات</h3><p data-i="x3p">عدّل اسم السيرفر والصعوبة والريتات بدون ما تفتح ملف، مع قوالب جاهزة مثل Rates x5.</p></div>
         <div class="feat"><div class="ic"><svg><use href="#i-code"/></svg></div><h3 data-i="x4h">محرر كود للمحترفين</h3><p data-i="x4p">افتح Game.ini و server.properties وسكربت التشغيل وعدّلها بتلوين الكود.</p></div>
         <div class="feat"><div class="ic"><svg><use href="#i-puzzle"/></svg></div><h3 data-i="x5h">متجر المودات</h3><p data-i="x5p">ابحث وثبّت من Modrinth و CurseForge و Steam Workshop حسب اللعبة.</p></div>
-        <div class="feat"><div class="ic"><svg><use href="#i-spark"/></svg></div><h3 data-i="x6h">خادم القلعة</h3><p data-i="x6p">مساعد ذكاء اصطناعي داخل التطبيق. اسأله عن أي شي، ويساعدك تفتح المنافذ من صورة الراوتر. يدعم Gemini المجاني و Claude و ChatGPT.</p></div>
+        <div class="feat"><div class="ic"><svg><use href="#i-spark"/></svg></div><h3 data-i="x6h">خادم القلعة</h3><p data-i="x6p">مساعد ذكاء اصطناعي داخل التطبيق. اسأله عن أي شي، ويساعدك تفتح المنافذ من صورة الراوتر. يدعم Groq المجاني والأسرع (الموصى به) و Gemini المجاني و Claude و ChatGPT.</p><p data-i="x6t"><small class="trust">🔒 مفتاحك الخاص يُحفظ مشفّراً على جهازك فقط ولا يصل إلى خوادمنا أبداً.<br><a href="/privacy#ai-keys">سياسة الخصوصية</a></small></p></div>
         <div class="feat"><div class="ic"><svg><use href="#i-shield"/></svg></div><h3 data-i="x7h">جدار الحماية تلقائياً</h3><p data-i="x7p">قلعة تضيف قواعد الجدار الناري و UPnP بنفسها، وتفحص إذا السيرفر يوصل له أحد من برا.</p></div>
         <div class="feat"><div class="ic"><svg><use href="#i-clock"/></svg></div><h3><span data-i="x8h">جدولة وإعادة تشغيل</span><span class="pro">Pro</span></h3><p data-i="x8p">إعادة تشغيل يومية مع تحذير للاعبين، نسخ احتياطي مجدول، وتحديث تلقائي. ويرجع يشتغل لو طاح.</p></div>
         <div class="feat"><div class="ic"><svg><use href="#i-bell"/></svg></div><h3><span data-i="x9h">إشعارات ديسكورد</span><span class="pro">Pro</span></h3><p data-i="x9p">يوصل سيرفر الديسكورد حقكم تنبيه لما السيرفر يشتغل أو يطفى أو يدخل لاعب.</p></div>
@@ -565,7 +567,7 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
             <li><svg><use href="#i-check"/></svg><span data-i="fr6">التحكم من الجوال (لك أنت)</span></li>
             <li><svg><use href="#i-check"/></svg><span data-i="fr7">مساعد المنافذ بمفتاحك الخاص</span></li>
           </ul>
-          <a class="btn btn-ghost" href="https://github.com/QalaaApp/qalaa-releases/raw/main/Qalaa-Setup-1.0.14.exe" target="_blank" rel="noopener"><svg><use href="#i-download"/></svg><span data-i="getfree">حمّل مجاناً</span></a>
+          <a class="btn btn-ghost" href="https://github.com/QalaaApp/qalaa-releases/raw/main/Qalaa-Setup-1.0.16.exe" target="_blank" rel="noopener"><svg><use href="#i-download"/></svg><span data-i="getfree">حمّل مجاناً</span></a>
         </div>
         <div class="plan royal">
           <div class="plan-top"><h3><svg><use href="#i-crown"/></svg><span>Pro</span></h3><span class="save" data-i="trial">جرّبه مجاناً 3 أيام</span></div>
@@ -607,7 +609,7 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
         <details><summary data-i="q3">كيف يدخل أصحابي من بيوتهم؟</summary><p data-i="a3">تحتاج تفتح منفذ في الراوتر. قلعة تحاول تفتحه تلقائياً عبر UPnP، ولو ما زبط، مساعد الذكاء الاصطناعي يشرح لك الخطوات لنوع الراوتر حقك.</p></details>
         <details><summary data-i="q4">وش مواصفات الجهاز المطلوبة؟</summary><p data-i="a4">ماينكرافت يكفيه 4 جيجا رام لعدد قليل من اللاعبين. آرك أسندد يحتاج تقريباً 16 جيجا رام أو أكثر. كل ما زاد اللاعبين والمودات زاد الاحتياج.</p></details>
         <details><summary data-i="q6">كيف أشترك في Pro؟</summary><p data-i="a6">سجّل حساب في قلعة، وبعدها راسلنا على support@qalaa.org. كل حساب جديد ياخذ 3 أيام Pro مجاناً. بعدها الأسبوعي بـ 10 ر.س والشهري بـ 29 ر.س، ونفعّله على حسابك مباشرة.</p></details>
-        <details><summary data-i="q7">وش هو خادم القلعة؟</summary><p data-i="a7">مساعد ذكاء اصطناعي داخل التطبيق. تختار مزوّده (Gemini مجاني، أو Claude، أو ChatGPT) ويجاوبك عن السيرفر والمنافذ والإعدادات.</p></details>
+        <details><summary data-i="q7">وش هو خادم القلعة؟</summary><p data-i="a7">مساعد ذكاء اصطناعي داخل التطبيق. تختار مزوّده (Groq مجاني وأسرع استجابة وهو الموصى به، أو Gemini مجاني، أو Claude، أو ChatGPT) ويجاوبك عن السيرفر والمنافذ والإعدادات.</p><p data-i="a7t"><small class="trust">🔒 مفتاحك الخاص يُحفظ مشفّراً على جهازك فقط ولا يصل إلى خوادمنا أبداً.<br><a href="/privacy#ai-keys">سياسة الخصوصية</a></small></p></details>
         <details><summary data-i="q5">على أي نظام يشتغل؟</summary><p data-i="a5">حالياً قلعة لويندوز 10 و 11 فقط.</p></details>
       </div>
     </div>
@@ -619,10 +621,10 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
       <h2 data-i="endh">قلعتك جاهزة تنبني</h2>
       <p data-i="endp">حمّل قلعة، اختر لعبتك، وخل أصحابك يدخلون الليلة.</p>
       <div class="cta-row" style="margin-top:28px">
-        <a class="btn btn-main" href="https://github.com/QalaaApp/qalaa-releases/raw/main/Qalaa-Setup-1.0.14.exe" target="_blank" rel="noopener"><svg><use href="#i-win"/></svg><span data-i="dlwin2">حمّل لويندوز</span></a>
+        <a class="btn btn-main" href="https://github.com/QalaaApp/qalaa-releases/raw/main/Qalaa-Setup-1.0.16.exe" target="_blank" rel="noopener"><svg><use href="#i-win"/></svg><span data-i="dlwin2">حمّل لويندوز</span></a>
         <a class="btn btn-ghost" href="#pricing"><svg><use href="#i-crown"/></svg><span data-i="seepro2">باقة Pro</span></a>
       </div>
-      <p class="soon-note" data-i="soon2">الإصدار 1.0.14 (بيتا) · ويندوز 10 و 11. لو طلع لك تحذير SmartScreen اضغط "مزيد من المعلومات" ثم "تشغيل على أي حال".</p>
+      <p class="soon-note" data-i="soon2">الإصدار 1.0.16 (بيتا) · ويندوز 10 و 11. لو طلع لك تحذير SmartScreen اضغط "مزيد من المعلومات" ثم "تشغيل على أي حال".</p>
     </div>
   </section>
 </main>
@@ -654,12 +656,12 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
     x14h: "Saudi occasions", x14p: "On National Day and Founding Day the whole app switches to the occasion's theme. Dates show Gregorian and Hijri.",
     x15h: "Guide and quick search", x15p: "A step-by-step guide inside the app, and Ctrl+K takes you to any server or setting instantly.",
     q6: "How do I get Pro?", a6: "Every new account gets 3 days of Pro free. After that, email support@qalaa.org: weekly is 10 SAR and monthly is 29 SAR, and we activate it on your account.",
-    q7: "What is the Castle Servant?", a7: "An AI assistant inside the app. Pick a provider (free Gemini, Claude or ChatGPT) and ask it about your server, ports and settings.",
+    q7: "What is the Castle Servant?", a7: "An AI assistant inside the app. Pick a provider (Groq: free and the fastest, recommended; free Gemini; Claude or ChatGPT) and ask it about your server, ports and settings.", a7t: '<small class="trust">🔒 Your own key is saved encrypted on your PC only and never reaches our servers.<br><a href="/privacy#ai-keys-en">Privacy policy</a></small>',
     h1: "Build your <em>castle</em> and invite your friends in",
     lede: "Qalaa installs and runs game servers on your computer in one click. Minecraft, ARK, FiveM, Counter-Strike 2 and 31 games in total. No commands, no hassle.",
     navdisc: "Discord", discbtn: "Join our Discord community", discsub: "The developer is there to help you",
     vk: "See it yourself", vh: "Qalaa in 30 seconds",
-    dlwin: "Download for Windows", dlsub: "Windows 10 / 11 · 64-bit · 1.0.14 Beta",
+    dlwin: "Download for Windows", dlsub: "Windows 10 / 11 · 64-bit · 1.0.16 Beta",
     soon: "Free. Updates install automatically from inside the app.",
     f1: "Free to start", f2: "Arabic and English", f3: "Control from your phone",
     cap: "A real screenshot: a Minecraft server online, with players connected and the live console.",
@@ -681,7 +683,7 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
     x3h: "Settings as cards", x3p: "Change server name, difficulty and rates without opening a file, with presets like Rates x5.",
     x4h: "Code editor for pros", x4p: "Open Game.ini, server.properties and the start script with syntax highlighting.",
     x5h: "Mods browser", x5p: "Search and install from Modrinth, CurseForge and Steam Workshop, per game.",
-    x6h: "Castle Servant", x6p: "An AI assistant inside the app. Ask it anything, and it helps you forward ports from a photo of your router. Works with free Gemini, Claude and ChatGPT.",
+    x6h: "Castle Servant", x6p: "An AI assistant inside the app. Ask it anything, and it helps you forward ports from a photo of your router. Works with Groq (free and the fastest, recommended), free Gemini, Claude and ChatGPT.", x6t: '<small class="trust">🔒 Your own key is saved encrypted on your PC only and never reaches our servers.<br><a href="/privacy#ai-keys-en">Privacy policy</a></small>',
     x7h: "Automatic firewall", x7p: "Qalaa adds firewall rules and UPnP for you, then checks that the server is reachable from outside.",
     x8h: "Schedules and auto-restart", x8p: "Daily restarts with in-game warnings, scheduled backups and auto-updates. Comes back up if it crashes.",
     x9h: "Discord notifications", x9p: "Your Discord server gets a message when the server starts, stops or a player joins.",
@@ -710,7 +712,7 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
     q4: "What PC do I need?", a4: "Minecraft runs well on 4 GB of RAM for a few players. ARK: Survival Ascended needs around 16 GB or more. More players and mods need more.",
     q5: "Which systems does it run on?", a5: "Right now Qalaa runs on Windows 10 and 11 only.",
     endh: "Your castle is ready to build", endp: "Download Qalaa, pick your game, and have your friends join tonight.",
-    dlwin2: "Download for Windows", soon2: "Version 1.0.14 (Beta) · Windows 10 and 11. If SmartScreen warns you, click \u201CMore info\u201D then \u201CRun anyway\u201D.",
+    dlwin2: "Download for Windows", soon2: "Version 1.0.16 (Beta) · Windows 10 and 11. If SmartScreen warns you, click \u201CMore info\u201D then \u201CRun anyway\u201D.",
     foot: "© 2026 Qalaa. 100% Saudi app", foot2: "Game names are trademarks of their owners. Qalaa is not affiliated with them.",
     altshot: "A Minecraft server dashboard in Qalaa: status, memory, players and console", altphone: "Phone control panel", lgp: "Privacy policy", lgt: "Terms", lgr: "Refund policy"
   };

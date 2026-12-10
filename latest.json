@@ -1,18 +1,18 @@
 {
   "builds": [
     {
-      "version": "1.0.14",
+      "version": "1.0.16",
       "platform": "win32",
-      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.14.exe",
-      "sha256": "bf32acbb9896aec1b606389cc2d91ecfaca9261da9fe5d031a3875085221899d",
-      "size": 99933315,
-      "date": "2026-12-10T13:54:28.612Z",
+      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.16.exe",
+      "sha256": "02b46694a8187adf9c0069fb037da9161813f72c12e58eb09c57fa6ebfe66d4c",
+      "size": 100068411,
+      "date": "2026-12-10T16:43:47.812Z",
       "notes": {
-        "ar": "🧪 نسخة بيتا (تجريبية)\n🏰 قلعة صار لها حساب رسمي خاص فيها على GitHub (QalaaApp)\n• التحديثات وروابط الدعم صارت تجي من الحساب الرسمي الجديد، مع رابط احتياطي لو الأول ما اشتغل",
-        "en": "🧪 Beta version\n🏰 Qalaa now has its own official GitHub account (QalaaApp)\n• Updates and support links now come from the new official account, with a backup address if the first one fails"
+        "ar": "🧪 نسخة بيتا (تجريبية)\n⚡ خادم القلعة صار يدعم Groq: مجاني وأسرع بكثير، وصار هو الخيار الموصى به (Google Gemini الخيار الثاني)\n🔑 زر واحد يفتح لك صفحة إنشاء مفتاح Groq، مع شرح بثلاث صور بسيطة\n🔒 مفتاحك الخاص يُحفظ مشفّراً على جهازك فقط ولا يصل إلى خوادمنا أبداً، ويروح مباشرة لمزوّد الذكاء الاصطناعي",
+        "en": "🧪 Beta version\n⚡ Castle Servant now supports Groq: free and much faster, and now the recommended choice (Google Gemini is second)\n🔑 One button opens the Groq key page, with a simple 3-picture guide\n🔒 Your own key is saved encrypted on your PC only, never reaches our servers, and goes straight to the AI provider"
       },
-      "sig2": "N7gWtMaLEzAuJuZQ7lL7fZGiYoAFlaSuLgZtgV9pqfVpDjivTfDTuYK1h1YCmn4uboPTOecQDFZIAdtBBdDVAw",
-      "sig": "QX9kHCL0iGNELqAgd0UxavRmBWfm-PVtEUANUp5pmSSqorD45Dsye0h-Ze3qMihfi5tMWECZRCx8t1n_qM9QBQ"
+      "sig2": "h5DXXD0z9HoTF5Yx3zAab1IFHfr3dR8uztyZGffewlo0YgyqjEju02eyoKBgLiuPeV8WliOd22-VJHaaanCoBQ",
+      "sig": "UpWNTH1NOjbTAvMB2d0X9iKBSNj0FdukTQ4J9WoIbczlw7daO4S8mmA_BWoTqWNac6CjQKc0yYcwZkSZ22G8Cw"
     }
   ]
 }

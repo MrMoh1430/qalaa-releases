@@ -77,7 +77,7 @@
   }
   function art(a) {
     if (/^bundled:(minecraft|unturned)$/.test(a || '')) return `/i/art/${a.slice(8)}-header.jpg`;
-    const s = /^steam:(\d{1,9})$/.exec(a || ''); return s ? `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${s[1]}/header.jpg` : '';
+    const s = /^steam:(\d{1,9})$/.exec(a || ''); return s && !['12120', '271590'].includes(s[1]) ? `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${s[1]}/header.jpg` : '';
   }
   function fmtEnd(iso) {
     try { return new Date(iso).toLocaleString(lang === 'ar' ? 'ar-SA-u-ca-gregory-nu-latn' : 'en-GB', { dateStyle: 'medium', timeStyle: 'short' }); } catch (e) { return iso; }

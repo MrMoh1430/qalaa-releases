@@ -1,18 +1,18 @@
 {
   "builds": [
     {
-      "version": "1.0.13",
+      "version": "1.0.14",
       "platform": "win32",
-      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.13.exe",
-      "sha256": "24fdcea3c0bbc876137d71f7985a7026c05ea2d83dbec281afa3d0084f55da12",
-      "size": 99913499,
-      "date": "2026-12-10T10:04:50.364Z",
+      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.14.exe",
+      "sha256": "bf32acbb9896aec1b606389cc2d91ecfaca9261da9fe5d031a3875085221899d",
+      "size": 99933315,
+      "date": "2026-12-10T13:54:28.612Z",
       "notes": {
-        "ar": "🧪 نسخة بيتا (تجريبية)\n🔒 تحديث أمان كامل:\n• التحديثات صارت موقّعة بمفتاح خاص فيها بس، وقلعة تتأكد من ملف التحديث مرة ثانية قبل ما تشغّله\n• مفاتيح الذكاء الاصطناعي وتوكن بوت الديسكورد وتسجيل دخولك صارت محفوظة مشفّرة بتشفير ويندوز\n• اللوحة ترفض أي موقع غريب يحاول يكلمها، وما تنفتح داخل مواقع ثانية\n• التحقق بخطوتين: قفل بعد الرموز الغلط، وتحتاج الرمز الحالي عشان تطفيه\n• رفع ملفات المودات (jar) والنسخ الاحتياطية من الجهاز صار لصاحب الجهاز بس\n• روابط الدعوة تحتاج حساب قلعة، وروابط الديسكورد لازم تكون روابط ديسكورد حقيقية\n• إصلاح: نشر سيرفرك في قائمة السيرفرات العامة رجع يشتغل",
-        "en": "🧪 Beta version\n🔒 Full security update:\n• Updates are now signed with their own key, and Qalaa checks the update file again right before running it\n• AI keys, the Discord bot token and your sign-in are now stored encrypted with Windows encryption\n• The panel refuses strange websites that try to talk to it, and cannot be shown inside other sites\n• Two-step sign-in: locks after wrong codes, and needs the current code to turn it off\n• Uploading mod files (.jar) and backups from a computer is now for the PC owner only\n• Invite links need a Qalaa account, and Discord links must be real Discord invites\n• Fix: listing your server in the public server list works again"
+        "ar": "🧪 نسخة بيتا (تجريبية)\n🏰 قلعة صار لها حساب رسمي خاص فيها على GitHub (QalaaApp)\n• التحديثات وروابط الدعم صارت تجي من الحساب الرسمي الجديد، مع رابط احتياطي لو الأول ما اشتغل",
+        "en": "🧪 Beta version\n🏰 Qalaa now has its own official GitHub account (QalaaApp)\n• Updates and support links now come from the new official account, with a backup address if the first one fails"
       },
-      "sig2": "RAUTzL-VA-L98qwIcUeiJq01ZjFA9E89YDlOWzi8p8x2beZkn4oeIAMuozjeqf8OKJteZaAh1gI-nRKWI4aDBw",
-      "sig": "HKoNSm5G-fX0jx9G_XIh812NeLjIy_GHW6lc5k-ICcCaVSWXopR0G-wJc3EKZLPnZF7QKj89JKeXzEPspUuNAQ"
+      "sig2": "N7gWtMaLEzAuJuZQ7lL7fZGiYoAFlaSuLgZtgV9pqfVpDjivTfDTuYK1h1YCmn4uboPTOecQDFZIAdtBBdDVAw",
+      "sig": "QX9kHCL0iGNELqAgd0UxavRmBWfm-PVtEUANUp5pmSSqorD45Dsye0h-Ze3qMihfi5tMWECZRCx8t1n_qM9QBQ"
     }
   ]
 }

@@ -1,17 +1,17 @@
 {
   "builds": [
     {
-      "version": "1.0.10",
+      "version": "1.0.12",
       "platform": "win32",
-      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.10.exe",
-      "sha256": "2b77d39368a5d86805259ecc4cf018d8274c08684e68ab58eb19a4c5f59bf9d5",
-      "size": 99914722,
-      "date": "2026-12-04T11:56:57.171Z",
+      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.12.exe",
+      "sha256": "f9f42bbd110ee9ccb5bf9b30290198213077a8ae8bb6a689f49bf7c0a12a9ce8",
+      "size": 99923425,
+      "date": "2026-12-10T07:20:17.797Z",
       "notes": {
-        "ar": "• رابط دعوة لخويك: من «ادعُ أصدقاءك» اضغط «سوّ رابط الدعوة» وأرسله بالواتساب أو انسخه أو خله يصوّر الـQR\n• خويك يفتح الرابط من جواله أو كمبيوتره ويشوف: السيرفر شغال ولا لا، كم واحد داخل، العنوان بزر نسخ، وخطوات الدخول خطوة بخطوة للعبته\n• زر «ادخل الحين» للألعاب اللي تدعم الدخول من ستيم مباشرة (Rust و Garry's Mod و CS2 وغيرها) و FiveM\n• خويك يقدر يضغط «أنا جاي 🎮» أو «اطلب تشغيل السيرفر» ويوصلك إشعار على طول\n• تختار مدة الرابط (يوم، أسبوع، شهر أو دايم) وتلغيه متى ما بغيت، وتشوف كم واحد فتحه\n• خصوصيتك: يظهر اسم DuckDNS بدل الآي بي إذا مفعّل، و ARK يظهر اسم السيرفر بس، وكلمة السر ما تنحط إلا إذا اخترت",
-        "en": "• Invite link for friends: in \"Invite friends\" press \"Make the invite link\" and send it on WhatsApp, copy it, or let them scan the QR\n• Your friend opens it on a phone or PC and sees if the server is on, how many are playing, the address with a copy button, and step-by-step join steps for their game\n• \"Join now\" button for games that join straight from Steam (Rust, Garry's Mod, CS2 and more) and FiveM\n• Your friend can press \"I'm coming 🎮\" or \"Ask to start the server\" and you get a notification right away\n• Pick how long the link lasts (1 day, 1 week, 1 month or never), cancel it any time, and see how many opened it\n• Privacy: your DuckDNS name shows instead of your IP when set, ARK shows only the server name, and the password is added only if you choose"
+        "ar": "🧪 نسخة بيتا (تجريبية)\n• شارة «مختبر بيتا» 🏰 لأوائل الناس اللي جرّبوا قلعة وهي بيتا: تطلع تحت اسمك وفي بطاقة حسابك مع رسالة شكر منّا\n• حامل الشارة ينفتح له جزء من Pro هدية: 4 سيرفرات بدل 2، ألوان البرنامج والخلفية المتحركة، إحصائيات اللاعبين، إحصائيات 30 يوم، ووضع اللعب\n• شلنا الموسيقى كلها من البرنامج: ما فيه موسيقى للثيمات ولا ملفات صوت من جهازك، والملفات القديمة تنحذف تلقائياً\n• أصوات التنبيه صارت «تن» قصيرة بدون أي نغمة\n• شلنا صور GTA San Andreas و FiveM",
+        "en": "🧪 Beta version\n• \"Beta tester\" badge 🏰 for the first people who tried Qalaa in beta: it shows under your name and on your account card, with a thank-you message from us\n• Badge holders get part of Pro as a gift: 4 servers instead of 2, app colours and animated background, player stats, 30-day stats and game mode\n• All music is removed from Qalaa: no theme music and no audio files from your PC; old ones are deleted automatically\n• Alert sounds are now a short plain beep, no tune\n• GTA San Andreas and FiveM pictures are removed"
       },
-      "sig": "ULnhzlky6v4KzC13Il24m_6O_VX9V69unyzspJqjWJVMZZHQiPa-0X7iFDXPUXC1Kux9eyU7_KRBUVLRRJt3Cg"
+      "sig": "OEmkLb2Y9nhKKVxtIEsmSRNwIaLs1xYaNRL_iPy7UhPwGtY70PKRQA2LuAKFICqDrtT0dcDT7C_hcyvu52vzDg"
     }
   ]
 }

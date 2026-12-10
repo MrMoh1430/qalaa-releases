@@ -86,6 +86,8 @@
     const age = (Date.parse(d.now) - Date.parse(d.updated_at)) / 60000;
     return { status: age > 5 ? 'unknown' : d.status, age: Math.round(age) };
   }
+  // only real Discord invite links (1.0.13)
+  function dc(u) { u = String(u || '').trim(); return /^https:\/\/(discord\.gg|(www\.)?discord(app)?\.com\/invite)\/[\w-]{2,40}\/?$/i.test(u) ? u : ''; }
   function msgBox(ic, h, p) { $('card').innerHTML = `<div class="center"><div class="big-ic">${ic}</div><h1 style="margin-top:14px">${esc(h)}</h1><p class="muted">${esc(p)}</p><p style="margin-top:22px"><a class="btn primary" href="/">${esc(L().want)}</a></p></div>`; }
 
   function draw() {
@@ -123,7 +125,7 @@
           <div class="ok-msg ${sent.msg ? '' : 'hidden'}" id="okm">${esc(sent.msg || '')}</div>
           ${st === 'offline' ? `<div class="dim" style="text-align:center">${esc(t.offTip)}</div>` : ''}
         </div>
-        ${d.discord ? `<a class="btn dc big" href="${esc(d.discord)}" target="_blank" rel="noopener">💬 ${esc(t.discord)}</a>` : ''}
+        ${dc(d.discord) ? `<a class="btn dc big" href="${esc(dc(d.discord))}" target="_blank" rel="noopener noreferrer">💬 ${esc(t.discord)}</a>` : ''}
         ${d.expires_at ? `<div class="dim" style="text-align:center">${esc(t.ends)}: ${esc(fmtEnd(d.expires_at))}</div>` : ''}
         <a class="dim" style="text-align:center;text-decoration:none" href="/">🏰 ${esc(t.want)}</a>
       </div>`;

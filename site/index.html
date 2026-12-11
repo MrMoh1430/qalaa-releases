@@ -302,6 +302,7 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-linux" viewBox="0 0 24 24"><path d="M12 2.5c-2.2 0-3.6 1.8-3.6 4.3 0 1.2.2 2-.5 3.2C6.6 12 5 14.3 5 16.6c0 .9.3 1.6.7 2.1-.6.4-1.7.8-1.7 1.7 0 1 1.5 1.1 3.1 1.1 1.3 0 2.2-.4 2.9-.8.7.1 1.3.2 2 .2s1.3-.1 2-.2c.7.4 1.6.8 2.9.8 1.6 0 3.1-.1 3.1-1.1 0-.9-1.1-1.3-1.7-1.7.4-.5.7-1.2.7-2.1 0-2.3-1.6-4.6-2.9-6.6-.7-1.2-.5-2-.5-3.2 0-2.5-1.4-4.3-3.6-4.3zm-1.5 4.2a.8 1 0 1 1 0 2 .8 1 0 0 1 0-2zm3 0a.8 1 0 1 1 0 2 .8 1 0 0 1 0-2zM12 9.4l1.6.9-1.6 1-1.6-1z" fill="currentColor"/></symbol>
   <symbol id="i-win" viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.4v7.1H3zM11.7 4.2 21 3v8.5h-9.3zM3 12.6h7.5v7.1L3 18.6zM11.7 12.6H21V21l-9.3-1.3z" fill="currentColor"/></symbol>
   <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
@@ -357,6 +358,7 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
       <div class="ksa"><img class="ksa-flag" src="/ksa-flag.webp" width="36" height="24" alt="علم السعودية"><span data-i="ksa">تطبيق سعودي 100% بأيدي مطورين سعوديين</span></div>
       <div class="cta-row">
         <a class="btn btn-main" href="https://github.com/QalaaApp/qalaa-releases/raw/main/Qalaa-Setup-1.0.18.exe" target="_blank" rel="noopener"><svg><use href="#i-win"/></svg><span><span data-i="dlwin">حمّل لويندوز</span><small data-i="dlsub">Windows 10 / 11 · 64-bit · 1.0.18 Beta</small></span></a>
+        <a class="btn btn-ghost" href="https://github.com/QalaaApp/qalaa-releases/raw/main/Qalaa-1.0.19.x86_64.rpm" target="_blank" rel="noopener"><svg><use href="#i-linux"/></svg><span><span data-i="dllin">حمّل للينكس</span><small data-i="dllinsub">Nobara / Fedora · RPM · 1.0.19 Beta</small></span></a>
         <a class="btn btn-discord" href="https://discord.gg/rfXA54Bx3k" target="_blank" rel="noopener"><svg><use href="#i-discord"/></svg><span><span data-i="discbtn">انضم لمجتمعنا في ديسكورد</span><small data-i="discsub">المطوّر متواجد ويساعدك فوراً</small></span></a>
         <a class="btn btn-ghost" href="#pricing"><svg><use href="#i-crown"/></svg><span><span data-i="seepro">شوف باقة Pro</span><small data-i="seeprosub">من 10 ر.س أسبوعياً</small></span></a>
       </div>
@@ -622,9 +624,11 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
       <p data-i="endp">حمّل قلعة، اختر لعبتك، وخل أصحابك يدخلون الليلة.</p>
       <div class="cta-row" style="margin-top:28px">
         <a class="btn btn-main" href="https://github.com/QalaaApp/qalaa-releases/raw/main/Qalaa-Setup-1.0.18.exe" target="_blank" rel="noopener"><svg><use href="#i-win"/></svg><span data-i="dlwin2">حمّل لويندوز</span></a>
+        <a class="btn btn-ghost" href="https://github.com/QalaaApp/qalaa-releases/raw/main/Qalaa-1.0.19.x86_64.rpm" target="_blank" rel="noopener"><svg><use href="#i-linux"/></svg><span data-i="dllin2">حمّل للينكس (Nobara / Fedora)</span></a>
         <a class="btn btn-ghost" href="#pricing"><svg><use href="#i-crown"/></svg><span data-i="seepro2">باقة Pro</span></a>
       </div>
       <p class="soon-note" data-i="soon2">الإصدار 1.0.18 (بيتا) · ويندوز 10 و 11. لو طلع لك تحذير SmartScreen اضغط "مزيد من المعلومات" ثم "تشغيل على أي حال".</p>
+      <p class="soon-note" data-i="soonlin">لينكس (بيتا 1.0.19): افتح ملف RPM من مدير الملفات واضغط تثبيت. سيرفرات ARK Ascended و Sons of the Forest تشتغل على لينكس بشكل تجريبي عن طريق Proton.</p>
     </div>
   </section>
 </main>
@@ -662,6 +666,8 @@ footer .legal a { color: var(--ink-2); text-decoration: none; } footer .legal a:
     navdisc: "Discord", discbtn: "Join our Discord community", discsub: "The developer is there to help you",
     vk: "See it yourself", vh: "Qalaa in 30 seconds",
     dlwin: "Download for Windows", dlsub: "Windows 10 / 11 · 64-bit · 1.0.18 Beta",
+    dllin: "Download for Linux", dllinsub: "Nobara / Fedora · RPM · 1.0.19 Beta", dllin2: "Download for Linux (Nobara / Fedora)",
+    soonlin: "Linux (Beta 1.0.19): open the RPM file from your file manager and press Install. ARK Ascended and Sons of the Forest servers run on Linux experimentally through Proton.",
     soon: "Free. Updates install automatically from inside the app.",
     f1: "Free to start", f2: "Arabic and English", f3: "Control from your phone",
     cap: "A real screenshot: a Minecraft server online, with players connected and the live console.",

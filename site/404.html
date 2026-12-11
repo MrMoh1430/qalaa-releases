@@ -55,6 +55,8 @@ html[lang=ar] footer span[data-l=ar], html[lang=en] footer span[data-l=en] { dis
 <span data-l="en"><a href="/">Home</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/refund">Refunds</a> · <a href="mailto:support@qalaa.org">support@qalaa.org</a></span>
 </div></footer>
 <script>
+// invite links qalaa.org/i/<code>: if the rewrite in _redirects did not catch it, open the invite page with ?c=
+(function(){var m=/^\/i\/([A-Za-z0-9]{6,16})\/?$/.exec(location.pathname);if(m)location.replace("/i/?c="+m[1]);})();
 (function(){var r=document.documentElement,b=document.getElementById("lang");
 function a(l){r.lang=l;r.dir=l==="en"?"ltr":"rtl";b.textContent=l==="en"?"العربية":"English";document.title=(l==="en"?"Page not found":"الصفحة غير موجودة")+" | Qalaa";try{localStorage.setItem("qalaa-lang",l)}catch(e){}}
 var s="ar";try{s=localStorage.getItem("qalaa-lang")||"ar"}catch(e){}a(s);

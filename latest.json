@@ -4,15 +4,15 @@
       "version": "1.0.18",
       "platform": "win32",
       "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.18.exe",
-      "sha256": "92e1a7bbd15587c72231b10241deb0d69e59cb3f1ee4e5fe71f84afe4db6b055",
-      "size": 100036139,
-      "date": "2026-12-11T16:43:04.025Z",
+      "sha256": "e45c6b584993b8d0340157f5246d562d9f21eb69cd2e98283b8bc468797c7c4c",
+      "size": 100030732,
+      "date": "2026-12-11T17:06:21.500Z",
       "notes": {
-        "ar": "🧪 نسخة بيتا (تجريبية)\n🌐 أصدقائك يدخلون سيرفرك حتى لو شركة النت تمنع فتح البورتات (CGNAT): قلعة تمرر اللعب عبر وسيط قلعة في جدة، قريب منكم وبدون لاق يذكر\n⚡ قلعة صارت تفتح البورت في الراوتر بنفسها أول ما يشتغل السيرفر، وإذا ما قدرت تشغّل الوسيط تلقائياً\n🛡️ عنوان الوسيط ثابت لحسابك وما يبين IP جهازك لأحد\n⚙️ تقدر تختار من تبويب «الشبكة والمنافذ»: تلقائي، مباشر فقط، أو الوسيط دائماً",
-        "en": "🧪 Beta version\n🌐 Friends can join your server even when your internet company blocks port forwarding (CGNAT): Qalaa passes play through the Qalaa relay in Jeddah, close to you with almost no added lag\n⚡ Qalaa now opens the router port by itself when a server starts, and turns on the relay by itself when it cannot\n🛡️ The relay address stays the same for your account and never shows your PC's IP\n⚙️ Choose in the \"Network & ports\" tab: Automatic, Direct only, or Always relay"
+        "ar": "🧪 نسخة بيتا (تجريبية)\n⚡ قلعة صارت تفتح البورت في الراوتر بنفسها أول ما يشتغل السيرفر (بدون لاق زايد)\n🛰️ شركة النت تمنع فتح البورتات (CGNAT)؟ اربط ZeroTier المجاني من تبويب «الشبكة والمنافذ»، وأصدقائك يدخلون بدون فتح شي. تقبلهم بزر من داخل قلعة، والدعوة تشرح لهم الخطوات\n🧱 ماينكرافت Spigot: سيرفر جديد بالإضافات الكلاسيكية، وترفع ملفات الإضافات (Plugins) من جهازك\n🔢 تقدر تختار أي نسخة ماينكرافت لـ Paper و Spigot و Vanilla و Fabric و Forge، مو بس الأحدث\n☁️ نقل سيرفرك من Aternos لقلعة: العالم والإعدادات والإضافات",
+        "en": "🧪 Beta version\n⚡ Qalaa now opens the router port by itself when a server starts (no added lag)\n🛰️ Internet blocks port forwarding (CGNAT)? Connect free ZeroTier in the \"Network & ports\" tab and friends join without opening anything. Accept them with a button inside Qalaa; invites explain the steps\n🧱 Minecraft Spigot: classic plugins, and upload plugin files from your PC\n🔢 Pick any Minecraft version for Paper, Spigot, Vanilla, Fabric and Forge, not only the newest\n☁️ Move your server from Aternos to Qalaa: world, settings and plugins"
       },
-      "sig2": "UxdUFSxGdlCbO886T6haBP6ORlNp172RbTPIuuvidn2Ja0aPbcPmv6n8SggnBo8arle-x3V041euo7rOgZqDAg",
-      "sig": "L3BmJR72DPmIVMJugCa4MpGMPrNsS1n-faTXbQztdG4FHizF5Ov1MHFMpc63dQR9HJr9dgI62byOhZTCVPYVAw"
+      "sig2": "rjO6fsNGrm9kqQg5MobiE5wXuwZVraorQaxgMTGPLIP2FRfZHqNSpfJjMqDMjRpkelhFO1VcWzOLtSMpIdCaDQ",
+      "sig": "mOy3QFidn5eV8QGD_yv6ZVGUH_Is5Fh5yedPV1Y7zq3f_JRrxbahUqy1-8GEROg8_5jxV9dpOOhhWQB_awHBAg"
     }
   ]
 }

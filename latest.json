@@ -1,18 +1,18 @@
 {
   "builds": [
     {
-      "version": "1.0.17",
+      "version": "1.0.18",
       "platform": "win32",
-      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.17.exe",
-      "sha256": "37567d40eb3169ca2ebabc964febbab4c20661a0f7b13e341de6e13721d33ab5",
-      "size": 100012652,
-      "date": "2026-12-10T17:22:12.622Z",
+      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.18.exe",
+      "sha256": "92e1a7bbd15587c72231b10241deb0d69e59cb3f1ee4e5fe71f84afe4db6b055",
+      "size": 100036139,
+      "date": "2026-12-11T16:43:04.025Z",
       "notes": {
-        "ar": "🧪 نسخة بيتا (تجريبية)\n🔁 صار سهل تبدّل مزوّد خادم القلعة (مثلاً من Gemini إلى Groq): زر «حفظ وتفعيل هذا المزوّد» في الإعدادات، وزر المفتاح فوق في نافذة خادم القلعة\n👀 الإعدادات تعرض لك المزوّد المفعّل الحين، ونافذة خادم القلعة تكتب اسمه تحت العنوان",
-        "en": "🧪 Beta version\n🔁 Switching Castle Servant's provider (for example Gemini to Groq) is now easy: a \"Save and use this provider\" button in settings, and a key button at the top of the Castle Servant window\n👀 Settings show which provider is active now, and the Castle Servant window shows its name under the title"
+        "ar": "🧪 نسخة بيتا (تجريبية)\n🌐 أصدقائك يدخلون سيرفرك حتى لو شركة النت تمنع فتح البورتات (CGNAT): قلعة تمرر اللعب عبر وسيط قلعة في جدة، قريب منكم وبدون لاق يذكر\n⚡ قلعة صارت تفتح البورت في الراوتر بنفسها أول ما يشتغل السيرفر، وإذا ما قدرت تشغّل الوسيط تلقائياً\n🛡️ عنوان الوسيط ثابت لحسابك وما يبين IP جهازك لأحد\n⚙️ تقدر تختار من تبويب «الشبكة والمنافذ»: تلقائي، مباشر فقط، أو الوسيط دائماً",
+        "en": "🧪 Beta version\n🌐 Friends can join your server even when your internet company blocks port forwarding (CGNAT): Qalaa passes play through the Qalaa relay in Jeddah, close to you with almost no added lag\n⚡ Qalaa now opens the router port by itself when a server starts, and turns on the relay by itself when it cannot\n🛡️ The relay address stays the same for your account and never shows your PC's IP\n⚙️ Choose in the \"Network & ports\" tab: Automatic, Direct only, or Always relay"
       },
-      "sig2": "KwvN4gJny7n7x3i2lC7RgrtLWKSLTjhChPoyojw1d-hoedr53Z7rHdJFGR6v-XtldhGDpKYh8W47tknmitLVCw",
-      "sig": "HMTdFUNzHgpv2oP-O3pk9L6OMeQQpiVCWtFUrW5mgpVWJaWCtR6QleKcXM6PBnXogoDOrSHE_Ul_teOZHICqDg"
+      "sig2": "UxdUFSxGdlCbO886T6haBP6ORlNp172RbTPIuuvidn2Ja0aPbcPmv6n8SggnBo8arle-x3V041euo7rOgZqDAg",
+      "sig": "L3BmJR72DPmIVMJugCa4MpGMPrNsS1n-faTXbQztdG4FHizF5Ov1MHFMpc63dQR9HJr9dgI62byOhZTCVPYVAw"
     }
   ]
 }

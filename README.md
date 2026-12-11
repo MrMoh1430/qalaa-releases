@@ -1,6 +1,6 @@
 # Qalaa
 
-**Download / تحميل:** [Qalaa-Setup-1.0.17.exe](https://github.com/QalaaApp/qalaa-releases/raw/main/Qalaa-Setup-1.0.17.exe)
+**Download / تحميل:** [Qalaa-Setup-1.0.18.exe](https://github.com/QalaaApp/qalaa-releases/raw/main/Qalaa-Setup-1.0.18.exe)
 
 Windows 10/11. If Windows shows "Windows protected your PC", press **More info** then **Run anyway**.
 

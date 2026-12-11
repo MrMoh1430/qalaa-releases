@@ -13,6 +13,19 @@
       },
       "sig2": "rjO6fsNGrm9kqQg5MobiE5wXuwZVraorQaxgMTGPLIP2FRfZHqNSpfJjMqDMjRpkelhFO1VcWzOLtSMpIdCaDQ",
       "sig": "mOy3QFidn5eV8QGD_yv6ZVGUH_Is5Fh5yedPV1Y7zq3f_JRrxbahUqy1-8GEROg8_5jxV9dpOOhhWQB_awHBAg"
+    },
+    {
+      "version": "1.0.19",
+      "platform": "linux-rpm",
+      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-1.0.19.x86_64.rpm",
+      "sha256": "f51f96f61ac090376875bd455bbcef1d85a69269a8f8d6f40dc3805735dea6d7",
+      "size": 89907781,
+      "date": "2026-12-11T19:18:11.104Z",
+      "notes": {
+        "ar": "🧪 نسخة بيتا (تجريبية)\n🐧 قلعة صارت تشتغل على لينكس! مصممة لـ Nobara و Fedora (ملف RPM للتثبيت أو AppImage يشتغل بدون تثبيت)\n🎮 سيرفرات لينكس الرسمية تشتغل مباشرة: ماينكرافت، ARK Evolved، Valheim، Rust، Palworld وغيرها\n🧪 ARK Ascended و Sons of the Forest و Enshrouded و V Rising و Conan و Abiotic Factor تشتغل على لينكس عن طريق Proton (تجريبي)\n🔥 فتح المنافذ في جدار لينكس الناري (firewalld) و ZeroTier وتشغيل قلعة مع الجهاز كلها شغالة\n🔄 التحديث التلقائي الموقّع شغال على لينكس بعد",
+        "en": "🧪 Beta version\n🐧 Qalaa now runs on Linux! Made for Nobara and Fedora (RPM to install, or an AppImage that runs without installing)\n🎮 Official Linux servers run natively: Minecraft, ARK Evolved, Valheim, Rust, Palworld and more\n🧪 ARK Ascended, Sons of the Forest, Enshrouded, V Rising, Conan and Abiotic Factor run on Linux through Proton (experimental)\n🔥 Opening ports in the Linux firewall (firewalld), ZeroTier and starting Qalaa with the PC all work\n🔄 Signed automatic updates work on Linux too"
+      },
+      "sig2": "TujQ3ZVrDyrkp3LU4XyNYulAoeVL4bajspOGmlq687gGrAPiR-K4-mUxkKk6dpv9uH6nDVWfu_EYTcIR_4s_BQ"
     }
   ]
 }

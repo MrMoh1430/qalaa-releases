@@ -29,7 +29,7 @@
       askSent: 'وصل طلبك لصاحب السيرفر ✓', yourName: 'اسمك (اختياري)', tooMany: 'انتظر شوي وجرب مرة ثانية.',
       ends: 'الدعوة تنتهي', never: '', notFound: 'الدعوة انتهت أو انلغت', notFoundT: 'اطلب من خويك رابط دعوة جديد من برنامج قلعة.', bad: 'الرابط ناقص', badT: 'افتح الرابط كامل مثل ما وصلك.',
       net: 'ما قدرنا نفتح الدعوة', netT: 'تأكد من النت وحدّث الصفحة.', foot: 'سيرفرات تستضيفها بنفسك مع قلعة', offNote: 'آخر تحديث من جهازه قبل {m} دقيقة.',
-      offTip: 'السيرفر طافي الحين. اضغط «اطلب تشغيل السيرفر» ويوصله إشعار.', lang: 'English', want: 'تبي سيرفر لك ولربعك؟ حمّل قلعة مجاناً',
+      offTip: 'السيرفر طافي الحين. اضغط «اطلب تشغيل السيرفر» ويوصله إشعار.', ztTitle: 'أول شي: ZeroTier (مرة وحدة بس)', zt1: 'ثبّت ZeroTier من', zt2: 'افتحه، اضغط Join New Network والصق هذا الرقم:', zt3: 'انتظر صاحب السيرفر يقبلك، وبعدها ادخل على العنوان اللي تحت.', lang: 'English', want: 'تبي سيرفر لك ولربعك؟ حمّل قلعة مجاناً',
     },
     en: {
       from: '{n} invited you 🎮', invited: 'You got an invite 🎮', play: 'Come play {g}', players: 'playing', of: 'of',
@@ -40,7 +40,7 @@
       askSent: 'Your request reached the host ✓', yourName: 'Your name (optional)', tooMany: 'Wait a bit and try again.',
       ends: 'Invite ends', never: '', notFound: 'This invite ended or was cancelled', notFoundT: 'Ask your friend for a new invite link from the Qalaa app.', bad: 'Incomplete link', badT: 'Open the full link exactly as you got it.',
       net: 'Could not open the invite', netT: 'Check your internet and refresh the page.', foot: 'Self-hosted game servers with Qalaa', offNote: 'Last update from their PC {m} min ago.',
-      offTip: 'The server is off right now. Press "Ask to start the server" and the host gets a notification.', lang: 'العربية', want: 'Want a server for you and your friends? Get Qalaa free',
+      offTip: 'The server is off right now. Press "Ask to start the server" and the host gets a notification.', ztTitle: 'First: ZeroTier (only once)', zt1: 'Install ZeroTier from', zt2: 'Open it, press Join New Network and paste this number:', zt3: 'Wait for the host to accept you, then join the address below.', lang: 'العربية', want: 'Want a server for you and your friends? Get Qalaa free',
     },
   };
   // join steps per game ({a} = address or name)
@@ -67,6 +67,7 @@
     tf2: { ar: ['افتح Team Fortress 2', 'اضغط ~ عشان يفتح الكونسول', 'اكتب connect ثم مسافة والعنوان واضغط Enter'], en: ['Open Team Fortress 2', 'Press ~ to open the console', 'Type connect, a space, the address and press Enter'] },
     l4d2: { ar: ['افتح Left 4 Dead 2', 'اضغط ~ عشان يفتح الكونسول', 'اكتب connect ثم مسافة والعنوان واضغط Enter'], en: ['Open Left 4 Dead 2', 'Press ~ to open the console', 'Type connect, a space, the address and press Enter'] },
     _name: { ar: ['افتح اللعبة وروح لقائمة السيرفرات', 'ابحث باسم السيرفر', 'اضغط عليه وادخل'], en: ['Open the game and go to the server list', 'Search the server name', 'Pick it and join'] },
+    _ark: { ar: ['افتح ارك', 'اضغط زر ~ عشان يفتح الكونسول', 'اكتب open ثم مسافة والعنوان واضغط Enter'], en: ['Open ARK', 'Press ~ to open the console', 'Type open, a space, the address and press Enter'] },
     _addr: { ar: ['افتح اللعبة وروح لقائمة السيرفرات', 'دوّر على الدخول المباشر (Direct Connect أو Add Server)', 'الصق العنوان وادخل'], en: ['Open the game and go to the server list', 'Find direct connect (Direct Connect or Add Server)', 'Paste the address and join'] },
   };
 
@@ -93,7 +94,10 @@
   function draw() {
     if (!d) return;
     const t = L(); const sx = stateOf(); const st = sx.status;
-    const steps = STEPS[d.game] || (d.by_name ? STEPS._name : STEPS._addr);
+    // 1.0.18: ZeroTier invites come as "zt:<network id> <ip:port>"
+    const ztm = /^zt:([0-9a-f]{16}) (.+)$/.exec(d.address || '');
+    if (ztm) { d.zt = ztm[1]; d.address = ztm[2]; d.by_name = false; }
+    const steps = /^ark/.test(d.game) && !d.by_name ? STEPS._ark : STEPS[d.game] || (d.by_name ? STEPS._name : STEPS._addr);
     const hp = /^(.+):(\d{2,5})$/.exec(d.address || '');
     const pic = art(d.art);
     document.title = `${d.name} | Qalaa قلعة`;
@@ -107,6 +111,7 @@
         </div>
         ${st === 'unknown' ? `<div class="dim">${esc(t.offNote.replace('{m}', sx.age))}</div>` : ''}
         ${d.about ? `<div class="box"><div class="label">${esc(t.about)}</div><div class="sec" dir="auto">${esc(d.about)}</div></div>` : ''}
+        ${d.zt ? `<div class="box"><div class="label">🛰️ ${esc(t.ztTitle)}</div><ol class="steps" style="margin-top:6px"><li>${esc(t.zt1)} <a href="https://www.zerotier.com/download/" target="_blank" rel="noopener noreferrer">zerotier.com/download</a></li><li>${esc(t.zt2)}</li></ol><div class="addr"><code id="ztn">${esc(d.zt)}</code><button id="ztc" type="button">${esc(t.copy)}</button></div><div class="dim">${esc(t.zt3)}</div></div>` : ''}
         <div class="box">
           <div class="label">${esc(d.by_name ? t.searchName : t.addr)}</div>
           <div class="addr"><code id="ad">${esc(d.address || '—')}</code>${d.address ? `<button id="cp" type="button">${esc(t.copy)}</button>` : ''}</div>
@@ -131,6 +136,7 @@
       </div>`;
     const copy = (txt, b) => { (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(() => { b.textContent = t.copied; setTimeout(() => { b.textContent = t.copy; }, 1500); }).catch(() => window.prompt('', txt)); };
     if ($('cp')) $('cp').onclick = (e) => copy(d.address, e.currentTarget);
+    if ($('ztc')) $('ztc').onclick = (e) => copy(d.zt, e.currentTarget);
     if ($('pwB')) $('pwB').onclick = (e) => { if (!showPass) { showPass = true; draw(); } else copy(d.password, e.currentTarget); };
     const ping = (kind) => async (e) => {
       const who = $('who').value.trim().slice(0, 32); store.set('qalaa.inviteName', who);

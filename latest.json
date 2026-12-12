@@ -1,31 +1,31 @@
 {
   "builds": [
     {
-      "version": "1.0.18",
+      "version": "1.0.21",
       "platform": "win32",
-      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.18.exe",
-      "sha256": "e45c6b584993b8d0340157f5246d562d9f21eb69cd2e98283b8bc468797c7c4c",
-      "size": 100030732,
-      "date": "2026-12-11T17:06:21.500Z",
+      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-Setup-1.0.21.exe",
+      "sha256": "666dc20f145bfa50cf24c1bf303bbb9c4efba2d3efd6542801ba86c1dbc0b1c1",
+      "size": 100030951,
+      "date": "2026-12-12T09:33:36.537Z",
       "notes": {
-        "ar": "🧪 نسخة بيتا (تجريبية)\n⚡ قلعة صارت تفتح البورت في الراوتر بنفسها أول ما يشتغل السيرفر (بدون لاق زايد)\n🛰️ شركة النت تمنع فتح البورتات (CGNAT)؟ اربط ZeroTier المجاني من تبويب «الشبكة والمنافذ»، وأصدقائك يدخلون بدون فتح شي. تقبلهم بزر من داخل قلعة، والدعوة تشرح لهم الخطوات\n🧱 ماينكرافت Spigot: سيرفر جديد بالإضافات الكلاسيكية، وترفع ملفات الإضافات (Plugins) من جهازك\n🔢 تقدر تختار أي نسخة ماينكرافت لـ Paper و Spigot و Vanilla و Fabric و Forge، مو بس الأحدث\n☁️ نقل سيرفرك من Aternos لقلعة: العالم والإعدادات والإضافات",
-        "en": "🧪 Beta version\n⚡ Qalaa now opens the router port by itself when a server starts (no added lag)\n🛰️ Internet blocks port forwarding (CGNAT)? Connect free ZeroTier in the \"Network & ports\" tab and friends join without opening anything. Accept them with a button inside Qalaa; invites explain the steps\n🧱 Minecraft Spigot: classic plugins, and upload plugin files from your PC\n🔢 Pick any Minecraft version for Paper, Spigot, Vanilla, Fabric and Forge, not only the newest\n☁️ Move your server from Aternos to Qalaa: world, settings and plugins"
+        "ar": "🧪 نسخة بيتا (تجريبية)\n👋 الصفحة الرئيسية ترحب فيك باسمك: «هلا والله محمد 👋»\n🐧 ويندوز صار فيه كل إصلاحات نسخة لينكس (1.0.19 و 1.0.20)",
+        "en": "🧪 Beta version\n👋 The home page greets you by name: \"Welcome back Mohammed 👋\"\n🐧 Windows now includes all fixes from the Linux versions (1.0.19 and 1.0.20)"
       },
-      "sig2": "rjO6fsNGrm9kqQg5MobiE5wXuwZVraorQaxgMTGPLIP2FRfZHqNSpfJjMqDMjRpkelhFO1VcWzOLtSMpIdCaDQ",
-      "sig": "mOy3QFidn5eV8QGD_yv6ZVGUH_Is5Fh5yedPV1Y7zq3f_JRrxbahUqy1-8GEROg8_5jxV9dpOOhhWQB_awHBAg"
+      "sig2": "krXdHweP7nSM4Xlez-ZIkwCfvCfstLLQs3cTdnhqJDoonocUmk2ieX3hwEcx4EDPfSo638YxELElwwlYdgXWBQ",
+      "sig": "TENEnnKCvqTzokzONs2Uvrv1-0P-F7C4UrD8lFEqDMvS9LpeBo0rSYGdD9nG1mB1fKHnBc3YPTZNA5NPR6G0Ag"
     },
     {
-      "version": "1.0.20",
+      "version": "1.0.21",
       "platform": "linux-rpm",
-      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-1.0.20.x86_64.rpm",
-      "sha256": "62de0133884fec9b54febff469d7890ed1734f34ca567052d063ff3f0b8bb467",
-      "size": 89904629,
-      "date": "2026-12-11T20:30:10.829Z",
+      "url": "https://github.com/MrMoh1430/qalaa-releases/raw/main/Qalaa-1.0.21.x86_64.rpm",
+      "sha256": "4cd6e62ca3c01c537da639011c47e81f701ce924cb6446b9aea5c29e251edf8e",
+      "size": 89909465,
+      "date": "2026-12-12T09:36:25.267Z",
       "notes": {
-        "ar": "🧪 نسخة بيتا (تجريبية)\n🐧 لينكس: إصلاح تشغيل ARK Ascended وباقي سيرفرات Proton (خطأ «GE-Proton release files not found»)\n🐧 قلعة تستخدم Proton-GE الموجود في Nobara إذا كان مثبّت، بدل ما تنزّله من جديد",
-        "en": "🧪 Beta version\n🐧 Linux: fixed ARK Ascended and other Proton servers (\"GE-Proton release files not found\")\n🐧 Qalaa uses Nobara's installed Proton-GE when it is there instead of downloading it again"
+        "ar": "🧪 نسخة بيتا (تجريبية)\n👋 الصفحة الرئيسية ترحب فيك باسمك: «هلا والله محمد 👋»\n🐧 ويندوز صار فيه كل إصلاحات نسخة لينكس (1.0.19 و 1.0.20)",
+        "en": "🧪 Beta version\n👋 The home page greets you by name: \"Welcome back Mohammed 👋\"\n🐧 Windows now includes all fixes from the Linux versions (1.0.19 and 1.0.20)"
       },
-      "sig2": "uKs1qN0apJz6cbjRiG1za9JG4y3AagP9C_yfgpD8Def7HYdNZgkWcbam6gJelZvXHFXg1jRQPr2LI6XBy2dyDA"
+      "sig2": "YDYtbI81g4qhh7mS1pEw9vvWJ_JpP_xHDJ8Swz6BBxktkbmtD-GEmli2LwuxQzXZLl5GGK65gNUBiaMB0TB5DQ"
     }
   ]
 }
